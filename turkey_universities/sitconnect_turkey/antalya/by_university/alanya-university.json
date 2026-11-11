@@ -1,0 +1,2254 @@
+{
+  "id": "cmqwkcxkn00a9nwqo00ckqui7",
+  "name": "Alanya University",
+  "alternate_name": "Alanya University",
+  "slug": "alanya-university",
+  "url": "https://sitconnect.net/universities/alanya-university",
+  "city": "Antalya",
+  "province": "Antalya",
+  "address": null,
+  "latitude": 36.548704,
+  "longitude": 32.031928,
+  "type": "Private",
+  "category": null,
+  "founded": 2011,
+  "students": null,
+  "international_students": null,
+  "ranking": null,
+  "qs_ranking": null,
+  "website": "https://www.alanyauniversity.edu.tr",
+  "contact": {
+    "email": null,
+    "phone": null,
+    "whatsapp": null
+  },
+  "description": "Alanya University (formerly Alanya HEP University) is a private foundation university in Alanya, Antalya Province, Türkiye, established in 2011. Located on Türkiye’s Mediterranean coast, it offers English- and Turkish-medium undergraduate and graduate programmes in fields such as engineering, business, law, health sciences and tourism.",
+  "living_cost_estimate": "$350–600 / month",
+  "intake_dates": [],
+  "accommodation": {
+    "available": false,
+    "types": null,
+    "fee_range": null,
+    "features": [],
+    "description": null
+  },
+  "features": [],
+  "media": {
+    "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/7ac796c513d213fcae3329344c8ce91dc80bbca79cb35404902e1b9de8106d72.png",
+    "banner": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/banners/1782852727878_l9a8ju_banner.jpg",
+    "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/86992472aa7507f2c58008ccc790ff7483c765f27836747381515540b5ad0b9c.jpg",
+    "video": null,
+    "brochure": null,
+    "virtual_tour": null,
+    "gallery": []
+  },
+  "stats": {
+    "programs_total_on_site": 17,
+    "programs_active": 15,
+    "by_degree": {
+      "Associate Degree": 4,
+      "Bachelor's Degree": 11
+    },
+    "by_language": {
+      "English": 5,
+      "Turkish": 10
+    },
+    "by_field": {
+      "Architecture": 2,
+      "Arts & Design": 3,
+      "Business & Management": 5,
+      "Computer Science & IT": 2,
+      "Design": 1,
+      "Medicine & Health": 2
+    },
+    "tuition_usd_per_year": {
+      "min": 3150,
+      "max": 5075
+    },
+    "accepting_applications_now": 0
+  },
+  "programs": [
+    {
+      "id": "cmqwkgan4023ynwqosjojkasq",
+      "name": "Architecture",
+      "original_name": "Bachelor of Architecture (English)",
+      "url": "https://sitconnect.net/programs/architecture--cmqwkgan4023ynwqosjojkasq",
+      "university": {
+        "id": "cmqwkcxkn00a9nwqo00ckqui7",
+        "name": "Alanya University",
+        "slug": "alanya-university"
+      },
+      "city": "Antalya",
+      "degree": "Bachelor's Degree",
+      "language": "English",
+      "faculty": "Faculty of Fine Arts and Architecture",
+      "field": "Architecture",
+      "study_areas": [
+        "design"
+      ],
+      "duration_years": 4,
+      "education_type": "Full-time, On-campus",
+      "delivery_mode": null,
+      "credits": null,
+      "tuition": {
+        "currency": "USD",
+        "period": "per_year",
+        "official": 7000,
+        "current": 4900,
+        "current_label": "Current discounted tuition",
+        "saving": 2100,
+        "discount_percent": 30.0,
+        "usd_per_year": 4900,
+        "tuition_in_advance": false,
+        "offers": [
+          {
+            "name": "Current discounted tuition",
+            "offerType": "legacy_discount",
+            "amount": 4900,
+            "currency": "USD",
+            "period": "per_year",
+            "discountPercentage": null,
+            "paymentMode": null,
+            "isConditional": false,
+            "conditionSummary": null,
+            "nationalities": [],
+            "validFrom": null,
+            "validUntil": null,
+            "installments": []
+          }
+        ]
+      },
+      "application": {
+        "accepting_applications": false,
+        "status": "MANUALLY_CLOSED",
+        "status_message": "This intake is closed.",
+        "opens_at": null,
+        "deadline_at": "2026-11-30T20:59:59.000Z",
+        "intakes": "January, August",
+        "next_intake": null,
+        "intake_offerings": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "deposit_amount": null,
+        "scholarship_chance": null,
+        "has_scholarship": false,
+        "has_discount": true
+      },
+      "requirements": {
+        "entry": "Always needed: a high-school diploma (or a temporary graduation certificate for new graduates). The university publishes no minimum grade: each application is examined individually and admitted students receive an acceptance letter. Exam scores are optional: you may submit a high-school leaving exam (Abitur, IB, GCE, Tawjihi etc.) or a university-entrance exam from the last two years (SAT, YÖS etc.), but none is required. Applications are made online with a non-refundable USD 30 application fee; documents must be in Turkish or English (other languages with a notarised or consular-approved Turkish translation).",
+        "english": "An English certificate is not required to apply. For English-taught programmes, TOEFL iBT 72, PTE Academic 55, Cambridge CAE grade C or YDS/ÜDS/KPDS 60 (results from the last two years) exempts you from the English preparatory year. Without one, you can pass the university's English Proficiency Exam at the start of the year; otherwise you study one year of intensive English preparatory education (not counted in the study period).",
+        "language": null,
+        "special": null,
+        "required_documents": "High-school diploma or temporary graduation certificate\nHigh-school transcript showing all courses and grades\nPassport pages with photo and identity details\nHigh-school leaving exam certificate (Abitur, IB, GCE, Tawjihi etc.), if any\nBank receipt for the USD 30 application fee (applicant's name and passport number on it)\nAt enrolment: original diploma and transcript in Turkish, diploma equivalence certificate (Denklik), original passport, university-entrance exam result from the last two years (SAT, YÖS etc.) and English certificate if any, residence permit or student visa, health insurance, tuition payment receipt, 4 photos (4.5 x 6 cm), proof of funds of at least one year's tuition",
+        "gpa_min": null,
+        "ielts": null,
+        "toefl": 72,
+        "duolingo": null,
+        "pte": 55,
+        "languagecert": null,
+        "min_age": null,
+        "max_age": null,
+        "exam_required": false,
+        "interview_required": false,
+        "gre_required": false,
+        "gmat_required": false,
+        "work_experience_required": false,
+        "supervisor_letter_needed": false,
+        "other": null
+      },
+      "description": "The Bachelor of Architecture program at Alanya University equips students with the essential skills and knowledge needed to excel in the field of architecture. Students will engage in a dynamic learning environment that fosters creativity and innovation.",
+      "overview": "This program covers various aspects of architecture, including design principles, construction techniques, and urban planning. It is ideal for individuals passionate about creating functional and aesthetically pleasing spaces. Students will participate in hands-on projects, collaborative learning, and theoretical studies to prepare for a successful career in architecture.",
+      "curriculum": [
+        "Architectural Design",
+        "Building Materials",
+        "Structural Systems",
+        "Environmental Control Systems",
+        "Urban Planning",
+        "History of Architecture"
+      ],
+      "career_prospects": [
+        "Architect",
+        "Urban Planner",
+        "Interior Designer",
+        "Landscape Architect",
+        "Construction Manager"
+      ],
+      "faqs": [
+        {
+          "q": "What is the duration of the Bachelor of Architecture program?",
+          "a": "The program typically lasts for four years."
+        },
+        {
+          "q": "Is the program taught in English?",
+          "a": "Yes, the Bachelor of Architecture program is conducted in English."
+        },
+        {
+          "q": "What are the key skills I will learn in this program?",
+          "a": "Students will develop skills in design, critical thinking, and project management."
+        },
+        {
+          "q": "Where is Alanya University located?",
+          "a": "Alanya University is situated in Alanya, Turkey, a beautiful coastal city."
+        }
+      ],
+      "updated_at": "2026-10-15T06:00:49.377Z"
+    },
+    {
+      "id": "cmr1210eq00bkt123weydg0df",
+      "name": "Business (English)",
+      "original_name": null,
+      "url": "https://sitconnect.net/programs/business-english--cmr1210eq00bkt123weydg0df",
+      "university": {
+        "id": "cmqwkcxkn00a9nwqo00ckqui7",
+        "name": "Alanya University",
+        "slug": "alanya-university"
+      },
+      "city": "Antalya",
+      "degree": "Bachelor's Degree",
+      "language": "English",
+      "faculty": "School Of Administration",
+      "field": "Business & Management",
+      "study_areas": [
+        "business"
+      ],
+      "duration_years": 4,
+      "education_type": null,
+      "delivery_mode": null,
+      "credits": null,
+      "tuition": {
+        "currency": "USD",
+        "period": "per_year",
+        "official": 6000,
+        "current": 4200,
+        "current_label": "Current discounted tuition",
+        "saving": 1800,
+        "discount_percent": 30.0,
+        "usd_per_year": 4200,
+        "tuition_in_advance": false,
+        "offers": [
+          {
+            "name": "Current discounted tuition",
+            "offerType": "legacy_discount",
+            "amount": 4200,
+            "currency": "USD",
+            "period": "per_year",
+            "discountPercentage": null,
+            "paymentMode": null,
+            "isConditional": false,
+            "conditionSummary": null,
+            "nationalities": [],
+            "validFrom": null,
+            "validUntil": null,
+            "installments": []
+          }
+        ]
+      },
+      "application": {
+        "accepting_applications": false,
+        "status": "MANUALLY_CLOSED",
+        "status_message": "This intake is closed.",
+        "opens_at": null,
+        "deadline_at": "2026-11-30T20:59:59.000Z",
+        "intakes": null,
+        "next_intake": null,
+        "intake_offerings": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "deposit_amount": null,
+        "scholarship_chance": null,
+        "has_scholarship": false,
+        "has_discount": true
+      },
+      "requirements": {
+        "entry": "Always needed: a high-school diploma (or a temporary graduation certificate for new graduates). The university publishes no minimum grade: each application is examined individually and admitted students receive an acceptance letter. Exam scores are optional: you may submit a high-school leaving exam (Abitur, IB, GCE, Tawjihi etc.) or a university-entrance exam from the last two years (SAT, YÖS etc.), but none is required. Applications are made online with a non-refundable USD 30 application fee; documents must be in Turkish or English (other languages with a notarised or consular-approved Turkish translation).",
+        "english": "An English certificate is not required to apply. For English-taught programmes, TOEFL iBT 72, PTE Academic 55, Cambridge CAE grade C or YDS/ÜDS/KPDS 60 (results from the last two years) exempts you from the English preparatory year. Without one, you can pass the university's English Proficiency Exam at the start of the year; otherwise you study one year of intensive English preparatory education (not counted in the study period).",
+        "language": null,
+        "special": null,
+        "required_documents": "High-school diploma or temporary graduation certificate\nHigh-school transcript showing all courses and grades\nPassport pages with photo and identity details\nHigh-school leaving exam certificate (Abitur, IB, GCE, Tawjihi etc.), if any\nBank receipt for the USD 30 application fee (applicant's name and passport number on it)\nAt enrolment: original diploma and transcript in Turkish, diploma equivalence certificate (Denklik), original passport, university-entrance exam result from the last two years (SAT, YÖS etc.) and English certificate if any, residence permit or student visa, health insurance, tuition payment receipt, 4 photos (4.5 x 6 cm), proof of funds of at least one year's tuition",
+        "gpa_min": null,
+        "ielts": null,
+        "toefl": 72,
+        "duolingo": null,
+        "pte": 55,
+        "languagecert": null,
+        "min_age": null,
+        "max_age": null,
+        "exam_required": false,
+        "interview_required": false,
+        "gre_required": false,
+        "gmat_required": false,
+        "work_experience_required": false,
+        "supervisor_letter_needed": false,
+        "other": null
+      },
+      "description": "The Business program at Alanya University equips students with essential skills in management, finance, and marketing. Located in beautiful Antalya, Turkey, this program is designed for those looking to thrive in a global business environment.",
+      "overview": "The Business field encompasses various aspects of management, finance, and marketing, preparing students for dynamic roles in the business world. Ideal for individuals with a passion for commerce and leadership, this program emphasizes practical learning and critical thinking, enabling graduates to navigate the complexities of modern business.",
+      "curriculum": [
+        "Principles of Management",
+        "Financial Accounting",
+        "Marketing Management",
+        "Business Law",
+        "Organizational Behavior",
+        "Strategic Management"
+      ],
+      "career_prospects": [
+        "Business Analyst",
+        "Marketing Manager",
+        "Financial Consultant",
+        "Human Resources Specialist",
+        "Entrepreneur"
+      ],
+      "faqs": [
+        {
+          "q": "What degree will I earn upon completion?",
+          "a": "You will earn a Bachelor's degree in Business from Alanya University."
+        },
+        {
+          "q": "What is the language of instruction?",
+          "a": "The program is taught in English."
+        },
+        {
+          "q": "Where is Alanya University located?",
+          "a": "Alanya University is situated in Antalya, Turkey, known for its stunning beaches and vibrant culture."
+        },
+        {
+          "q": "What are the typical career paths for graduates?",
+          "a": "Graduates can pursue careers as Business Analysts, Marketing Managers, Financial Consultants, and more."
+        }
+      ],
+      "updated_at": "2026-10-15T06:00:51.364Z"
+    },
+    {
+      "id": "cmqwkgan5024inwqokrngs8x6",
+      "name": "Business (Turkish)",
+      "original_name": "Bachelor of Business (Turkish)",
+      "url": "https://sitconnect.net/programs/business-turkish--cmqwkgan5024inwqokrngs8x6",
+      "university": {
+        "id": "cmqwkcxkn00a9nwqo00ckqui7",
+        "name": "Alanya University",
+        "slug": "alanya-university"
+      },
+      "city": "Antalya",
+      "degree": "Bachelor's Degree",
+      "language": "Turkish",
+      "faculty": "School Of Administration",
+      "field": "Business & Management",
+      "study_areas": [
+        "business"
+      ],
+      "duration_years": 4,
+      "education_type": "Full-time, On-campus",
+      "delivery_mode": null,
+      "credits": null,
+      "tuition": {
+        "currency": "USD",
+        "period": "per_year",
+        "official": 6000,
+        "current": 4200,
+        "current_label": "Current discounted tuition",
+        "saving": 1800,
+        "discount_percent": 30.0,
+        "usd_per_year": 4200,
+        "tuition_in_advance": false,
+        "offers": [
+          {
+            "name": "Current discounted tuition",
+            "offerType": "legacy_discount",
+            "amount": 4200,
+            "currency": "USD",
+            "period": "per_year",
+            "discountPercentage": null,
+            "paymentMode": null,
+            "isConditional": false,
+            "conditionSummary": null,
+            "nationalities": [],
+            "validFrom": null,
+            "validUntil": null,
+            "installments": []
+          }
+        ]
+      },
+      "application": {
+        "accepting_applications": false,
+        "status": "MANUALLY_CLOSED",
+        "status_message": "This intake is closed.",
+        "opens_at": null,
+        "deadline_at": "2026-11-30T20:59:59.000Z",
+        "intakes": "January, August",
+        "next_intake": null,
+        "intake_offerings": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "deposit_amount": null,
+        "scholarship_chance": null,
+        "has_scholarship": false,
+        "has_discount": true
+      },
+      "requirements": {
+        "entry": "Always needed: a high-school diploma (or a temporary graduation certificate for new graduates). The university publishes no minimum grade: each application is examined individually and admitted students receive an acceptance letter. Exam scores are optional: you may submit a high-school leaving exam (Abitur, IB, GCE, Tawjihi etc.) or a university-entrance exam from the last two years (SAT, YÖS etc.), but none is required. Applications are made online with a non-refundable USD 30 application fee; documents must be in Turkish or English (other languages with a notarised or consular-approved Turkish translation).",
+        "english": null,
+        "language": "A Turkish certificate is not required to apply. For Turkish-taught programmes, a Turkish Proficiency Certificate at C1 (TÖMER) from an official Turkish institution or university is needed to start the department; students without it are given a limited period to obtain it, after which registration is cancelled. Not required from graduates of a Turkish high school (in Türkiye or abroad).",
+        "special": null,
+        "required_documents": "High-school diploma or temporary graduation certificate\nHigh-school transcript showing all courses and grades\nPassport pages with photo and identity details\nHigh-school leaving exam certificate (Abitur, IB, GCE, Tawjihi etc.), if any\nBank receipt for the USD 30 application fee (applicant's name and passport number on it)\nAt enrolment: original diploma and transcript in Turkish, diploma equivalence certificate (Denklik), original passport, university-entrance exam result from the last two years (SAT, YÖS etc.) and English certificate if any, residence permit or student visa, health insurance, tuition payment receipt, 4 photos (4.5 x 6 cm), proof of funds of at least one year's tuition",
+        "gpa_min": null,
+        "ielts": null,
+        "toefl": null,
+        "duolingo": null,
+        "pte": null,
+        "languagecert": null,
+        "min_age": null,
+        "max_age": null,
+        "exam_required": false,
+        "interview_required": false,
+        "gre_required": false,
+        "gmat_required": false,
+        "work_experience_required": false,
+        "supervisor_letter_needed": false,
+        "other": null
+      },
+      "description": "The Bachelor of Business program at Alanya University offers students a comprehensive understanding of business principles and practices. Located in the beautiful city of Alanya, Turkey, this program prepares graduates for a dynamic career in the global business environment.",
+      "overview": "The Bachelor of Business program covers essential aspects of business administration, including management, marketing, finance, and entrepreneurship. It is designed for students who aspire to thrive in the business world. The curriculum emphasizes practical learning, critical thinking, and real-world applications, equipping students with the skills needed for successful careers in various sectors.",
+      "curriculum": [
+        "Principles of Management",
+        "Marketing Fundamentals",
+        "Financial Accounting",
+        "Business Law",
+        "Organizational Behavior",
+        "Entrepreneurship",
+        "Strategic Management"
+      ],
+      "career_prospects": [
+        "Business Analyst",
+        "Marketing Manager",
+        "Financial Consultant",
+        "Human Resources Specialist",
+        "Entrepreneur"
+      ],
+      "faqs": [
+        {
+          "q": "What is the duration of the Bachelor of Business program?",
+          "a": "The Bachelor of Business program typically lasts for four years."
+        },
+        {
+          "q": "Is the program taught in English?",
+          "a": "The program is taught in Turkish."
+        },
+        {
+          "q": "What are the key skills developed in this program?",
+          "a": "Students will develop skills in management, marketing, finance, and critical thinking."
+        },
+        {
+          "q": "Where is Alanya University located?",
+          "a": "Alanya University is located in Alanya, Turkey, a city known for its beautiful beaches and vibrant culture."
+        }
+      ],
+      "updated_at": "2026-10-15T06:00:51.537Z"
+    },
+    {
+      "id": "cmqwkgan40244nwqohyoq2fth",
+      "name": "Cartoon and Animation",
+      "original_name": "Bachelor of Cartoon and Animation (Turkish)",
+      "url": "https://sitconnect.net/programs/cartoon-and-animation--cmqwkgan40244nwqohyoq2fth",
+      "university": {
+        "id": "cmqwkcxkn00a9nwqo00ckqui7",
+        "name": "Alanya University",
+        "slug": "alanya-university"
+      },
+      "city": "Antalya",
+      "degree": "Bachelor's Degree",
+      "language": "Turkish",
+      "faculty": "Faculty Of Arts and Design",
+      "field": "Arts & Design",
+      "study_areas": [
+        "design"
+      ],
+      "duration_years": 4,
+      "education_type": "Full-time, On-campus",
+      "delivery_mode": null,
+      "credits": null,
+      "tuition": {
+        "currency": "USD",
+        "period": "per_year",
+        "official": 5000,
+        "current": 3500,
+        "current_label": "Current discounted tuition",
+        "saving": 1500,
+        "discount_percent": 30.0,
+        "usd_per_year": 3500,
+        "tuition_in_advance": false,
+        "offers": [
+          {
+            "name": "Current discounted tuition",
+            "offerType": "legacy_discount",
+            "amount": 3500,
+            "currency": "USD",
+            "period": "per_year",
+            "discountPercentage": null,
+            "paymentMode": null,
+            "isConditional": false,
+            "conditionSummary": null,
+            "nationalities": [],
+            "validFrom": null,
+            "validUntil": null,
+            "installments": []
+          }
+        ]
+      },
+      "application": {
+        "accepting_applications": false,
+        "status": "MANUALLY_CLOSED",
+        "status_message": "This intake is closed.",
+        "opens_at": null,
+        "deadline_at": "2026-11-30T20:59:59.000Z",
+        "intakes": "January, August",
+        "next_intake": null,
+        "intake_offerings": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "deposit_amount": null,
+        "scholarship_chance": null,
+        "has_scholarship": false,
+        "has_discount": true
+      },
+      "requirements": {
+        "entry": "Always needed: a high-school diploma (or a temporary graduation certificate for new graduates). The university publishes no minimum grade: each application is examined individually and admitted students receive an acceptance letter. Exam scores are optional: you may submit a high-school leaving exam (Abitur, IB, GCE, Tawjihi etc.) or a university-entrance exam from the last two years (SAT, YÖS etc.), but none is required. Applications are made online with a non-refundable USD 30 application fee; documents must be in Turkish or English (other languages with a notarised or consular-approved Turkish translation).",
+        "english": null,
+        "language": "A Turkish certificate is not required to apply. For Turkish-taught programmes, a Turkish Proficiency Certificate at C1 (TÖMER) from an official Turkish institution or university is needed to start the department; students without it are given a limited period to obtain it, after which registration is cancelled. Not required from graduates of a Turkish high school (in Türkiye or abroad).",
+        "special": null,
+        "required_documents": "High-school diploma or temporary graduation certificate\nHigh-school transcript showing all courses and grades\nPassport pages with photo and identity details\nHigh-school leaving exam certificate (Abitur, IB, GCE, Tawjihi etc.), if any\nBank receipt for the USD 30 application fee (applicant's name and passport number on it)\nAt enrolment: original diploma and transcript in Turkish, diploma equivalence certificate (Denklik), original passport, university-entrance exam result from the last two years (SAT, YÖS etc.) and English certificate if any, residence permit or student visa, health insurance, tuition payment receipt, 4 photos (4.5 x 6 cm), proof of funds of at least one year's tuition",
+        "gpa_min": null,
+        "ielts": null,
+        "toefl": null,
+        "duolingo": null,
+        "pte": null,
+        "languagecert": null,
+        "min_age": null,
+        "max_age": null,
+        "exam_required": false,
+        "interview_required": false,
+        "gre_required": false,
+        "gmat_required": false,
+        "work_experience_required": false,
+        "supervisor_letter_needed": false,
+        "other": null
+      },
+      "description": "The Bachelor of Cartoon and Animation program at Alanya University offers students a creative platform to explore the world of animation and storytelling. This program equips students with essential skills to bring their imaginative ideas to life through various animation techniques.",
+      "overview": "The Cartoon and Animation program prepares students for a dynamic career in the creative industries. It covers various aspects of animation, including character design, storyboarding, and digital media production. Ideal for those passionate about visual storytelling, students engage in hands-on projects and collaborative learning to develop their unique artistic voice.",
+      "curriculum": [
+        "Character Design",
+        "Storyboarding",
+        "Digital Animation Techniques",
+        "3D Modeling",
+        "Visual Effects",
+        "Animation Theory"
+      ],
+      "career_prospects": [
+        "Animator",
+        "Storyboard Artist",
+        "Character Designer",
+        "Visual Effects Artist",
+        "Game Designer"
+      ],
+      "faqs": [
+        {
+          "q": "What is the duration of the Bachelor of Cartoon and Animation program?",
+          "a": "The program typically spans four years, covering comprehensive aspects of cartoon and animation."
+        },
+        {
+          "q": "Is the program taught in English?",
+          "a": "Yes, the program is offered in Turkish, so proficiency in the language is required."
+        },
+        {
+          "q": "What facilities does Alanya University provide for animation students?",
+          "a": "Alanya University offers modern facilities, including dedicated studios and access to the latest animation software."
+        },
+        {
+          "q": "What are the career opportunities after graduating from this program?",
+          "a": "Graduates can pursue various roles in animation, including positions in film, television, and gaming industries."
+        }
+      ],
+      "updated_at": "2026-10-15T06:00:49.653Z"
+    },
+    {
+      "id": "cmqwkgan4024cnwqo84hznye0",
+      "name": "Communication and Design",
+      "original_name": "Bachelor of Communication and Design (English)",
+      "url": "https://sitconnect.net/programs/communication-and-design--cmqwkgan4024cnwqo84hznye0",
+      "university": {
+        "id": "cmqwkcxkn00a9nwqo00ckqui7",
+        "name": "Alanya University",
+        "slug": "alanya-university"
+      },
+      "city": "Antalya",
+      "degree": "Bachelor's Degree",
+      "language": "English",
+      "faculty": "Faculty Of Media and Design",
+      "field": "Design",
+      "study_areas": [
+        "design",
+        "media"
+      ],
+      "duration_years": 4,
+      "education_type": "Full-time, On-campus",
+      "delivery_mode": null,
+      "credits": null,
+      "tuition": {
+        "currency": "USD",
+        "period": "per_year",
+        "official": 6000,
+        "current": 4200,
+        "current_label": "Current discounted tuition",
+        "saving": 1800,
+        "discount_percent": 30.0,
+        "usd_per_year": 4200,
+        "tuition_in_advance": false,
+        "offers": [
+          {
+            "name": "Current discounted tuition",
+            "offerType": "legacy_discount",
+            "amount": 4200,
+            "currency": "USD",
+            "period": "per_year",
+            "discountPercentage": null,
+            "paymentMode": null,
+            "isConditional": false,
+            "conditionSummary": null,
+            "nationalities": [],
+            "validFrom": null,
+            "validUntil": null,
+            "installments": []
+          }
+        ]
+      },
+      "application": {
+        "accepting_applications": false,
+        "status": "MANUALLY_CLOSED",
+        "status_message": "This intake is closed.",
+        "opens_at": null,
+        "deadline_at": "2026-11-30T20:59:59.000Z",
+        "intakes": "January, August",
+        "next_intake": null,
+        "intake_offerings": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "deposit_amount": null,
+        "scholarship_chance": null,
+        "has_scholarship": false,
+        "has_discount": true
+      },
+      "requirements": {
+        "entry": "Always needed: a high-school diploma (or a temporary graduation certificate for new graduates). The university publishes no minimum grade: each application is examined individually and admitted students receive an acceptance letter. Exam scores are optional: you may submit a high-school leaving exam (Abitur, IB, GCE, Tawjihi etc.) or a university-entrance exam from the last two years (SAT, YÖS etc.), but none is required. Applications are made online with a non-refundable USD 30 application fee; documents must be in Turkish or English (other languages with a notarised or consular-approved Turkish translation).",
+        "english": "An English certificate is not required to apply. For English-taught programmes, TOEFL iBT 72, PTE Academic 55, Cambridge CAE grade C or YDS/ÜDS/KPDS 60 (results from the last two years) exempts you from the English preparatory year. Without one, you can pass the university's English Proficiency Exam at the start of the year; otherwise you study one year of intensive English preparatory education (not counted in the study period).",
+        "language": null,
+        "special": null,
+        "required_documents": "High-school diploma or temporary graduation certificate\nHigh-school transcript showing all courses and grades\nPassport pages with photo and identity details\nHigh-school leaving exam certificate (Abitur, IB, GCE, Tawjihi etc.), if any\nBank receipt for the USD 30 application fee (applicant's name and passport number on it)\nAt enrolment: original diploma and transcript in Turkish, diploma equivalence certificate (Denklik), original passport, university-entrance exam result from the last two years (SAT, YÖS etc.) and English certificate if any, residence permit or student visa, health insurance, tuition payment receipt, 4 photos (4.5 x 6 cm), proof of funds of at least one year's tuition",
+        "gpa_min": null,
+        "ielts": null,
+        "toefl": 72,
+        "duolingo": null,
+        "pte": 55,
+        "languagecert": null,
+        "min_age": null,
+        "max_age": null,
+        "exam_required": false,
+        "interview_required": false,
+        "gre_required": false,
+        "gmat_required": false,
+        "work_experience_required": false,
+        "supervisor_letter_needed": false,
+        "other": null
+      },
+      "description": "The Bachelor of Communication and Design program at Alanya University offers a dynamic blend of creativity and technology. Students will explore various communication strategies and design principles, preparing them for a vibrant career in the media and design industries.",
+      "overview": "This program covers the essential aspects of communication and design, equipping students with the skills to create impactful visual and verbal messages. Ideal for those passionate about media, advertising, and design, it emphasizes hands-on learning and collaboration, fostering creativity and critical thinking among students.",
+      "curriculum": [
+        "Visual Communication",
+        "Graphic Design",
+        "Digital Media",
+        "Advertising Principles",
+        "User Experience Design",
+        "Public Relations",
+        "Media Studies"
+      ],
+      "career_prospects": [
+        "Graphic Designer",
+        "Marketing Specialist",
+        "Content Creator",
+        "Public Relations Officer",
+        "User Experience Designer"
+      ],
+      "faqs": [
+        {
+          "q": "What degree will I earn from this program?",
+          "a": "You will earn a Bachelor’s degree in Communication and Design from Alanya University."
+        },
+        {
+          "q": "What is the language of instruction?",
+          "a": "The program is taught in English."
+        },
+        {
+          "q": "Where is Alanya University located?",
+          "a": "Alanya University is located in Alanya, Turkey, a beautiful coastal city."
+        },
+        {
+          "q": "When can I start this program?",
+          "a": "There are two intakes for this program: in January and August."
+        }
+      ],
+      "updated_at": "2026-09-26T18:29:37.384Z"
+    },
+    {
+      "id": "cmqwkgan40247nwqoy1z1guo0",
+      "name": "Computer Engineering",
+      "original_name": "Bachelor of Computer Engineering (English)",
+      "url": "https://sitconnect.net/programs/computer-engineering--cmqwkgan40247nwqoy1z1guo0",
+      "university": {
+        "id": "cmqwkcxkn00a9nwqo00ckqui7",
+        "name": "Alanya University",
+        "slug": "alanya-university"
+      },
+      "city": "Antalya",
+      "degree": "Bachelor's Degree",
+      "language": "English",
+      "faculty": "Faculty Of Engineering",
+      "field": "Computer Science & IT",
+      "study_areas": [
+        "engineering",
+        "technology",
+        "science"
+      ],
+      "duration_years": 4,
+      "education_type": "Full-time, On-campus",
+      "delivery_mode": null,
+      "credits": null,
+      "tuition": {
+        "currency": "USD",
+        "period": "per_year",
+        "official": 7250,
+        "current": 5075,
+        "current_label": "Current discounted tuition",
+        "saving": 2175,
+        "discount_percent": 30.0,
+        "usd_per_year": 5075,
+        "tuition_in_advance": false,
+        "offers": [
+          {
+            "name": "Current discounted tuition",
+            "offerType": "legacy_discount",
+            "amount": 5075,
+            "currency": "USD",
+            "period": "per_year",
+            "discountPercentage": null,
+            "paymentMode": null,
+            "isConditional": false,
+            "conditionSummary": null,
+            "nationalities": [],
+            "validFrom": null,
+            "validUntil": null,
+            "installments": []
+          }
+        ]
+      },
+      "application": {
+        "accepting_applications": false,
+        "status": "MANUALLY_CLOSED",
+        "status_message": "This intake is closed.",
+        "opens_at": null,
+        "deadline_at": "2026-11-30T20:59:59.000Z",
+        "intakes": "January, August",
+        "next_intake": null,
+        "intake_offerings": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "deposit_amount": null,
+        "scholarship_chance": null,
+        "has_scholarship": false,
+        "has_discount": true
+      },
+      "requirements": {
+        "entry": "Always needed: a high-school diploma (or a temporary graduation certificate for new graduates). The university publishes no minimum grade: each application is examined individually and admitted students receive an acceptance letter. Exam scores are optional: you may submit a high-school leaving exam (Abitur, IB, GCE, Tawjihi etc.) or a university-entrance exam from the last two years (SAT, YÖS etc.), but none is required. Applications are made online with a non-refundable USD 30 application fee; documents must be in Turkish or English (other languages with a notarised or consular-approved Turkish translation).",
+        "english": "An English certificate is not required to apply. For English-taught programmes, TOEFL iBT 72, PTE Academic 55, Cambridge CAE grade C or YDS/ÜDS/KPDS 60 (results from the last two years) exempts you from the English preparatory year. Without one, you can pass the university's English Proficiency Exam at the start of the year; otherwise you study one year of intensive English preparatory education (not counted in the study period).",
+        "language": null,
+        "special": null,
+        "required_documents": "High-school diploma or temporary graduation certificate\nHigh-school transcript showing all courses and grades\nPassport pages with photo and identity details\nHigh-school leaving exam certificate (Abitur, IB, GCE, Tawjihi etc.), if any\nBank receipt for the USD 30 application fee (applicant's name and passport number on it)\nAt enrolment: original diploma and transcript in Turkish, diploma equivalence certificate (Denklik), original passport, university-entrance exam result from the last two years (SAT, YÖS etc.) and English certificate if any, residence permit or student visa, health insurance, tuition payment receipt, 4 photos (4.5 x 6 cm), proof of funds of at least one year's tuition",
+        "gpa_min": null,
+        "ielts": null,
+        "toefl": 72,
+        "duolingo": null,
+        "pte": 55,
+        "languagecert": null,
+        "min_age": null,
+        "max_age": null,
+        "exam_required": false,
+        "interview_required": false,
+        "gre_required": false,
+        "gmat_required": false,
+        "work_experience_required": false,
+        "supervisor_letter_needed": false,
+        "other": null
+      },
+      "description": "The Bachelor of Computer Engineering program at Alanya University equips students with essential skills in software and hardware design, programming, and system integration. This program prepares graduates for a dynamic career in technology and innovation.",
+      "overview": "The Computer Engineering program covers a broad range of topics, including computer systems, software development, and network design. It is ideal for individuals passionate about technology and problem-solving. Students engage in practical learning experiences, preparing them for real-world challenges in the tech industry.",
+      "curriculum": [
+        "Computer Systems Architecture",
+        "Data Structures and Algorithms",
+        "Software Engineering",
+        "Database Management Systems",
+        "Computer Networks",
+        "Operating Systems",
+        "Embedded Systems"
+      ],
+      "career_prospects": [
+        "Software Developer",
+        "Systems Analyst",
+        "Network Engineer",
+        "Database Administrator",
+        "Embedded Systems Engineer"
+      ],
+      "faqs": [
+        {
+          "q": "What degree will I earn from this program?",
+          "a": "You will earn a Bachelor of Computer Engineering degree upon successful completion of the program."
+        },
+        {
+          "q": "Is this program taught in English?",
+          "a": "Yes, the Bachelor of Computer Engineering program is fully taught in English."
+        },
+        {
+          "q": "What is the location of Alanya University?",
+          "a": "Alanya University is located in Alanya, Turkey, a beautiful coastal city."
+        },
+        {
+          "q": "When can I start this program?",
+          "a": "The program has intakes in January and August."
+        }
+      ],
+      "updated_at": "2026-10-15T06:00:50.037Z"
+    },
+    {
+      "id": "cmqwkgan6025mnwqooncsfshe",
+      "name": "Computer Programming (Turkish)",
+      "original_name": "Associate of Computer Programming (Turkish)",
+      "url": "https://sitconnect.net/programs/computer-programming-turkish--cmqwkgan6025mnwqooncsfshe",
+      "university": {
+        "id": "cmqwkcxkn00a9nwqo00ckqui7",
+        "name": "Alanya University",
+        "slug": "alanya-university"
+      },
+      "city": "Antalya",
+      "degree": "Associate Degree",
+      "language": "Turkish",
+      "faculty": "School Of Technical",
+      "field": "Computer Science & IT",
+      "study_areas": [
+        "technology",
+        "science"
+      ],
+      "duration_years": 2,
+      "education_type": "Full-time, On-campus",
+      "delivery_mode": null,
+      "credits": null,
+      "tuition": {
+        "currency": "USD",
+        "period": "per_year",
+        "official": 4500,
+        "current": 3150,
+        "current_label": "Current discounted tuition",
+        "saving": 1350,
+        "discount_percent": 30.0,
+        "usd_per_year": 3150,
+        "tuition_in_advance": false,
+        "offers": [
+          {
+            "name": "Current discounted tuition",
+            "offerType": "legacy_discount",
+            "amount": 3150,
+            "currency": "USD",
+            "period": "per_year",
+            "discountPercentage": null,
+            "paymentMode": null,
+            "isConditional": false,
+            "conditionSummary": null,
+            "nationalities": [],
+            "validFrom": null,
+            "validUntil": null,
+            "installments": []
+          }
+        ]
+      },
+      "application": {
+        "accepting_applications": false,
+        "status": "MANUALLY_CLOSED",
+        "status_message": "This intake is closed.",
+        "opens_at": null,
+        "deadline_at": "2026-11-30T20:59:59.000Z",
+        "intakes": "January, August",
+        "next_intake": null,
+        "intake_offerings": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "deposit_amount": null,
+        "scholarship_chance": null,
+        "has_scholarship": false,
+        "has_discount": true
+      },
+      "requirements": {
+        "entry": "Always needed: a high-school diploma (or a temporary graduation certificate for new graduates). The university publishes no minimum grade: each application is examined individually and admitted students receive an acceptance letter. Exam scores are optional: you may submit a high-school leaving exam (Abitur, IB, GCE, Tawjihi etc.) or a university-entrance exam from the last two years (SAT, YÖS etc.), but none is required. Applications are made online with a non-refundable USD 30 application fee; documents must be in Turkish or English (other languages with a notarised or consular-approved Turkish translation).",
+        "english": null,
+        "language": "A Turkish certificate is not required to apply. For Turkish-taught programmes, a Turkish Proficiency Certificate at C1 (TÖMER) from an official Turkish institution or university is needed to start the department; students without it are given a limited period to obtain it, after which registration is cancelled. Not required from graduates of a Turkish high school (in Türkiye or abroad).",
+        "special": null,
+        "required_documents": "High-school diploma or temporary graduation certificate\nHigh-school transcript showing all courses and grades\nPassport pages with photo and identity details\nHigh-school leaving exam certificate (Abitur, IB, GCE, Tawjihi etc.), if any\nBank receipt for the USD 30 application fee (applicant's name and passport number on it)\nAt enrolment: original diploma and transcript in Turkish, diploma equivalence certificate (Denklik), original passport, university-entrance exam result from the last two years (SAT, YÖS etc.) and English certificate if any, residence permit or student visa, health insurance, tuition payment receipt, 4 photos (4.5 x 6 cm), proof of funds of at least one year's tuition",
+        "gpa_min": null,
+        "ielts": null,
+        "toefl": null,
+        "duolingo": null,
+        "pte": null,
+        "languagecert": null,
+        "min_age": null,
+        "max_age": null,
+        "exam_required": false,
+        "interview_required": false,
+        "gre_required": false,
+        "gmat_required": false,
+        "work_experience_required": false,
+        "supervisor_letter_needed": false,
+        "other": [
+          {
+            "id": "cmrqlamwc3ipamhrs6jwdm710",
+            "programId": "cmqwkgan6025mnwqooncsfshe",
+            "requirementTypeId": "cmq6hf6xe0001ppynmbg8p4oi",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:37:01.899Z",
+            "updatedAt": "2026-07-18T16:37:01.899Z"
+          },
+          {
+            "id": "cmrqlamwc3ipbmhrssdez570n",
+            "programId": "cmqwkgan6025mnwqooncsfshe",
+            "requirementTypeId": "cmq6hf71g0003ppynnhlex8td",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:37:01.899Z",
+            "updatedAt": "2026-07-18T16:37:01.899Z"
+          },
+          {
+            "id": "cmrqlamwc3ipcmhrshmqdy27a",
+            "programId": "cmqwkgan6025mnwqooncsfshe",
+            "requirementTypeId": "cmrfyla4q0027j224p1rse482",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:37:01.899Z",
+            "updatedAt": "2026-07-18T17:54:43.901Z"
+          },
+          {
+            "id": "cmrqlamwc3ipdmhrspw42xsuu",
+            "programId": "cmqwkgan6025mnwqooncsfshe",
+            "requirementTypeId": "cmrkrnsls00ptffq16witmqir",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:37:01.899Z",
+            "updatedAt": "2026-07-18T16:37:01.899Z"
+          },
+          {
+            "id": "cmrqlamwc3ipemhrs8brty3v4",
+            "programId": "cmqwkgan6025mnwqooncsfshe",
+            "requirementTypeId": "cmpjrktus001jcz2m7h36iqtf",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:37:01.899Z",
+            "updatedAt": "2026-07-18T17:54:43.820Z"
+          },
+          {
+            "id": "cmrqlamwc3ipfmhrshxmeetr9",
+            "programId": "cmqwkgan6025mnwqooncsfshe",
+            "requirementTypeId": "cmq5obqdm005a60yzb339d2re",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:37:01.899Z",
+            "updatedAt": "2026-07-18T16:37:01.899Z"
+          },
+          {
+            "id": "cmrqlamwc3ipgmhrs8l5bp4x8",
+            "programId": "cmqwkgan6025mnwqooncsfshe",
+            "requirementTypeId": "cmq5oc2te005d60yzabdewr57",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:37:01.899Z",
+            "updatedAt": "2026-07-18T16:37:01.899Z"
+          },
+          {
+            "id": "cmrqlamwc3iphmhrsoz3jj24w",
+            "programId": "cmqwkgan6025mnwqooncsfshe",
+            "requirementTypeId": "cmpjrkus7001lcz2m93qng768",
+            "isRequired": false,
+            "createdAt": "2026-07-18T16:37:01.899Z",
+            "updatedAt": "2026-07-18T16:37:01.899Z"
+          },
+          {
+            "id": "cmrqlamwc3ipimhrsvl9ynlgo",
+            "programId": "cmqwkgan6025mnwqooncsfshe",
+            "requirementTypeId": "cmq6hf75i0005ppynx2p8ccgj",
+            "isRequired": false,
+            "createdAt": "2026-07-18T16:37:01.899Z",
+            "updatedAt": "2026-07-18T16:37:01.899Z"
+          }
+        ]
+      },
+      "description": "The Associate of Computer Programming program at Alanya University equips students with essential programming skills and knowledge. Located in beautiful Alanya, Turkey, this program prepares graduates for a dynamic career in technology.",
+      "overview": "The Computer Programming program covers a wide range of topics including software development, database management, and web programming. It is suitable for individuals interested in technology and problem-solving. Students engage in hands-on learning, gaining practical skills that are vital for success in the tech industry.",
+      "curriculum": [
+        "Introduction to Programming",
+        "Web Development",
+        "Database Management",
+        "Software Engineering",
+        "Mobile Application Development",
+        "Computer Networks"
+      ],
+      "career_prospects": [
+        "Software Developer",
+        "Web Developer",
+        "Database Administrator",
+        "IT Support Specialist",
+        "Mobile App Developer"
+      ],
+      "faqs": [
+        {
+          "q": "What is the duration of the Associate of Computer Programming program?",
+          "a": "The program typically lasts for two years."
+        },
+        {
+          "q": "What language is the program taught in?",
+          "a": "The program is taught in Turkish."
+        },
+        {
+          "q": "Where is Alanya University located?",
+          "a": "Alanya University is located in Alanya, Turkey, a beautiful coastal city."
+        },
+        {
+          "q": "Are there opportunities for internships during the program?",
+          "a": "Yes, students often have opportunities for internships to gain practical experience."
+        }
+      ],
+      "updated_at": "2026-10-15T06:00:51.789Z"
+    },
+    {
+      "id": "cmqwkgan6025nnwqoy4zxi870",
+      "name": "Cookery (Turkish)",
+      "original_name": "Associate of Cookery (Turkish)",
+      "url": "https://sitconnect.net/programs/cookery-turkish--cmqwkgan6025nnwqoy4zxi870",
+      "university": {
+        "id": "cmqwkcxkn00a9nwqo00ckqui7",
+        "name": "Alanya University",
+        "slug": "alanya-university"
+      },
+      "city": "Antalya",
+      "degree": "Associate Degree",
+      "language": "Turkish",
+      "faculty": "Faculty Of Media and Design",
+      "field": "Arts & Design",
+      "study_areas": [
+        "design",
+        "media"
+      ],
+      "duration_years": 2,
+      "education_type": "Full-time, On-campus",
+      "delivery_mode": null,
+      "credits": null,
+      "tuition": {
+        "currency": "USD",
+        "period": "per_year",
+        "official": 4500,
+        "current": 3150,
+        "current_label": "Current discounted tuition",
+        "saving": 1350,
+        "discount_percent": 30.0,
+        "usd_per_year": 3150,
+        "tuition_in_advance": false,
+        "offers": [
+          {
+            "name": "Current discounted tuition",
+            "offerType": "legacy_discount",
+            "amount": 3150,
+            "currency": "USD",
+            "period": "per_year",
+            "discountPercentage": null,
+            "paymentMode": null,
+            "isConditional": false,
+            "conditionSummary": null,
+            "nationalities": [],
+            "validFrom": null,
+            "validUntil": null,
+            "installments": []
+          }
+        ]
+      },
+      "application": {
+        "accepting_applications": false,
+        "status": "MANUALLY_CLOSED",
+        "status_message": "This intake is closed.",
+        "opens_at": null,
+        "deadline_at": "2026-11-30T20:59:59.000Z",
+        "intakes": "January, August",
+        "next_intake": null,
+        "intake_offerings": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "deposit_amount": null,
+        "scholarship_chance": null,
+        "has_scholarship": false,
+        "has_discount": true
+      },
+      "requirements": {
+        "entry": "Always needed: a high-school diploma (or a temporary graduation certificate for new graduates). The university publishes no minimum grade: each application is examined individually and admitted students receive an acceptance letter. Exam scores are optional: you may submit a high-school leaving exam (Abitur, IB, GCE, Tawjihi etc.) or a university-entrance exam from the last two years (SAT, YÖS etc.), but none is required. Applications are made online with a non-refundable USD 30 application fee; documents must be in Turkish or English (other languages with a notarised or consular-approved Turkish translation).",
+        "english": null,
+        "language": "A Turkish certificate is not required to apply. For Turkish-taught programmes, a Turkish Proficiency Certificate at C1 (TÖMER) from an official Turkish institution or university is needed to start the department; students without it are given a limited period to obtain it, after which registration is cancelled. Not required from graduates of a Turkish high school (in Türkiye or abroad).",
+        "special": null,
+        "required_documents": "High-school diploma or temporary graduation certificate\nHigh-school transcript showing all courses and grades\nPassport pages with photo and identity details\nHigh-school leaving exam certificate (Abitur, IB, GCE, Tawjihi etc.), if any\nBank receipt for the USD 30 application fee (applicant's name and passport number on it)\nAt enrolment: original diploma and transcript in Turkish, diploma equivalence certificate (Denklik), original passport, university-entrance exam result from the last two years (SAT, YÖS etc.) and English certificate if any, residence permit or student visa, health insurance, tuition payment receipt, 4 photos (4.5 x 6 cm), proof of funds of at least one year's tuition",
+        "gpa_min": null,
+        "ielts": null,
+        "toefl": null,
+        "duolingo": null,
+        "pte": null,
+        "languagecert": null,
+        "min_age": null,
+        "max_age": null,
+        "exam_required": false,
+        "interview_required": false,
+        "gre_required": false,
+        "gmat_required": false,
+        "work_experience_required": false,
+        "supervisor_letter_needed": false,
+        "other": [
+          {
+            "id": "cmrqks0dr37zjmhrsy3ay93o6",
+            "programId": "cmqwkgan6025nnwqoy4zxi870",
+            "requirementTypeId": "cmq6hf6xe0001ppynmbg8p4oi",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:22:32.908Z",
+            "updatedAt": "2026-07-18T16:22:32.908Z"
+          },
+          {
+            "id": "cmrqks0dr37zkmhrsr7agjkxy",
+            "programId": "cmqwkgan6025nnwqoy4zxi870",
+            "requirementTypeId": "cmq6hf71g0003ppynnhlex8td",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:22:32.908Z",
+            "updatedAt": "2026-07-18T16:22:32.908Z"
+          },
+          {
+            "id": "cmrqks0dr37zmmhrs2wchd1fb",
+            "programId": "cmqwkgan6025nnwqoy4zxi870",
+            "requirementTypeId": "cmrkrnsls00ptffq16witmqir",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:22:32.908Z",
+            "updatedAt": "2026-07-18T16:22:32.908Z"
+          },
+          {
+            "id": "cmrqks0dr37znmhrs28quof6r",
+            "programId": "cmqwkgan6025nnwqoy4zxi870",
+            "requirementTypeId": "cmpjrktus001jcz2m7h36iqtf",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:22:32.908Z",
+            "updatedAt": "2026-07-18T17:49:21.960Z"
+          },
+          {
+            "id": "cmrqks0dr37zomhrsxa0akc5s",
+            "programId": "cmqwkgan6025nnwqoy4zxi870",
+            "requirementTypeId": "cmq5obqdm005a60yzb339d2re",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:22:32.908Z",
+            "updatedAt": "2026-07-18T16:22:32.908Z"
+          },
+          {
+            "id": "cmrqks0dr37zpmhrsh7mr5rh1",
+            "programId": "cmqwkgan6025nnwqoy4zxi870",
+            "requirementTypeId": "cmq5oc2te005d60yzabdewr57",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:22:32.908Z",
+            "updatedAt": "2026-07-18T16:22:32.908Z"
+          },
+          {
+            "id": "cmrqks0dr37zqmhrsfeagltem",
+            "programId": "cmqwkgan6025nnwqoy4zxi870",
+            "requirementTypeId": "cmpjrkus7001lcz2m93qng768",
+            "isRequired": false,
+            "createdAt": "2026-07-18T16:22:32.908Z",
+            "updatedAt": "2026-07-18T16:22:32.908Z"
+          },
+          {
+            "id": "cmrqks0dr37zrmhrs9kvb98ye",
+            "programId": "cmqwkgan6025nnwqoy4zxi870",
+            "requirementTypeId": "cmq6hf75i0005ppynx2p8ccgj",
+            "isRequired": false,
+            "createdAt": "2026-07-18T16:22:32.908Z",
+            "updatedAt": "2026-07-18T16:22:32.908Z"
+          },
+          {
+            "id": "cmrqks0dr37zlmhrsot5hvo2y",
+            "programId": "cmqwkgan6025nnwqoy4zxi870",
+            "requirementTypeId": "cmrfyla4q0027j224p1rse482",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:22:32.908Z",
+            "updatedAt": "2026-07-18T17:49:22.042Z"
+          }
+        ]
+      },
+      "description": "The Associate of Cookery program at Alanya University equips students with essential culinary skills and knowledge, preparing them for a successful career in the food industry. Students will learn various cooking techniques and kitchen management practices in a vibrant learning environment.",
+      "overview": "The Cookery program focuses on culinary arts, including food preparation, presentation, and kitchen management. It is ideal for individuals passionate about cooking and looking to develop their skills in a professional setting. Students engage in hands-on learning experiences, gaining practical knowledge and techniques to excel in the culinary field.",
+      "curriculum": [
+        "Culinary Techniques",
+        "Food Safety and Hygiene",
+        "Kitchen Management",
+        "Pastry Arts",
+        "International Cuisine",
+        "Menu Planning"
+      ],
+      "career_prospects": [
+        "Chef",
+        "Pastry Chef",
+        "Catering Manager",
+        "Restaurant Manager",
+        "Food Stylist"
+      ],
+      "faqs": [
+        {
+          "q": "What is the duration of the Associate of Cookery program?",
+          "a": "The program typically lasts for two years."
+        },
+        {
+          "q": "What language is the program taught in?",
+          "a": "The program is taught in Turkish."
+        },
+        {
+          "q": "Where is Alanya University located?",
+          "a": "Alanya University is located in Alanya, Turkey."
+        },
+        {
+          "q": "Are there any internship opportunities in this program?",
+          "a": "Yes, students may have opportunities for internships to gain practical experience."
+        }
+      ],
+      "updated_at": "2026-10-15T06:00:51.963Z"
+    },
+    {
+      "id": "cmqwkgan5024hnwqoj8svwyw4",
+      "name": "Gastronomy and Culinary Arts",
+      "original_name": "Bachelor of Gastronomy and Culinary Arts (Turkish)",
+      "url": "https://sitconnect.net/programs/gastronomy-and-culinary-arts--cmqwkgan5024hnwqoj8svwyw4",
+      "university": {
+        "id": "cmqwkcxkn00a9nwqo00ckqui7",
+        "name": "Alanya University",
+        "slug": "alanya-university"
+      },
+      "city": "Antalya",
+      "degree": "Bachelor's Degree",
+      "language": "Turkish",
+      "faculty": "Burhaniye Faculty of Applied Sciences",
+      "field": "Arts & Design",
+      "study_areas": [
+        "design",
+        "tourism",
+        "science"
+      ],
+      "duration_years": 4,
+      "education_type": "Full-time, On-campus",
+      "delivery_mode": null,
+      "credits": null,
+      "tuition": {
+        "currency": "USD",
+        "period": "per_year",
+        "official": 6000,
+        "current": 4200,
+        "current_label": "Current discounted tuition",
+        "saving": 1800,
+        "discount_percent": 30.0,
+        "usd_per_year": 4200,
+        "tuition_in_advance": false,
+        "offers": [
+          {
+            "name": "Current discounted tuition",
+            "offerType": "legacy_discount",
+            "amount": 4200,
+            "currency": "USD",
+            "period": "per_year",
+            "discountPercentage": null,
+            "paymentMode": null,
+            "isConditional": false,
+            "conditionSummary": null,
+            "nationalities": [],
+            "validFrom": null,
+            "validUntil": null,
+            "installments": []
+          }
+        ]
+      },
+      "application": {
+        "accepting_applications": false,
+        "status": "MANUALLY_CLOSED",
+        "status_message": "This intake is closed.",
+        "opens_at": null,
+        "deadline_at": "2026-11-30T20:59:59.000Z",
+        "intakes": "January, August",
+        "next_intake": null,
+        "intake_offerings": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "deposit_amount": null,
+        "scholarship_chance": null,
+        "has_scholarship": false,
+        "has_discount": true
+      },
+      "requirements": {
+        "entry": "Always needed: a high-school diploma (or a temporary graduation certificate for new graduates). The university publishes no minimum grade: each application is examined individually and admitted students receive an acceptance letter. Exam scores are optional: you may submit a high-school leaving exam (Abitur, IB, GCE, Tawjihi etc.) or a university-entrance exam from the last two years (SAT, YÖS etc.), but none is required. Applications are made online with a non-refundable USD 30 application fee; documents must be in Turkish or English (other languages with a notarised or consular-approved Turkish translation).",
+        "english": null,
+        "language": "A Turkish certificate is not required to apply. For Turkish-taught programmes, a Turkish Proficiency Certificate at C1 (TÖMER) from an official Turkish institution or university is needed to start the department; students without it are given a limited period to obtain it, after which registration is cancelled. Not required from graduates of a Turkish high school (in Türkiye or abroad).",
+        "special": null,
+        "required_documents": "High-school diploma or temporary graduation certificate\nHigh-school transcript showing all courses and grades\nPassport pages with photo and identity details\nHigh-school leaving exam certificate (Abitur, IB, GCE, Tawjihi etc.), if any\nBank receipt for the USD 30 application fee (applicant's name and passport number on it)\nAt enrolment: original diploma and transcript in Turkish, diploma equivalence certificate (Denklik), original passport, university-entrance exam result from the last two years (SAT, YÖS etc.) and English certificate if any, residence permit or student visa, health insurance, tuition payment receipt, 4 photos (4.5 x 6 cm), proof of funds of at least one year's tuition",
+        "gpa_min": null,
+        "ielts": null,
+        "toefl": null,
+        "duolingo": null,
+        "pte": null,
+        "languagecert": null,
+        "min_age": null,
+        "max_age": null,
+        "exam_required": false,
+        "interview_required": false,
+        "gre_required": false,
+        "gmat_required": false,
+        "work_experience_required": false,
+        "supervisor_letter_needed": false,
+        "other": null
+      },
+      "description": "Explore the art of cooking and the science of gastronomy in this dynamic program. Students will develop culinary skills and gain insights into food culture, sustainability, and innovation in the culinary field.",
+      "overview": "The Gastronomy and Culinary Arts program covers a blend of culinary techniques, food science, and cultural studies. It is ideal for those passionate about food and cooking, offering hands-on experience and theoretical knowledge. Students will engage in practical cooking sessions, food styling, and explore the impact of gastronomy on society.",
+      "curriculum": [
+        "Culinary Techniques",
+        "Food Science",
+        "Food Culture",
+        "Sustainable Gastronomy",
+        "Culinary Management"
+      ],
+      "career_prospects": [
+        "Chef",
+        "Culinary Manager",
+        "Food Stylist",
+        "Restaurant Consultant",
+        "Food Writer"
+      ],
+      "faqs": [
+        {
+          "q": "What degree will I earn from this program?",
+          "a": "You will earn a Bachelor's degree in Gastronomy and Culinary Arts from Alanya University."
+        },
+        {
+          "q": "What is the location of Alanya University?",
+          "a": "Alanya University is located in Alanya, Turkey, a beautiful coastal city known for its rich culture and history."
+        },
+        {
+          "q": "What language is the program taught in?",
+          "a": "The program is taught in Turkish."
+        },
+        {
+          "q": "When are the intakes for this program?",
+          "a": "The program has intakes in January and August."
+        }
+      ],
+      "updated_at": "2026-10-15T06:00:50.308Z"
+    },
+    {
+      "id": "cmqwkgan4023xnwqopeb4uzio",
+      "name": "Interior Architecture and Environmental Design",
+      "original_name": "Bachelor of Interior Architecture and Environmental Design (Turkish)",
+      "url": "https://sitconnect.net/programs/interior-architecture-and-environmental-design--cmqwkgan4023xnwqopeb4uzio",
+      "university": {
+        "id": "cmqwkcxkn00a9nwqo00ckqui7",
+        "name": "Alanya University",
+        "slug": "alanya-university"
+      },
+      "city": "Antalya",
+      "degree": "Bachelor's Degree",
+      "language": "Turkish",
+      "faculty": "Faculty Of Architecture",
+      "field": "Architecture",
+      "study_areas": [
+        "design",
+        "science"
+      ],
+      "duration_years": 4,
+      "education_type": "Full-time, On-campus",
+      "delivery_mode": null,
+      "credits": null,
+      "tuition": {
+        "currency": "USD",
+        "period": "per_year",
+        "official": 7000,
+        "current": 4900,
+        "current_label": "Current discounted tuition",
+        "saving": 2100,
+        "discount_percent": 30.0,
+        "usd_per_year": 4900,
+        "tuition_in_advance": false,
+        "offers": [
+          {
+            "name": "Current discounted tuition",
+            "offerType": "legacy_discount",
+            "amount": 4900,
+            "currency": "USD",
+            "period": "per_year",
+            "discountPercentage": null,
+            "paymentMode": null,
+            "isConditional": false,
+            "conditionSummary": null,
+            "nationalities": [],
+            "validFrom": null,
+            "validUntil": null,
+            "installments": []
+          }
+        ]
+      },
+      "application": {
+        "accepting_applications": false,
+        "status": "MANUALLY_CLOSED",
+        "status_message": "This intake is closed.",
+        "opens_at": null,
+        "deadline_at": "2026-11-30T20:59:59.000Z",
+        "intakes": "January, August",
+        "next_intake": null,
+        "intake_offerings": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "deposit_amount": null,
+        "scholarship_chance": null,
+        "has_scholarship": false,
+        "has_discount": true
+      },
+      "requirements": {
+        "entry": "Always needed: a high-school diploma (or a temporary graduation certificate for new graduates). The university publishes no minimum grade: each application is examined individually and admitted students receive an acceptance letter. Exam scores are optional: you may submit a high-school leaving exam (Abitur, IB, GCE, Tawjihi etc.) or a university-entrance exam from the last two years (SAT, YÖS etc.), but none is required. Applications are made online with a non-refundable USD 30 application fee; documents must be in Turkish or English (other languages with a notarised or consular-approved Turkish translation).",
+        "english": null,
+        "language": "A Turkish certificate is not required to apply. For Turkish-taught programmes, a Turkish Proficiency Certificate at C1 (TÖMER) from an official Turkish institution or university is needed to start the department; students without it are given a limited period to obtain it, after which registration is cancelled. Not required from graduates of a Turkish high school (in Türkiye or abroad).",
+        "special": null,
+        "required_documents": "High-school diploma or temporary graduation certificate\nHigh-school transcript showing all courses and grades\nPassport pages with photo and identity details\nHigh-school leaving exam certificate (Abitur, IB, GCE, Tawjihi etc.), if any\nBank receipt for the USD 30 application fee (applicant's name and passport number on it)\nAt enrolment: original diploma and transcript in Turkish, diploma equivalence certificate (Denklik), original passport, university-entrance exam result from the last two years (SAT, YÖS etc.) and English certificate if any, residence permit or student visa, health insurance, tuition payment receipt, 4 photos (4.5 x 6 cm), proof of funds of at least one year's tuition",
+        "gpa_min": null,
+        "ielts": null,
+        "toefl": null,
+        "duolingo": null,
+        "pte": null,
+        "languagecert": null,
+        "min_age": null,
+        "max_age": null,
+        "exam_required": false,
+        "interview_required": false,
+        "gre_required": false,
+        "gmat_required": false,
+        "work_experience_required": false,
+        "supervisor_letter_needed": false,
+        "other": null
+      },
+      "description": "Explore the dynamic field of Interior Architecture and Environmental Design at Alanya University. This program combines creativity with technical skills, preparing students to design functional and aesthetically pleasing spaces.",
+      "overview": "The Interior Architecture and Environmental Design program focuses on the design and functionality of interior spaces, considering environmental sustainability. It suits creative individuals interested in architecture and design, offering hands-on learning experiences and opportunities to develop innovative solutions for various environments.",
+      "curriculum": [
+        "Design Fundamentals",
+        "Sustainable Design",
+        "Interior Materials and Finishes",
+        "Lighting Design",
+        "Space Planning",
+        "Building Systems and Codes"
+      ],
+      "career_prospects": [
+        "Interior Designer",
+        "Environmental Designer",
+        "Space Planner",
+        "Design Consultant",
+        "Project Manager"
+      ],
+      "faqs": [
+        {
+          "q": "What degree will I earn?",
+          "a": "You will earn a Bachelor’s degree in Interior Architecture and Environmental Design."
+        },
+        {
+          "q": "What is the focus of this program?",
+          "a": "The program focuses on designing functional and sustainable interior spaces."
+        },
+        {
+          "q": "Where is Alanya University located?",
+          "a": "Alanya University is located in Alanya, Turkey, a beautiful coastal city."
+        },
+        {
+          "q": "What language is the program taught in?",
+          "a": "The program is taught in Turkish."
+        }
+      ],
+      "updated_at": "2026-10-15T06:00:50.486Z"
+    },
+    {
+      "id": "cmqwkgan6025pnwqo61d9a8u2",
+      "name": "Physiotherapy",
+      "original_name": "Associate of Physiotherapy (Turkish)",
+      "url": "https://sitconnect.net/programs/physiotherapy--cmqwkgan6025pnwqo61d9a8u2",
+      "university": {
+        "id": "cmqwkcxkn00a9nwqo00ckqui7",
+        "name": "Alanya University",
+        "slug": "alanya-university"
+      },
+      "city": "Antalya",
+      "degree": "Associate Degree",
+      "language": "Turkish",
+      "faculty": "Vocational School",
+      "field": "Medicine & Health",
+      "study_areas": [
+        "health"
+      ],
+      "duration_years": 2,
+      "education_type": "Full-time, On-campus",
+      "delivery_mode": null,
+      "credits": null,
+      "tuition": {
+        "currency": "USD",
+        "period": "per_year",
+        "official": 4500,
+        "current": 3150,
+        "current_label": "Current discounted tuition",
+        "saving": 1350,
+        "discount_percent": 30.0,
+        "usd_per_year": 3150,
+        "tuition_in_advance": false,
+        "offers": [
+          {
+            "name": "Current discounted tuition",
+            "offerType": "legacy_discount",
+            "amount": 3150,
+            "currency": "USD",
+            "period": "per_year",
+            "discountPercentage": null,
+            "paymentMode": null,
+            "isConditional": false,
+            "conditionSummary": null,
+            "nationalities": [],
+            "validFrom": null,
+            "validUntil": null,
+            "installments": []
+          }
+        ]
+      },
+      "application": {
+        "accepting_applications": false,
+        "status": "MANUALLY_CLOSED",
+        "status_message": "This intake is closed.",
+        "opens_at": null,
+        "deadline_at": "2026-11-30T20:59:59.000Z",
+        "intakes": "January, August",
+        "next_intake": null,
+        "intake_offerings": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "deposit_amount": null,
+        "scholarship_chance": null,
+        "has_scholarship": false,
+        "has_discount": true
+      },
+      "requirements": {
+        "entry": "Always needed: a high-school diploma (or a temporary graduation certificate for new graduates). The university publishes no minimum grade: each application is examined individually and admitted students receive an acceptance letter. Exam scores are optional: you may submit a high-school leaving exam (Abitur, IB, GCE, Tawjihi etc.) or a university-entrance exam from the last two years (SAT, YÖS etc.), but none is required. Applications are made online with a non-refundable USD 30 application fee; documents must be in Turkish or English (other languages with a notarised or consular-approved Turkish translation).",
+        "english": null,
+        "language": "A Turkish certificate is not required to apply. For Turkish-taught programmes, a Turkish Proficiency Certificate at C1 (TÖMER) from an official Turkish institution or university is needed to start the department; students without it are given a limited period to obtain it, after which registration is cancelled. Not required from graduates of a Turkish high school (in Türkiye or abroad).",
+        "special": null,
+        "required_documents": "High-school diploma or temporary graduation certificate\nHigh-school transcript showing all courses and grades\nPassport pages with photo and identity details\nHigh-school leaving exam certificate (Abitur, IB, GCE, Tawjihi etc.), if any\nBank receipt for the USD 30 application fee (applicant's name and passport number on it)\nAt enrolment: original diploma and transcript in Turkish, diploma equivalence certificate (Denklik), original passport, university-entrance exam result from the last two years (SAT, YÖS etc.) and English certificate if any, residence permit or student visa, health insurance, tuition payment receipt, 4 photos (4.5 x 6 cm), proof of funds of at least one year's tuition",
+        "gpa_min": null,
+        "ielts": null,
+        "toefl": null,
+        "duolingo": null,
+        "pte": null,
+        "languagecert": null,
+        "min_age": null,
+        "max_age": null,
+        "exam_required": false,
+        "interview_required": false,
+        "gre_required": false,
+        "gmat_required": false,
+        "work_experience_required": false,
+        "supervisor_letter_needed": false,
+        "other": [
+          {
+            "id": "cmrqks9j2384jmhrsmfufnw3c",
+            "programId": "cmqwkgan6025pnwqo61d9a8u2",
+            "requirementTypeId": "cmq6hf6xe0001ppynmbg8p4oi",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:22:44.764Z",
+            "updatedAt": "2026-07-18T16:22:44.764Z"
+          },
+          {
+            "id": "cmrqks9j2384kmhrsexw5elkq",
+            "programId": "cmqwkgan6025pnwqo61d9a8u2",
+            "requirementTypeId": "cmq6hf71g0003ppynnhlex8td",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:22:44.764Z",
+            "updatedAt": "2026-07-18T16:22:44.764Z"
+          },
+          {
+            "id": "cmrqks9j2384lmhrs74onph6v",
+            "programId": "cmqwkgan6025pnwqo61d9a8u2",
+            "requirementTypeId": "cmrfyla4q0027j224p1rse482",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:22:44.764Z",
+            "updatedAt": "2026-07-18T17:49:30.942Z"
+          },
+          {
+            "id": "cmrqks9j2384mmhrstnywsixr",
+            "programId": "cmqwkgan6025pnwqo61d9a8u2",
+            "requirementTypeId": "cmrkrnsls00ptffq16witmqir",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:22:44.764Z",
+            "updatedAt": "2026-07-18T16:22:44.764Z"
+          },
+          {
+            "id": "cmrqks9j2384nmhrsvjuaf7zp",
+            "programId": "cmqwkgan6025pnwqo61d9a8u2",
+            "requirementTypeId": "cmpjrktus001jcz2m7h36iqtf",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:22:44.764Z",
+            "updatedAt": "2026-07-18T17:49:30.860Z"
+          },
+          {
+            "id": "cmrqks9j2384omhrsq02cmz3d",
+            "programId": "cmqwkgan6025pnwqo61d9a8u2",
+            "requirementTypeId": "cmq5obqdm005a60yzb339d2re",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:22:44.764Z",
+            "updatedAt": "2026-07-18T16:22:44.764Z"
+          },
+          {
+            "id": "cmrqks9j2384pmhrssx4q0xn3",
+            "programId": "cmqwkgan6025pnwqo61d9a8u2",
+            "requirementTypeId": "cmq5oc2te005d60yzabdewr57",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:22:44.764Z",
+            "updatedAt": "2026-07-18T16:22:44.764Z"
+          },
+          {
+            "id": "cmrqks9j2384qmhrs40ocv62w",
+            "programId": "cmqwkgan6025pnwqo61d9a8u2",
+            "requirementTypeId": "cmpjrkus7001lcz2m93qng768",
+            "isRequired": false,
+            "createdAt": "2026-07-18T16:22:44.764Z",
+            "updatedAt": "2026-07-18T16:22:44.764Z"
+          },
+          {
+            "id": "cmrqks9j2384rmhrsj9ohnkb4",
+            "programId": "cmqwkgan6025pnwqo61d9a8u2",
+            "requirementTypeId": "cmq6hf75i0005ppynx2p8ccgj",
+            "isRequired": false,
+            "createdAt": "2026-07-18T16:22:44.764Z",
+            "updatedAt": "2026-07-18T16:22:44.764Z"
+          }
+        ]
+      },
+      "description": "The Associate of Physiotherapy program at Alanya University equips students with essential skills and knowledge in the field of physiotherapy. This program prepares graduates to support patient recovery and rehabilitation effectively.",
+      "overview": "The Associate of Physiotherapy program focuses on the principles and practices of physiotherapy, preparing students for a rewarding career in healthcare. Ideal for those interested in helping others, the program combines theoretical knowledge with practical experience, fostering a comprehensive understanding of physical rehabilitation and patient care.",
+      "curriculum": [
+        "Anatomy and Physiology",
+        "Kinesiology",
+        "Therapeutic Exercise",
+        "Electrotherapy",
+        "Pathology",
+        "Rehabilitation Techniques"
+      ],
+      "career_prospects": [
+        "Physiotherapy Assistant",
+        "Rehabilitation Aide",
+        "Sports Therapist",
+        "Health and Wellness Coach",
+        "Clinical Physiotherapist"
+      ],
+      "faqs": [
+        {
+          "q": "What is the duration of the Associate of Physiotherapy program?",
+          "a": "The program typically spans two years, covering essential aspects of physiotherapy."
+        },
+        {
+          "q": "Where is Alanya University located?",
+          "a": "Alanya University is situated in Alanya, Turkey, a beautiful coastal city known for its rich culture and history."
+        },
+        {
+          "q": "What language is the program taught in?",
+          "a": "The Associate of Physiotherapy program is taught in Turkish."
+        },
+        {
+          "q": "What are the career opportunities after graduation?",
+          "a": "Graduates can pursue various roles in healthcare settings, including physiotherapy assistants and rehabilitation aides."
+        }
+      ],
+      "updated_at": "2026-10-15T06:00:52.227Z"
+    },
+    {
+      "id": "cmqwkgan4023znwqo1o047610",
+      "name": "Physiotherapy and Rehabilitation",
+      "original_name": "Bachelor of Physiotherapy and Rehabilitation (Turkish)",
+      "url": "https://sitconnect.net/programs/physiotherapy-and-rehabilitation--cmqwkgan4023znwqo1o047610",
+      "university": {
+        "id": "cmqwkcxkn00a9nwqo00ckqui7",
+        "name": "Alanya University",
+        "slug": "alanya-university"
+      },
+      "city": "Antalya",
+      "degree": "Bachelor's Degree",
+      "language": "Turkish",
+      "faculty": "Faculty Of Health Sciences",
+      "field": "Medicine & Health",
+      "study_areas": [
+        "health",
+        "science"
+      ],
+      "duration_years": 4,
+      "education_type": "Full-time, On-campus",
+      "delivery_mode": null,
+      "credits": null,
+      "tuition": {
+        "currency": "USD",
+        "period": "per_year",
+        "official": 7000,
+        "current": 4900,
+        "current_label": "Current discounted tuition",
+        "saving": 2100,
+        "discount_percent": 30.0,
+        "usd_per_year": 4900,
+        "tuition_in_advance": false,
+        "offers": [
+          {
+            "name": "Current discounted tuition",
+            "offerType": "legacy_discount",
+            "amount": 4900,
+            "currency": "USD",
+            "period": "per_year",
+            "discountPercentage": null,
+            "paymentMode": null,
+            "isConditional": false,
+            "conditionSummary": null,
+            "nationalities": [],
+            "validFrom": null,
+            "validUntil": null,
+            "installments": []
+          }
+        ]
+      },
+      "application": {
+        "accepting_applications": false,
+        "status": "MANUALLY_CLOSED",
+        "status_message": "This intake is closed.",
+        "opens_at": null,
+        "deadline_at": "2026-11-30T20:59:59.000Z",
+        "intakes": "January, August",
+        "next_intake": null,
+        "intake_offerings": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "deposit_amount": null,
+        "scholarship_chance": null,
+        "has_scholarship": false,
+        "has_discount": true
+      },
+      "requirements": {
+        "entry": "Always needed: a high-school diploma (or a temporary graduation certificate for new graduates). The university publishes no minimum grade: each application is examined individually and admitted students receive an acceptance letter. Exam scores are optional: you may submit a high-school leaving exam (Abitur, IB, GCE, Tawjihi etc.) or a university-entrance exam from the last two years (SAT, YÖS etc.), but none is required. Applications are made online with a non-refundable USD 30 application fee; documents must be in Turkish or English (other languages with a notarised or consular-approved Turkish translation).",
+        "english": null,
+        "language": "A Turkish certificate is not required to apply. For Turkish-taught programmes, a Turkish Proficiency Certificate at C1 (TÖMER) from an official Turkish institution or university is needed to start the department; students without it are given a limited period to obtain it, after which registration is cancelled. Not required from graduates of a Turkish high school (in Türkiye or abroad).",
+        "special": null,
+        "required_documents": "High-school diploma or temporary graduation certificate\nHigh-school transcript showing all courses and grades\nPassport pages with photo and identity details\nHigh-school leaving exam certificate (Abitur, IB, GCE, Tawjihi etc.), if any\nBank receipt for the USD 30 application fee (applicant's name and passport number on it)\nAt enrolment: original diploma and transcript in Turkish, diploma equivalence certificate (Denklik), original passport, university-entrance exam result from the last two years (SAT, YÖS etc.) and English certificate if any, residence permit or student visa, health insurance, tuition payment receipt, 4 photos (4.5 x 6 cm), proof of funds of at least one year's tuition",
+        "gpa_min": null,
+        "ielts": null,
+        "toefl": null,
+        "duolingo": null,
+        "pte": null,
+        "languagecert": null,
+        "min_age": null,
+        "max_age": null,
+        "exam_required": false,
+        "interview_required": false,
+        "gre_required": false,
+        "gmat_required": false,
+        "work_experience_required": false,
+        "supervisor_letter_needed": false,
+        "other": null
+      },
+      "description": "The Bachelor of Physiotherapy and Rehabilitation program at Alanya University equips students with essential skills to assess and treat physical impairments. This program blends theoretical knowledge with practical experience, preparing graduates for a rewarding career in health and rehabilitation.",
+      "overview": "The field of Physiotherapy and Rehabilitation focuses on restoring movement and function to individuals affected by injury, illness, or disability. This program is ideal for those passionate about helping others regain their physical abilities. Students engage in a mix of theoretical coursework and hands-on practice, ensuring a comprehensive understanding of rehabilitation techniques.",
+      "curriculum": [
+        "Anatomy and Physiology",
+        "Biomechanics",
+        "Pathophysiology",
+        "Therapeutic Exercise",
+        "Electrotherapy",
+        "Manual Therapy",
+        "Rehabilitation Techniques"
+      ],
+      "career_prospects": [
+        "Physiotherapist",
+        "Rehabilitation Specialist",
+        "Sports Therapist",
+        "Clinical Educator",
+        "Health and Wellness Consultant"
+      ],
+      "faqs": [
+        {
+          "q": "What is the duration of the Bachelor of Physiotherapy and Rehabilitation program?",
+          "a": "The program typically spans four years, covering comprehensive training in physiotherapy and rehabilitation."
+        },
+        {
+          "q": "Is the program taught in English?",
+          "a": "The program is taught in Turkish, so proficiency in the language is required for international students."
+        },
+        {
+          "q": "What are the career opportunities after graduation?",
+          "a": "Graduates can pursue various roles, including physiotherapists, rehabilitation specialists, and sports therapists."
+        },
+        {
+          "q": "Where is Alanya University located?",
+          "a": "Alanya University is situated in Alanya, a beautiful coastal city in Turkey, known for its rich history and vibrant culture."
+        }
+      ],
+      "updated_at": "2026-10-15T06:00:50.735Z"
+    },
+    {
+      "id": "cmqwkgan40248nwqos93fxzkx",
+      "name": "Tourism Management (English)",
+      "original_name": "Bachelor of Tourism Management (English)",
+      "url": "https://sitconnect.net/programs/tourism-management-english--cmqwkgan40248nwqos93fxzkx",
+      "university": {
+        "id": "cmqwkcxkn00a9nwqo00ckqui7",
+        "name": "Alanya University",
+        "slug": "alanya-university"
+      },
+      "city": "Antalya",
+      "degree": "Bachelor's Degree",
+      "language": "English",
+      "faculty": "School Of Administration",
+      "field": "Business & Management",
+      "study_areas": [
+        "business",
+        "tourism"
+      ],
+      "duration_years": 4,
+      "education_type": "Full-time, On-campus",
+      "delivery_mode": null,
+      "credits": null,
+      "tuition": {
+        "currency": "USD",
+        "period": "per_year",
+        "official": 6000,
+        "current": 4200,
+        "current_label": "Current discounted tuition",
+        "saving": 1800,
+        "discount_percent": 30.0,
+        "usd_per_year": 4200,
+        "tuition_in_advance": false,
+        "offers": [
+          {
+            "name": "Current discounted tuition",
+            "offerType": "legacy_discount",
+            "amount": 4200,
+            "currency": "USD",
+            "period": "per_year",
+            "discountPercentage": null,
+            "paymentMode": null,
+            "isConditional": false,
+            "conditionSummary": null,
+            "nationalities": [],
+            "validFrom": null,
+            "validUntil": null,
+            "installments": []
+          }
+        ]
+      },
+      "application": {
+        "accepting_applications": false,
+        "status": "MANUALLY_CLOSED",
+        "status_message": "This intake is closed.",
+        "opens_at": null,
+        "deadline_at": "2026-11-30T20:59:59.000Z",
+        "intakes": "January, August",
+        "next_intake": null,
+        "intake_offerings": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "deposit_amount": null,
+        "scholarship_chance": null,
+        "has_scholarship": false,
+        "has_discount": true
+      },
+      "requirements": {
+        "entry": "Always needed: a high-school diploma (or a temporary graduation certificate for new graduates). The university publishes no minimum grade: each application is examined individually and admitted students receive an acceptance letter. Exam scores are optional: you may submit a high-school leaving exam (Abitur, IB, GCE, Tawjihi etc.) or a university-entrance exam from the last two years (SAT, YÖS etc.), but none is required. Applications are made online with a non-refundable USD 30 application fee; documents must be in Turkish or English (other languages with a notarised or consular-approved Turkish translation).",
+        "english": "An English certificate is not required to apply. For English-taught programmes, TOEFL iBT 72, PTE Academic 55, Cambridge CAE grade C or YDS/ÜDS/KPDS 60 (results from the last two years) exempts you from the English preparatory year. Without one, you can pass the university's English Proficiency Exam at the start of the year; otherwise you study one year of intensive English preparatory education (not counted in the study period).",
+        "language": null,
+        "special": null,
+        "required_documents": "High-school diploma or temporary graduation certificate\nHigh-school transcript showing all courses and grades\nPassport pages with photo and identity details\nHigh-school leaving exam certificate (Abitur, IB, GCE, Tawjihi etc.), if any\nBank receipt for the USD 30 application fee (applicant's name and passport number on it)\nAt enrolment: original diploma and transcript in Turkish, diploma equivalence certificate (Denklik), original passport, university-entrance exam result from the last two years (SAT, YÖS etc.) and English certificate if any, residence permit or student visa, health insurance, tuition payment receipt, 4 photos (4.5 x 6 cm), proof of funds of at least one year's tuition",
+        "gpa_min": null,
+        "ielts": null,
+        "toefl": 72,
+        "duolingo": null,
+        "pte": 55,
+        "languagecert": null,
+        "min_age": null,
+        "max_age": null,
+        "exam_required": false,
+        "interview_required": false,
+        "gre_required": false,
+        "gmat_required": false,
+        "work_experience_required": false,
+        "supervisor_letter_needed": false,
+        "other": null
+      },
+      "description": "The Bachelor of Tourism Management program at Alanya University prepares students for a dynamic career in the tourism industry. With a focus on practical skills and theoretical knowledge, students will gain insights into tourism management, marketing, and sustainable practices.",
+      "overview": "This program covers various aspects of tourism, including management, marketing, and sustainability. It is ideal for those who are passionate about travel and hospitality, offering hands-on learning experiences. Students will engage in projects, case studies, and real-world scenarios to develop their skills and knowledge in this vibrant field.",
+      "curriculum": [
+        "Tourism Marketing",
+        "Sustainable Tourism Development",
+        "Event Management",
+        "Hospitality Management",
+        "Tourism Economics",
+        "Cultural Heritage Management"
+      ],
+      "career_prospects": [
+        "Tourism Manager",
+        "Event Coordinator",
+        "Travel Consultant",
+        "Marketing Specialist",
+        "Hospitality Supervisor"
+      ],
+      "faqs": [
+        {
+          "q": "What is the duration of the program?",
+          "a": "The Bachelor of Tourism Management program typically takes four years to complete."
+        },
+        {
+          "q": "What language is the program taught in?",
+          "a": "The program is taught in English."
+        },
+        {
+          "q": "Where is Alanya University located?",
+          "a": "Alanya University is located in Alanya, Turkey, a popular tourist destination."
+        },
+        {
+          "q": "Are there opportunities for internships?",
+          "a": "Yes, the program often includes opportunities for internships in the tourism industry."
+        }
+      ],
+      "updated_at": "2026-10-15T06:00:50.907Z"
+    },
+    {
+      "id": "cmqwkgan40241nwqoxtp3hdwh",
+      "name": "Tourism Management (Turkish)",
+      "original_name": "Bachelor of Tourism Management (Turkish)",
+      "url": "https://sitconnect.net/programs/tourism-management-turkish--cmqwkgan40241nwqoxtp3hdwh",
+      "university": {
+        "id": "cmqwkcxkn00a9nwqo00ckqui7",
+        "name": "Alanya University",
+        "slug": "alanya-university"
+      },
+      "city": "Antalya",
+      "degree": "Bachelor's Degree",
+      "language": "Turkish",
+      "faculty": "Faculty of Tourism",
+      "field": "Business & Management",
+      "study_areas": [
+        "business",
+        "tourism"
+      ],
+      "duration_years": 4,
+      "education_type": "Full-time, On-campus",
+      "delivery_mode": null,
+      "credits": null,
+      "tuition": {
+        "currency": "USD",
+        "period": "per_year",
+        "official": 6000,
+        "current": 4200,
+        "current_label": "Current discounted tuition",
+        "saving": 1800,
+        "discount_percent": 30.0,
+        "usd_per_year": 4200,
+        "tuition_in_advance": false,
+        "offers": [
+          {
+            "name": "Current discounted tuition",
+            "offerType": "legacy_discount",
+            "amount": 4200,
+            "currency": "USD",
+            "period": "per_year",
+            "discountPercentage": null,
+            "paymentMode": null,
+            "isConditional": false,
+            "conditionSummary": null,
+            "nationalities": [],
+            "validFrom": null,
+            "validUntil": null,
+            "installments": []
+          }
+        ]
+      },
+      "application": {
+        "accepting_applications": false,
+        "status": "MANUALLY_CLOSED",
+        "status_message": "This intake is closed.",
+        "opens_at": null,
+        "deadline_at": "2026-11-30T20:59:59.000Z",
+        "intakes": "January, August",
+        "next_intake": null,
+        "intake_offerings": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "deposit_amount": null,
+        "scholarship_chance": null,
+        "has_scholarship": false,
+        "has_discount": true
+      },
+      "requirements": {
+        "entry": "Always needed: a high-school diploma (or a temporary graduation certificate for new graduates). The university publishes no minimum grade: each application is examined individually and admitted students receive an acceptance letter. Exam scores are optional: you may submit a high-school leaving exam (Abitur, IB, GCE, Tawjihi etc.) or a university-entrance exam from the last two years (SAT, YÖS etc.), but none is required. Applications are made online with a non-refundable USD 30 application fee; documents must be in Turkish or English (other languages with a notarised or consular-approved Turkish translation).",
+        "english": null,
+        "language": "A Turkish certificate is not required to apply. For Turkish-taught programmes, a Turkish Proficiency Certificate at C1 (TÖMER) from an official Turkish institution or university is needed to start the department; students without it are given a limited period to obtain it, after which registration is cancelled. Not required from graduates of a Turkish high school (in Türkiye or abroad).",
+        "special": null,
+        "required_documents": "High-school diploma or temporary graduation certificate\nHigh-school transcript showing all courses and grades\nPassport pages with photo and identity details\nHigh-school leaving exam certificate (Abitur, IB, GCE, Tawjihi etc.), if any\nBank receipt for the USD 30 application fee (applicant's name and passport number on it)\nAt enrolment: original diploma and transcript in Turkish, diploma equivalence certificate (Denklik), original passport, university-entrance exam result from the last two years (SAT, YÖS etc.) and English certificate if any, residence permit or student visa, health insurance, tuition payment receipt, 4 photos (4.5 x 6 cm), proof of funds of at least one year's tuition",
+        "gpa_min": null,
+        "ielts": null,
+        "toefl": null,
+        "duolingo": null,
+        "pte": null,
+        "languagecert": null,
+        "min_age": null,
+        "max_age": null,
+        "exam_required": false,
+        "interview_required": false,
+        "gre_required": false,
+        "gmat_required": false,
+        "work_experience_required": false,
+        "supervisor_letter_needed": false,
+        "other": null
+      },
+      "description": "Explore the dynamic field of tourism management at Alanya University. This program equips students with essential skills and knowledge to thrive in the global tourism industry, focusing on practical applications and real-world experiences.",
+      "overview": "The Bachelor of Tourism Management program provides a comprehensive understanding of the tourism sector, covering areas such as hospitality, travel planning, and sustainable tourism. Ideal for those passionate about travel and culture, students engage in hands-on learning, preparing them for diverse roles in the tourism industry.",
+      "curriculum": [
+        "Tourism Marketing",
+        "Sustainable Tourism Development",
+        "Hospitality Management",
+        "Event Management",
+        "Travel Agency Operations",
+        "Tourism Policy and Planning",
+        "Cultural Heritage Management"
+      ],
+      "career_prospects": [
+        "Tourism Manager",
+        "Event Coordinator",
+        "Travel Consultant",
+        "Hotel Manager",
+        "Tour Operator",
+        "Destination Marketing Specialist"
+      ],
+      "faqs": [
+        {
+          "q": "What degree will I earn from this program?",
+          "a": "You will earn a Bachelor's degree in Tourism Management upon successful completion of the program."
+        },
+        {
+          "q": "What is the medium of instruction for this program?",
+          "a": "The medium of instruction is Turkish."
+        },
+        {
+          "q": "Where is Alanya University located?",
+          "a": "Alanya University is located in Alanya, Turkey, a popular tourist destination."
+        },
+        {
+          "q": "When can I apply for this program?",
+          "a": "You can apply for the program during the January or August intake."
+        }
+      ],
+      "updated_at": "2026-10-15T06:00:51.182Z"
+    },
+    {
+      "id": "cmqwkgan6025onwqok1byxjpy",
+      "name": "Tourism and Hotel Management (Turkish)",
+      "original_name": "Associate of Tourism and Hotel Management (Turkish)",
+      "url": "https://sitconnect.net/programs/tourism-and-hotel-management-turkish--cmqwkgan6025onwqok1byxjpy",
+      "university": {
+        "id": "cmqwkcxkn00a9nwqo00ckqui7",
+        "name": "Alanya University",
+        "slug": "alanya-university"
+      },
+      "city": "Antalya",
+      "degree": "Associate Degree",
+      "language": "Turkish",
+      "faculty": "School Of Administration",
+      "field": "Business & Management",
+      "study_areas": [
+        "business",
+        "tourism"
+      ],
+      "duration_years": 2,
+      "education_type": "Full-time, On-campus",
+      "delivery_mode": null,
+      "credits": null,
+      "tuition": {
+        "currency": "USD",
+        "period": "per_year",
+        "official": 4500,
+        "current": 3150,
+        "current_label": "Current discounted tuition",
+        "saving": 1350,
+        "discount_percent": 30.0,
+        "usd_per_year": 3150,
+        "tuition_in_advance": false,
+        "offers": [
+          {
+            "name": "Current discounted tuition",
+            "offerType": "legacy_discount",
+            "amount": 3150,
+            "currency": "USD",
+            "period": "per_year",
+            "discountPercentage": null,
+            "paymentMode": null,
+            "isConditional": false,
+            "conditionSummary": null,
+            "nationalities": [],
+            "validFrom": null,
+            "validUntil": null,
+            "installments": []
+          }
+        ]
+      },
+      "application": {
+        "accepting_applications": false,
+        "status": "MANUALLY_CLOSED",
+        "status_message": "This intake is closed.",
+        "opens_at": null,
+        "deadline_at": "2026-11-30T20:59:59.000Z",
+        "intakes": "January, August",
+        "next_intake": null,
+        "intake_offerings": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "deposit_amount": null,
+        "scholarship_chance": null,
+        "has_scholarship": false,
+        "has_discount": true
+      },
+      "requirements": {
+        "entry": "Always needed: a high-school diploma (or a temporary graduation certificate for new graduates). The university publishes no minimum grade: each application is examined individually and admitted students receive an acceptance letter. Exam scores are optional: you may submit a high-school leaving exam (Abitur, IB, GCE, Tawjihi etc.) or a university-entrance exam from the last two years (SAT, YÖS etc.), but none is required. Applications are made online with a non-refundable USD 30 application fee; documents must be in Turkish or English (other languages with a notarised or consular-approved Turkish translation).",
+        "english": null,
+        "language": "A Turkish certificate is not required to apply. For Turkish-taught programmes, a Turkish Proficiency Certificate at C1 (TÖMER) from an official Turkish institution or university is needed to start the department; students without it are given a limited period to obtain it, after which registration is cancelled. Not required from graduates of a Turkish high school (in Türkiye or abroad).",
+        "special": null,
+        "required_documents": "High-school diploma or temporary graduation certificate\nHigh-school transcript showing all courses and grades\nPassport pages with photo and identity details\nHigh-school leaving exam certificate (Abitur, IB, GCE, Tawjihi etc.), if any\nBank receipt for the USD 30 application fee (applicant's name and passport number on it)\nAt enrolment: original diploma and transcript in Turkish, diploma equivalence certificate (Denklik), original passport, university-entrance exam result from the last two years (SAT, YÖS etc.) and English certificate if any, residence permit or student visa, health insurance, tuition payment receipt, 4 photos (4.5 x 6 cm), proof of funds of at least one year's tuition",
+        "gpa_min": null,
+        "ielts": null,
+        "toefl": null,
+        "duolingo": null,
+        "pte": null,
+        "languagecert": null,
+        "min_age": null,
+        "max_age": null,
+        "exam_required": false,
+        "interview_required": false,
+        "gre_required": false,
+        "gmat_required": false,
+        "work_experience_required": false,
+        "supervisor_letter_needed": false,
+        "other": [
+          {
+            "id": "cmrqlaeyl3ikjmhrsyysmpf6z",
+            "programId": "cmqwkgan6025onwqok1byxjpy",
+            "requirementTypeId": "cmq6hf6xe0001ppynmbg8p4oi",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:36:51.614Z",
+            "updatedAt": "2026-07-18T16:36:51.614Z"
+          },
+          {
+            "id": "cmrqlaeyl3ikkmhrsiez6boze",
+            "programId": "cmqwkgan6025onwqok1byxjpy",
+            "requirementTypeId": "cmq6hf71g0003ppynnhlex8td",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:36:51.614Z",
+            "updatedAt": "2026-07-18T16:36:51.614Z"
+          },
+          {
+            "id": "cmrqlaeyl3iklmhrslastpy7k",
+            "programId": "cmqwkgan6025onwqok1byxjpy",
+            "requirementTypeId": "cmrfyla4q0027j224p1rse482",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:36:51.614Z",
+            "updatedAt": "2026-07-18T17:54:53.338Z"
+          },
+          {
+            "id": "cmrqlaeyl3ikmmhrsaiq3klr9",
+            "programId": "cmqwkgan6025onwqok1byxjpy",
+            "requirementTypeId": "cmrkrnsls00ptffq16witmqir",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:36:51.614Z",
+            "updatedAt": "2026-07-18T16:36:51.614Z"
+          },
+          {
+            "id": "cmrqlaeyl3iknmhrs0gj0ng1d",
+            "programId": "cmqwkgan6025onwqok1byxjpy",
+            "requirementTypeId": "cmpjrktus001jcz2m7h36iqtf",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:36:51.614Z",
+            "updatedAt": "2026-07-18T17:54:53.255Z"
+          },
+          {
+            "id": "cmrqlaeyl3ikomhrs8irexevg",
+            "programId": "cmqwkgan6025onwqok1byxjpy",
+            "requirementTypeId": "cmq5obqdm005a60yzb339d2re",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:36:51.614Z",
+            "updatedAt": "2026-07-18T16:36:51.614Z"
+          },
+          {
+            "id": "cmrqlaeyl3ikpmhrs9tlut1v6",
+            "programId": "cmqwkgan6025onwqok1byxjpy",
+            "requirementTypeId": "cmq5oc2te005d60yzabdewr57",
+            "isRequired": true,
+            "createdAt": "2026-07-18T16:36:51.614Z",
+            "updatedAt": "2026-07-18T16:36:51.614Z"
+          },
+          {
+            "id": "cmrqlaeyl3ikqmhrskj0gyttf",
+            "programId": "cmqwkgan6025onwqok1byxjpy",
+            "requirementTypeId": "cmpjrkus7001lcz2m93qng768",
+            "isRequired": false,
+            "createdAt": "2026-07-18T16:36:51.614Z",
+            "updatedAt": "2026-07-18T16:36:51.614Z"
+          },
+          {
+            "id": "cmrqlaeyl3ikrmhrsyefyb9k7",
+            "programId": "cmqwkgan6025onwqok1byxjpy",
+            "requirementTypeId": "cmq6hf75i0005ppynx2p8ccgj",
+            "isRequired": false,
+            "createdAt": "2026-07-18T16:36:51.614Z",
+            "updatedAt": "2026-07-18T16:36:51.614Z"
+          }
+        ]
+      },
+      "description": "The Associate of Tourism and Hotel Management program at Alanya University equips students with essential skills for the dynamic hospitality industry. Students will explore various aspects of tourism and hotel operations, preparing them for exciting careers in this vibrant field.",
+      "overview": "The Associate of Tourism and Hotel Management program focuses on the principles of hospitality and tourism management. It is ideal for individuals seeking a career in the hospitality sector, offering practical learning experiences and theoretical knowledge. Students will engage in various topics, from customer service to event management, preparing them for diverse roles in the industry.",
+      "curriculum": [
+        "Introduction to Tourism",
+        "Hotel Management Principles",
+        "Customer Service Management",
+        "Event Planning and Management",
+        "Tourism Marketing"
+      ],
+      "career_prospects": [
+        "Hotel Manager",
+        "Event Coordinator",
+        "Travel Consultant",
+        "Tourism Marketing Specialist"
+      ],
+      "faqs": [
+        {
+          "q": "What is the duration of the program?",
+          "a": "The program typically lasts for two years, leading to an associate degree."
+        },
+        {
+          "q": "What language is the program taught in?",
+          "a": "The program is taught in Turkish."
+        },
+        {
+          "q": "Where is Alanya University located?",
+          "a": "Alanya University is situated in Alanya, Turkey, a popular tourist destination."
+        },
+        {
+          "q": "Are there opportunities for internships during the program?",
+          "a": "Yes, students often have opportunities for internships in various hospitality settings."
+        }
+      ],
+      "updated_at": "2026-10-15T06:00:52.402Z"
+    }
+  ]
+}

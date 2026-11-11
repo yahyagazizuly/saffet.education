@@ -1,0 +1,1694 @@
+{
+  "university": {
+    "name": "İstanbul Kent University",
+    "city": "Istanbul",
+    "website": "https://www.kent.edu.tr",
+    "international_office": "https://international.kent.edu.tr/"
+  },
+  "scraped_at": "2026-10-24T21:59:51+03:00",
+  "sources": [
+    "https://international.kent.edu.tr/programs-tuition-fees/"
+  ],
+  "notes": "Empty fee cells on the site = fee not published (ask the international office).",
+  "count": 69,
+  "programs": [
+    {
+      "name": "Gastronomy and Culinary Arts",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty Of Art And Design",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4400,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Gastronomy and Culinary Arts"
+      },
+      "id": "ada38a91ba44"
+    },
+    {
+      "name": "Gastronomy and Culinary Arts",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty Of Art And Design",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 5800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Gastronomy and Culinary Arts"
+      },
+      "id": "2513390fd19c"
+    },
+    {
+      "name": "Interior Architecture",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty Of Art And Design",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4400,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Interior Architecture"
+      },
+      "id": "6a0b673e4461"
+    },
+    {
+      "name": "Digital Game Design",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty Of Art And Design",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 5800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Digital Game Design"
+      },
+      "id": "31aaff2688e5"
+    },
+    {
+      "name": "Visual Communication Design",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty Of Art And Design",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 5800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Visual Communication Design"
+      },
+      "id": "0ab3319c49eb"
+    },
+    {
+      "name": "Urban Design and Landscape Architecture",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty Of Art And Design",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4400,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Urban Design and Landscape Architecture"
+      },
+      "id": "837c630bf6e0"
+    },
+    {
+      "name": "Dentistry",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty Of Dentistry",
+      "duration": 5,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 35000,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Dentistry"
+      },
+      "id": "43d70157c263"
+    },
+    {
+      "name": "Dentistry",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty Of Dentistry",
+      "duration": 5,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 35000,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Dentistry"
+      },
+      "id": "6c4c078f9abb"
+    },
+    {
+      "name": "Computer Engineering",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty Of Engineering",
+      "duration": 5,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Computer Engineering"
+      },
+      "id": "5f3e8c66b963"
+    },
+    {
+      "name": "Industrial Engineering",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty Of Engineering",
+      "duration": 5,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Industrial Engineering"
+      },
+      "id": "b1293692b07d"
+    },
+    {
+      "name": "Pharmacy",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty Of Pharmacy",
+      "duration": 5,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 18000,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Pharmacy"
+      },
+      "id": "f7a03a3e0bf5"
+    },
+    {
+      "name": "Pharmacy",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty Of Pharmacy",
+      "duration": 5,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 18000,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Pharmacy"
+      },
+      "id": "fece45cb3806"
+    },
+    {
+      "name": "Public Relations and Advertising",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty Of Economics, Administrative And Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4400,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Public Relations and Advertising"
+      },
+      "id": "f894f3abcc90"
+    },
+    {
+      "name": "Business Administration",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty Of Economics, Administrative And Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4400,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Business Administration"
+      },
+      "id": "1a2817057495"
+    },
+    {
+      "name": "Business Administration",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty Of Economics, Administrative And Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 5800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Business Administration"
+      },
+      "id": "f2223f251c68"
+    },
+    {
+      "name": "Psychology",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty Of Economics, Administrative And Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4400,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Psychology"
+      },
+      "id": "d69494b22f9f"
+    },
+    {
+      "name": "Psychology",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty Of Economics, Administrative And Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 5800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Psychology"
+      },
+      "id": "9f36987f6306"
+    },
+    {
+      "name": "Political Science and Public Administration",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty Of Economics, Administrative And Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4400,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Political Science and Public Administration"
+      },
+      "id": "c19e66fa4836"
+    },
+    {
+      "name": "Political Science and Public Administration",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty Of Economics, Administrative And Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 5800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Political Science and Public Administration"
+      },
+      "id": "b9bb7ef6785a"
+    },
+    {
+      "name": "Social Services",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty Of Economics, Administrative And Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4400,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Social Services"
+      },
+      "id": "bcb4347e493d"
+    },
+    {
+      "name": "International Trade and Logistics",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty Of Economics, Administrative And Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4400,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "International Trade and Logistics"
+      },
+      "id": "adeceded334d"
+    },
+    {
+      "name": "Nutrition and Dietetics",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty Of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4400,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Nutrition and Dietetics"
+      },
+      "id": "2ea3b28e5445"
+    },
+    {
+      "name": "Nutrition and Dietetics",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty Of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 5800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Nutrition and Dietetics"
+      },
+      "id": "309698adc314"
+    },
+    {
+      "name": "Child Development",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty Of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4400,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Child Development"
+      },
+      "id": "34cb61196d7c"
+    },
+    {
+      "name": "Physiotherapy and Rehabilitation",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty Of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4400,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Physiotherapy and Rehabilitation"
+      },
+      "id": "6bbf62025339"
+    },
+    {
+      "name": "Physiotherapy and Rehabilitation",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty Of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 5800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Physiotherapy and Rehabilitation"
+      },
+      "id": "a1c797be4139"
+    },
+    {
+      "name": "Nursing",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty Of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4400,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Nursing"
+      },
+      "id": "f44ae5233492"
+    },
+    {
+      "name": "Nursing",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty Of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 5800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Nursing"
+      },
+      "id": "7b00b5d1d393"
+    },
+    {
+      "name": "Midwifery",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty Of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4400,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Midwifery"
+      },
+      "id": "e90ad743e2aa"
+    },
+    {
+      "name": "Speech and Language Therapy",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty Of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4400,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "Discounted Annual Tuition Fee (%50 Discount In Advance Payment)"
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Speech and Language Therapy"
+      },
+      "id": "a1c42b3e4864"
+    },
+    {
+      "name": "Nutrition and Dietetics",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Education Institute",
+      "duration": 4,
+      "duration_unit": "semesters",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 3500,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Nutrition and Dietetics (Thesis / Non-thesis)",
+        "original_fee": "3.500 USD / 2.500 USD"
+      },
+      "id": "3fd1ce23a918"
+    },
+    {
+      "name": "Nutrition and Dietetics",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Education Institute",
+      "duration": 3,
+      "duration_unit": "semesters",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 2500,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Nutrition and Dietetics (Thesis / Non-thesis)",
+        "original_fee": "3.500 USD / 2.500 USD"
+      },
+      "id": "d09efd94570e"
+    },
+    {
+      "name": "Gastronomy and Culinary Arts",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Education Institute",
+      "duration": 4,
+      "duration_unit": "semesters",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 3500,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Gastronomy and Culinary Arts (Thesis / Non-thesis)",
+        "original_fee": "3.500 USD / 2.500 USD"
+      },
+      "id": "1759bb8698c1"
+    },
+    {
+      "name": "Gastronomy and Culinary Arts",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Education Institute",
+      "duration": 3,
+      "duration_unit": "semesters",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 2500,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Gastronomy and Culinary Arts (Thesis / Non-thesis)",
+        "original_fee": "3.500 USD / 2.500 USD"
+      },
+      "id": "2af796d11848"
+    },
+    {
+      "name": "Political Science and International Relations",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Graduate Education Institute",
+      "duration": 4,
+      "duration_unit": "semesters",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 3500,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Political Science and International Relations (Thesis / Non-thesis)",
+        "original_fee": "3.500 USD / 2.500 USD"
+      },
+      "id": "9c1b3231eba4"
+    },
+    {
+      "name": "Political Science and International Relations",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Graduate Education Institute",
+      "duration": 3,
+      "duration_unit": "semesters",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 2500,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Political Science and International Relations (Thesis / Non-thesis)",
+        "original_fee": "3.500 USD / 2.500 USD"
+      },
+      "id": "7dc103c645c7"
+    },
+    {
+      "name": "Media and Cultural Studies",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Education Institute",
+      "duration": 4,
+      "duration_unit": "semesters",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 3500,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Media and Cultural Studies (Thesis / Non-thesis)",
+        "original_fee": "3.500 USD / 2.500 USD"
+      },
+      "id": "814ad8abbc98"
+    },
+    {
+      "name": "Media and Cultural Studies",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Education Institute",
+      "duration": 3,
+      "duration_unit": "semesters",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 2500,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Media and Cultural Studies (Thesis / Non-thesis)",
+        "original_fee": "3.500 USD / 2.500 USD"
+      },
+      "id": "1dff80b217f4"
+    },
+    {
+      "name": "Occupational Health & Safety",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Education Institute",
+      "duration": 3,
+      "duration_unit": "semesters",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 2500,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Occupational Health & Safety (Non-thesis)",
+        "original_fee": "2.500 USD"
+      },
+      "id": "e79e2e053e15"
+    },
+    {
+      "name": "International Trade and Logistics",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Education Institute",
+      "duration": 4,
+      "duration_unit": "semesters",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 3500,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "International Trade and Logistics (Thesis)",
+        "original_fee": "3.500 USD"
+      },
+      "id": "173a52264623"
+    },
+    {
+      "name": "International Business Administration",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Education Institute",
+      "duration": 3,
+      "duration_unit": "semesters",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 2500,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "International Business Administration (Non-thesis)",
+        "original_fee": "2.500 USD"
+      },
+      "id": "2c9c8d000d5f"
+    },
+    {
+      "name": "Business Management",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Education Institute",
+      "duration": 4,
+      "duration_unit": "semesters",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 3500,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Business Management (Thesis)",
+        "original_fee": "3.500 USD"
+      },
+      "id": "db076e59b87e"
+    },
+    {
+      "name": "International Business and Trade",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Graduate Education Institute",
+      "duration": 3,
+      "duration_unit": "semesters",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 2500,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "International Business and Trade (Non-thesis)",
+        "original_fee": "2.500 USD"
+      },
+      "id": "6ef3fd2033a8"
+    },
+    {
+      "name": "Child Development",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Education Institute",
+      "duration": 4,
+      "duration_unit": "semesters",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 3500,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Child Development (Thesis)",
+        "original_fee": "3.500 USD"
+      },
+      "id": "1ca4a8927984"
+    },
+    {
+      "name": "Public Health Nursing",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Education Institute",
+      "duration": 4,
+      "duration_unit": "semesters",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 3500,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Public Health Nursing (Thesis)",
+        "original_fee": "3.500 USD"
+      },
+      "id": "3c691280c5f5"
+    },
+    {
+      "name": "Social Services",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Education Institute",
+      "duration": 3,
+      "duration_unit": "semesters",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 2500,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Social Services (Non-thesis)",
+        "original_fee": "2.500 USD"
+      },
+      "id": "491926369715"
+    },
+    {
+      "name": "Clinical Psychology",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Education Institute",
+      "duration": 4,
+      "duration_unit": "semesters",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 15000,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Clinical Psychology (Thesis / Non-thesis)",
+        "original_fee": "15.000 USD"
+      },
+      "id": "fdbbd98e0b21"
+    },
+    {
+      "name": "Clinical Psychology",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Education Institute",
+      "duration": 3,
+      "duration_unit": "semesters",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 15000,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Clinical Psychology (Thesis / Non-thesis)",
+        "original_fee": "15.000 USD"
+      },
+      "id": "c7e5a77ad0a0"
+    },
+    {
+      "name": "Pharmacology",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Education Institute",
+      "duration": 4,
+      "duration_unit": "semesters",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 10000,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Pharmacology (Thesis)",
+        "original_fee": "10.000 USD"
+      },
+      "id": "2fcdc9d90711"
+    },
+    {
+      "name": "Oral Implantology",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Education Institute",
+      "duration": 4,
+      "duration_unit": "semesters",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 10000,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Oral Implantology (Thesis)",
+        "original_fee": "10.000 USD"
+      },
+      "id": "7ff0c8aebe73"
+    },
+    {
+      "name": "Gastronomy and Culinary Arts",
+      "degree": "PhD",
+      "language": "Turkish",
+      "faculty": "Graduate Education Institute",
+      "duration": 8,
+      "duration_unit": "semesters",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4000,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Gastronomy and Culinary Arts (Doctorate)",
+        "original_fee": "4.000 USD"
+      },
+      "id": "be2fd00a29d0"
+    },
+    {
+      "name": "Management",
+      "degree": "PhD",
+      "language": "Turkish",
+      "faculty": "Graduate Education Institute",
+      "duration": 8,
+      "duration_unit": "semesters",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 7000,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Management (Doctorate)",
+        "original_fee": "7.000 USD"
+      },
+      "id": "283ec15dc693"
+    },
+    {
+      "name": "Child Development",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "Vocational School Of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 1300,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Child Development"
+      },
+      "id": "264766228c6c"
+    },
+    {
+      "name": "Oral and Dental Health",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "Vocational School Of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 1300,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Oral and Dental Health"
+      },
+      "id": "1d863c4fb2c2"
+    },
+    {
+      "name": "Operating Room Services",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "Vocational School Of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 1300,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Operating Room Services"
+      },
+      "id": "8bf2011b555c"
+    },
+    {
+      "name": "Electro neurophysiology",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "Vocational School Of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 1300,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Electro neurophysiology"
+      },
+      "id": "8c07a26e3a22"
+    },
+    {
+      "name": "Physiotherapy",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "Vocational School Of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 1300,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Physiotherapy"
+      },
+      "id": "52fc336343e9"
+    },
+    {
+      "name": "First Aid and Emergency",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "Vocational School Of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 1300,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "First Aid and Emergency"
+      },
+      "id": "114dfc9a953b"
+    },
+    {
+      "name": "Anesthesia",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "Vocational School Of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 1300,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Anesthesia"
+      },
+      "id": "4f58d1d5ba2c"
+    },
+    {
+      "name": "Social Services",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "Vocational School Of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 1300,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Social Services"
+      },
+      "id": "4a12a7927883"
+    },
+    {
+      "name": "Medical Documentation and Secretarial",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "Vocational School Of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 1300,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Medical Documentation and Secretarial"
+      },
+      "id": "e603ca08ee9b"
+    },
+    {
+      "name": "Medical Imaging Technologies",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "Vocational School Of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 1300,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Medical Imaging Technologies"
+      },
+      "id": "3083de9eeda1"
+    },
+    {
+      "name": "Pharmacy Services",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "Vocational School Of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 1300,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Pharmacy Services"
+      },
+      "id": "27c8aba3923f"
+    },
+    {
+      "name": "Pathology Laboratory Techniques",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "Vocational School Of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 1300,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Pathology Laboratory Techniques"
+      },
+      "id": "605f20d6708c"
+    },
+    {
+      "name": "Medical Laboratory Techniques",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "Vocational School Of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 1300,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Medical Laboratory Techniques"
+      },
+      "id": "97fb1793caf4"
+    },
+    {
+      "name": "Court Office Services",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "Vocational School",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 1300,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Court Office Services"
+      },
+      "id": "360100f19ef2"
+    },
+    {
+      "name": "Computer Programming",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "Vocational School",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 1300,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Computer Programming"
+      },
+      "id": "52883e4f6c22"
+    },
+    {
+      "name": "Hair Care and Beauty Services",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "Vocational School",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 1300,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Hair Care and Beauty Services"
+      },
+      "id": "c4d4777c5959"
+    },
+    {
+      "name": "Information Security Technology",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "Vocational School",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 1300,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.kent.edu.tr/programs-tuition-fees/",
+      "extra": {
+        "original_name": "Information Security Technology"
+      },
+      "id": "e019ea0e7b3c"
+    }
+  ]
+}

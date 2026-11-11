@@ -1,0 +1,12 @@
+universities: 1
+programs in search: 90
+details: 90
+{
+ "source": "https://sitconnect.net",
+ "scope": "Turkey / Trabzon",
+ "scraped_at": "2026-10-24T21:12:49+0300",
+ "universities": 1,
+ "programs": 90,
+ "notes": "Tuition amounts are per year in the given currency; 'official' = list price, 'current' = price shown on the site (SIT discount). usd_per_year is the site's USD conversion."
+}
+orphans: 0

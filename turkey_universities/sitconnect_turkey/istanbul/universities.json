@@ -1,0 +1,2552 @@
+{
+  "meta": {
+    "source": "https://sitconnect.net",
+    "scope": "Turkey / Istanbul",
+    "scraped_at": "2026-10-24T20:57:23+0300",
+    "universities": 31,
+    "programs": 4465,
+    "notes": "Tuition amounts are per year in the given currency; 'official' = list price, 'current' = price shown on the site (SIT discount). usd_per_year is the site's USD conversion."
+  },
+  "universities": [
+    {
+      "id": "cmqwkdf8e00b9nwqorxbawbp3",
+      "name": "Acıbadem University",
+      "alternate_name": "Acıbadem Mehmet Ali Aydınlar University",
+      "slug": "acibadem-university",
+      "url": "https://sitconnect.net/universities/acibadem-university",
+      "city": "Istanbul",
+      "province": null,
+      "address": null,
+      "latitude": 40.9782846,
+      "longitude": 29.1099452,
+      "type": "Private",
+      "category": null,
+      "founded": 2007,
+      "students": null,
+      "international_students": null,
+      "ranking": "Times Higher Education World University Rankings 2026: 1501+",
+      "qs_ranking": null,
+      "website": "https://www.acibadem.edu.tr",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "whatsapp": null
+      },
+      "description": "Acıbadem Mehmet Ali Aydınlar University is a private foundation university in Istanbul, Türkiye, established in 2007 by the Acıbadem Healthcare Group. It specialises in health sciences and medicine, working in close partnership with Acıbadem's nationwide network of hospitals, and also offers programmes in engineering, business and the social sciences with English-language instruction.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": null
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/a190962f52f2f7ae634d932d9120a953100950fe2ca133aaef9907834eef41cc.jpg",
+        "banner": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/banners/1782852014902_ikza2l_istanbul-skyline.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/6915fda177fefe75c4ea78fb52a169f2bf61e4498b4b548aba931c4a26371ec2.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": []
+      },
+      "stats": {
+        "programs_total_on_site": 33,
+        "programs_active": 33,
+        "by_degree": {
+          "Associate Degree": 19,
+          "Bachelor's Degree": 14
+        },
+        "by_language": {
+          "English": 8,
+          "Turkish": 25
+        },
+        "by_field": {
+          "Arts & Design": 1,
+          "Business & Management": 1,
+          "Computer Science & IT": 2,
+          "Engineering": 2,
+          "Medicine & Health": 23,
+          "Natural Sciences": 1,
+          "Social Sciences": 3
+        },
+        "tuition_usd_per_year": {
+          "min": 2625,
+          "max": 32400
+        },
+        "accepting_applications_now": 33
+      }
+    },
+    {
+      "id": "cmqwkftmv00ftnwqoxwcy5ivn",
+      "name": "Altinbas University",
+      "alternate_name": "Altınbaş Üniversitesi",
+      "slug": "altinbas-university",
+      "url": "https://sitconnect.net/universities/altinbas-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Mahmutbey Mahallesi, Dilmenler Caddesi No:26, 34217 Bağcılar, İstanbul, Türkiye",
+      "latitude": 41.0573285,
+      "longitude": 28.8206584,
+      "type": "Private",
+      "category": "University",
+      "founded": 2008,
+      "students": 10177,
+      "international_students": 6000,
+      "ranking": "THE World University Rankings 2026: 1501+ (41st in Türkiye)",
+      "qs_ranking": null,
+      "website": "https://www.altinbas.edu.tr",
+      "contact": {
+        "email": "info@altinbas.edu.tr",
+        "phone": "+90 212 604 01 00",
+        "whatsapp": null
+      },
+      "description": "Altınbaş University is a private foundation university in Istanbul, Türkiye, established in 2008 (formerly İstanbul Kemerburgaz University). It offers English- and Turkish-medium programmes across medicine, dentistry, pharmacy, engineering, law, business and the social sciences, and hosts a large international student community.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [
+        "Fall (September)",
+        "Spring (February)"
+      ],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "Student housing is operated by the university's Dormitory Directorate. The residences provide study and drawing rooms, computer equipment, television rooms, a restaurant, a game room, a fitness centre, a music room and food and beverage vending machines. Applications and current fees are handled directly by the Dormitory Directorate."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://www.altinbas.edu.tr/asset/img/theme/logo-dark-en.png",
+        "banner": "https://www.altinbas.edu.tr/asset/awd/files/1/a-image/a-cover-2.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/c59ca782f863f8d1288ef704388bb8b6d3f4f97cc1e91ef2c0b1cd22fff66aad.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": [
+          "https://www.altinbas.edu.tr/asset/awd/files/1/a-image/a-cover-3.jpg",
+          "https://www.altinbas.edu.tr/asset/awd/slider/SST_1_20251215093324_1765780404.8944-2025.jpg",
+          "https://www.altinbas.edu.tr/asset/awd/slider/SST_1_20260327084840_1774590520.9097-3436.jpg",
+          "https://www.altinbas.edu.tr/asset/awd/slider/SST_1_20260619165724_1781877444.5335-2327.jpg"
+        ]
+      },
+      "stats": {
+        "programs_total_on_site": 139,
+        "programs_active": 133,
+        "by_degree": {
+          "Associate Degree": 14,
+          "Bachelor's Degree": 33,
+          "Master's Degree": 69,
+          "PhD / Doctorate": 17
+        },
+        "by_language": {
+          "English": 52,
+          "Turkish": 81
+        },
+        "by_field": {
+          "Architecture": 5,
+          "Arts & Design": 4,
+          "Business & Management": 28,
+          "Computer Science & IT": 12,
+          "Design": 3,
+          "Engineering": 19,
+          "Law": 10,
+          "Medicine & Health": 40,
+          "Social Sciences": 12
+        },
+        "tuition_usd_per_year": {
+          "min": 2000,
+          "max": 25000
+        },
+        "accepting_applications_now": 1
+      }
+    },
+    {
+      "id": "cmqx9ud12000dbqr8ecdzj5km",
+      "name": "Bahcesehir Istanbul University",
+      "alternate_name": "Bahçeşehir Üniversitesi",
+      "slug": "bahcesehir-istanbul-university-2",
+      "url": "https://sitconnect.net/universities/bahcesehir-istanbul-university-2",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Çırağan Caddesi, Osmanpaşa Mektebi Sokak No: 4-6, 34353 Beşiktaş, İstanbul, Türkiye",
+      "latitude": 41.042165,
+      "longitude": 29.0092591,
+      "type": "Private",
+      "category": "University",
+      "founded": 1998,
+      "students": 20000,
+      "international_students": 8000,
+      "ranking": "THE World University Rankings 2026: 801–1000 (9th in Türkiye)",
+      "qs_ranking": "Western Asia 2025",
+      "website": "https://bau.edu.tr",
+      "contact": {
+        "email": "intoffice@int.bau.edu.tr",
+        "phone": "444 2864",
+        "whatsapp": "+90 531 266 36 79"
+      },
+      "description": "Bahçeşehir University (BAU) is a private foundation university in Istanbul, Türkiye, established in 1998. Located on the Bosphorus and part of the international BAU Global network, it offers English-medium programmes across medicine, engineering, law, business, communication, architecture and the arts.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [
+        "Fall (September)",
+        "Spring (March) - graduate programmes only"
+      ],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "BAU's city campuses do not have on-campus dormitories (apart from the Future Campus), so the International Office places students in affiliated private residences such as REPUBLIKA Residence, roughly 10-15 minutes from the main Beşiktaş campus, and in nearby private dormitories including women's halls in Beşiktaş and Akaretler. Many students instead rent private or shared flats in surrounding neighbourhoods, with the university providing guidance on listings and contracts. Dormitory rooms typically cost around USD 700-950 per month with utilities included, while a private flat is usually USD 500-750 plus about USD 50 of utilities."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/15a9c4b5035a4bc254dbacb1c0a21aa213719d18275b9cae272454a8be45d0d2.png",
+        "banner": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/banners/1782864338391_pxlzxx_istanbul-banner.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/687e074af91306ca2646f162f95d9a8ff002f24c455a54239a03aacc28307846.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": []
+      },
+      "stats": {
+        "programs_total_on_site": 508,
+        "programs_active": 189,
+        "by_degree": {
+          "Associate Degree": 15,
+          "Bachelor's Degree": 57,
+          "Master's Degree": 93,
+          "PhD / Doctorate": 24
+        },
+        "by_language": {
+          "English": 99,
+          "Turkish": 90
+        },
+        "by_field": {
+          "Architecture": 5,
+          "Arts & Design": 15,
+          "Arts & Humanities": 2,
+          "Business & Management": 40,
+          "Computer Science & IT": 19,
+          "Design": 8,
+          "Education": 11,
+          "Engineering": 18,
+          "Languages & Literature": 2,
+          "Law": 11,
+          "Medicine & Health": 43,
+          "Natural Sciences": 2,
+          "Social Sciences": 13
+        },
+        "tuition_usd_per_year": {
+          "min": 1884.06,
+          "max": 40000
+        },
+        "accepting_applications_now": 174
+      }
+    },
+    {
+      "id": "cmqwkej0k00ddnwqoll10yg7c",
+      "name": "Beykent University",
+      "alternate_name": "Istanbul Beykent Universitesi",
+      "slug": "beykent-university",
+      "url": "https://sitconnect.net/universities/beykent-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Ayazaga Mahallesi, Hadim Koruyolu Cd. No:19, Sariyer, Istanbul, Turkiye",
+      "latitude": 41.1088,
+      "longitude": 29.0196,
+      "type": "Private",
+      "category": "University",
+      "founded": 1997,
+      "students": 30000,
+      "international_students": null,
+      "ranking": "THE World University Rankings 2026: 1501+",
+      "qs_ranking": null,
+      "website": "https://www.beykent.edu.tr",
+      "contact": {
+        "email": "ayazaga@beykent.edu.tr",
+        "phone": "444 1997",
+        "whatsapp": "+90 549 450 1014"
+      },
+      "description": "Beykent University is a private foundation university in Istanbul, Türkiye, established in 1997. It offers a broad range of undergraduate and graduate programmes across engineering, business, law, communication, fine arts and the health and social sciences, with multiple campuses across the city.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [
+        "Fall (October)",
+        "Spring (February)"
+      ],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "The university runs the Ayazaga Student Dormitory, a 6,000 square metre residence with 120 rooms located within walking distance of the Ayazaga-Maslak campus. Rooms include private bathrooms, air conditioning, a mini-refrigerator, satellite television, wardrobe and study desk with internet access. Shared facilities cover a television lounge, fitness centre, study rooms, recreation areas and laundry. Services include daily breakfast during the academic year, weekday room cleaning, 24-hour hot water via central heating and free satellite broadcasts; applicants may choose their own roommates and resident managers assist with settling in."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/d64a4f38c00523080d94e1e4ed1f82a7dc639722eead343a38c711248ac2fe9d.png",
+        "banner": "https://www.beykent.edu.tr/images/default-source/page-banner/lisans.jpg?sfvrsn=19708ab7_6",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/bdc74ca7fefe2d699e188b45751006772c7de2624ce850f86ad652a556c0e682.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": [
+          "https://www.beykent.edu.tr/images/default-source/campus/contact-photo-ayazaga-maslak-yerleskesi.jpg?sfvrsn=4b4dafd5_12",
+          "https://www.beykent.edu.tr/images/default-source/campus/contact-photo-buyukcekmece-yerleskesi.jpg?sfvrsn=f1b3ba16_24",
+          "https://www.beykent.edu.tr/images/default-source/campus/contact-photo-buyukcekmece-yerleskesid0a686e854df42a4992a7c8a01074253.jpg?sfvrsn=4dc8c19e_10",
+          "https://www.beykent.edu.tr/images/default-source/campus/contact-photo-taksim-yerleskesi.jpg?sfvrsn=44c4fe93_18"
+        ]
+      },
+      "stats": {
+        "programs_total_on_site": 247,
+        "programs_active": 224,
+        "by_degree": {
+          "Associate Degree": 54,
+          "Bachelor's Degree": 75,
+          "Master's Degree": 86,
+          "PhD / Doctorate": 9
+        },
+        "by_language": {
+          "English": 38,
+          "Turkish": 186
+        },
+        "by_field": {
+          "Agriculture & Environment": 1,
+          "Architecture": 10,
+          "Arts & Design": 17,
+          "Arts & Humanities": 3,
+          "Business & Management": 57,
+          "Computer Science & IT": 16,
+          "Design": 18,
+          "Education": 1,
+          "Engineering": 29,
+          "Languages & Literature": 7,
+          "Law": 5,
+          "Medicine & Health": 28,
+          "Natural Sciences": 4,
+          "Social Sciences": 28
+        },
+        "tuition_usd_per_year": {
+          "min": 1300,
+          "max": 12000
+        },
+        "accepting_applications_now": 196
+      }
+    },
+    {
+      "id": "cmqwkevfa00e1nwqoeix0szl5",
+      "name": "Beykoz University",
+      "alternate_name": "Beykoz Üniversitesi",
+      "slug": "beykoz-university",
+      "url": "https://sitconnect.net/universities/beykoz-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Orhan Veli Kanık Caddesi No: 114, Kavacık, Beykoz, Istanbul, Türkiye",
+      "latitude": 41.0959,
+      "longitude": 29.0815,
+      "type": "Private",
+      "category": "University",
+      "founded": 2016,
+      "students": null,
+      "international_students": null,
+      "ranking": null,
+      "qs_ranking": null,
+      "website": "https://www.beykoz.edu.tr",
+      "contact": {
+        "email": null,
+        "phone": "+90 216 912 22 52",
+        "whatsapp": "+90 530 230 52 46"
+      },
+      "description": "Beykoz University is a private foundation university in Istanbul, Türkiye, established in 2016 and rooted in the Beykoz Logistics vocational school. It specialises in logistics, business, engineering, art and design, and the social sciences, with an applied, sector-focused approach.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "Beykoz University does not operate its own residence halls; instead it arranges accommodation for students through agreements with private dormitories located in the Beykoz district, close to the Kavacık campuses. Students may also rent privately in the surrounding Kavacık and Beykoz neighbourhoods, which are well served by bus links to both the European and Asian sides of Istanbul. The international office assists incoming students with finding contracted dormitory places."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/fa1c1f40279f0cf3852c786a35dc40ae167b60ee522a5e95b56d8e0008df83c3.png",
+        "banner": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/banners/1782865158587_b9ytt3_istanbul-banner.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/d0a6e70b1e4094371363e7ed78787f6732028e55ddee9ba72c19ec7600cf2e2c.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": []
+      },
+      "stats": {
+        "programs_total_on_site": 117,
+        "programs_active": 87,
+        "by_degree": {
+          "Associate Degree": 24,
+          "Bachelor's Degree": 25,
+          "Language Course": 2,
+          "Master's Degree": 36
+        },
+        "by_language": {
+          "English": 28,
+          "Turkish": 59
+        },
+        "by_field": {
+          "Architecture": 2,
+          "Arts & Design": 7,
+          "Business & Management": 36,
+          "Computer Science & IT": 9,
+          "Design": 7,
+          "Engineering": 2,
+          "Languages & Literature": 3,
+          "Medicine & Health": 11,
+          "Social Sciences": 10
+        },
+        "tuition_usd_per_year": {
+          "min": 1300,
+          "max": 9000
+        },
+        "accepting_applications_now": 71
+      }
+    },
+    {
+      "id": "cmqwkd5ix00apnwqowpfai1le",
+      "name": "Biruni University",
+      "alternate_name": "Biruni Üniversitesi",
+      "slug": "biruni-university",
+      "url": "https://sitconnect.net/universities/biruni-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Merkezefendi Mah., 75. Sk. No: 1-13, 34015 Zeytinburnu, İstanbul, Türkiye",
+      "latitude": 41.018226,
+      "longitude": 28.9166459,
+      "type": "Private",
+      "category": "University",
+      "founded": 2014,
+      "students": 13998,
+      "international_students": 3198,
+      "ranking": "Times Higher Education World University Rankings 2026: 1201–1500",
+      "qs_ranking": null,
+      "website": "https://www.biruni.edu.tr",
+      "contact": {
+        "email": "info@biruni.edu.tr",
+        "phone": "+90 444 8 276",
+        "whatsapp": null
+      },
+      "description": "Biruni University is a private foundation university in Istanbul, Türkiye, established in 2014. Named after the polymath Al-Biruni, it focuses on health and life sciences — medicine, dentistry, pharmacy and allied health — alongside engineering and the social sciences.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "Biruni University operates gender-separated dormitories in the city centre with rooms for one to six students. Facilities include breakfast service, laundry, high-speed internet, a shuttle service, 24-hour security, study rooms, shared kitchens, lounges, gym access, basketball and volleyball courts, an infirmary, a reception desk and climate control. Biruni students receive a 15 per cent discount."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/da48ad03d036afdef32f7df94ac1d0646ca6722f267db9a01078f9bd7155fa73.png",
+        "banner": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/banners/1782865577633_7ixrr6_istanbul-banner.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/01d95d68524c63a79fbe889f53957f6c94c0b12c932fd7980a3de0c25a7cb77b.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": [
+          "https://www.biruni.edu.tr/images/yeni/k1.jpeg",
+          "https://www.biruni.edu.tr/images/yeni/k2.jpg",
+          "https://www.biruni.edu.tr/images/yeni/k3.jpg",
+          "https://www.biruni.edu.tr/images/yeni/kampuskesfedin/blogresim2.jpg",
+          "https://www.biruni.edu.tr/images/yeni/kampuskesfedin/blogresim3.jpg"
+        ]
+      },
+      "stats": {
+        "programs_total_on_site": 91,
+        "programs_active": 86,
+        "by_degree": {
+          "Associate Degree": 20,
+          "Bachelor's Degree": 36,
+          "Master's Degree": 19,
+          "PhD / Doctorate": 11
+        },
+        "by_language": {
+          "English": 14,
+          "Turkish": 72
+        },
+        "by_field": {
+          "Architecture": 2,
+          "Computer Science & IT": 8,
+          "Design": 1,
+          "Education": 13,
+          "Engineering": 4,
+          "Medicine & Health": 53,
+          "Natural Sciences": 4,
+          "Social Sciences": 1
+        },
+        "tuition_usd_per_year": {
+          "min": 478.26,
+          "max": 21000
+        },
+        "accepting_applications_now": 62
+      }
+    },
+    {
+      "id": "cmqwkeeg500d5nwqoj2eunukc",
+      "name": "Doğuş University",
+      "alternate_name": "Doğuş Üniversitesi",
+      "slug": "dogus-university",
+      "url": "https://sitconnect.net/universities/dogus-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Dudullu OSB Mah. Nato Yolu Cad. No: 265/1, Ümraniye, Istanbul, Türkiye",
+      "latitude": 41.0197,
+      "longitude": 29.1637,
+      "type": "Private",
+      "category": "University",
+      "founded": 1997,
+      "students": 15000,
+      "international_students": 359,
+      "ranking": null,
+      "qs_ranking": null,
+      "website": "https://www.dogus.edu.tr",
+      "contact": {
+        "email": null,
+        "phone": "444 79 97",
+        "whatsapp": null
+      },
+      "description": "Doğuş University is a private foundation university in Istanbul, Türkiye, established in 1997. It offers English- and Turkish-medium undergraduate and graduate programmes across engineering, economics and administrative sciences, law, arts and design, and the social sciences.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [
+        "Fall (September)",
+        "Spring (February)"
+      ],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": null
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/213566afdcc3db5458d6e9a8dfce3eb6e00f5e7228412dd455d8cf39a30f66ff.jpg",
+        "banner": "https://www.dogus.edu.tr/images/default-source/default-album/slider-web-5.jpg?sfvrsn=78b64bda_0",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/4991599799a0e6967f749f0246faf4c8dbc974dec18b09993b1d26c26e7838e3.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": [
+          "https://www.dogus.edu.tr/images/default-source/default-album/slider-web-1a7c2ac0d8d484ab796be52ced9f283eb.jpg?sfvrsn=25e639cc_0",
+          "https://www.dogus.edu.tr/images/default-source/default-album/slider-web-2.jpg?sfvrsn=e0d91f08_0",
+          "https://www.dogus.edu.tr/images/default-source/default-album/slider-web-3f7447355798c4edfa8677f24386692a3.jpg?sfvrsn=d8428807_0",
+          "https://www.dogus.edu.tr/images/default-source/default-album/slider-web-4808aa2edd42b4d9385a71e53941bc328.jpg?sfvrsn=a18d349_0",
+          "https://www.dogus.edu.tr/images/default-source/default-album/slider-web-5.jpg?sfvrsn=78b64bda_0"
+        ]
+      },
+      "stats": {
+        "programs_total_on_site": 155,
+        "programs_active": 119,
+        "by_degree": {
+          "Associate Degree": 34,
+          "Bachelor's Degree": 36,
+          "Master's Degree": 45,
+          "PhD / Doctorate": 4
+        },
+        "by_language": {
+          "English": 13,
+          "Turkish": 106
+        },
+        "by_field": {
+          "Architecture": 4,
+          "Arts & Design": 5,
+          "Business & Management": 24,
+          "Computer Science & IT": 8,
+          "Design": 9,
+          "Engineering": 20,
+          "Languages & Literature": 3,
+          "Law": 6,
+          "Medicine & Health": 19,
+          "Natural Sciences": 1,
+          "Social Sciences": 20
+        },
+        "tuition_usd_per_year": {
+          "min": 1938,
+          "max": 5000
+        },
+        "accepting_applications_now": 0
+      }
+    },
+    {
+      "id": "cmqwkbrhg0081nwqo63q2b967",
+      "name": "Fatih Sultan Mehmet Vakıf University",
+      "alternate_name": "Fatih Sultan Mehmet Vakıf Üniversitesi (FSMVÜ)",
+      "slug": "fatih-sultan-mehmet-vakif-university",
+      "url": "https://sitconnect.net/universities/fatih-sultan-mehmet-vakif-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Rektörlük - Yenikapı Mevlevihanesi, Merkezefendi Mahallesi, Mevlevihane Caddesi No: 25, Zeytinburnu, İstanbul, Türkiye",
+      "latitude": 41.0142907,
+      "longitude": 28.9172515,
+      "type": "Foundation",
+      "category": "University",
+      "founded": 2010,
+      "students": 7422,
+      "international_students": 1358,
+      "ranking": null,
+      "qs_ranking": null,
+      "website": "https://www.fsm.edu.tr",
+      "contact": {
+        "email": null,
+        "phone": "+90 212 521 81 00",
+        "whatsapp": "+90 530 948 74 48"
+      },
+      "description": "Fatih Sultan Mehmet Vakıf University is a private foundation university in Istanbul, Türkiye, established in 2010 and rooted in historic Ottoman charitable foundations. It offers programmes across engineering, architecture and design, Islamic sciences, humanities and the social sciences, with particular strengths in culture, restoration and the arts.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [
+        "Fall (September)",
+        "Spring (February)"
+      ],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "The university's International Student Office supports incoming students with accommodation guidance and orientation from application through arrival and settling in. FSMVÜ does not publish details of its own dormitories on its website, so housing is arranged case by case through that office, with students generally placed in private or state-run residences near the relevant campus."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/c271ce158701f9fa8295df2560eaff7f1ce972162bb1826f9fff1494741c4069.png",
+        "banner": "https://www.fsm.edu.tr/resimler/upload/banner_ortak2026-07-28-08-22-32am.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/86e00cbff36bf99c279042b9b6f99423c9fe78a6e30d4d55c4248d1a421788bd.jpg",
+        "video": "https://www.youtube.com/watch?v=NOaTrN0Ih48",
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": [
+          "https://aday.fsm.edu.tr/assets/img/kampus/3.jpg",
+          "https://aday.fsm.edu.tr/assets/img/kampus/27.jpg",
+          "https://aday.fsm.edu.tr/assets/img/kampus/2.jpg",
+          "https://aday.fsm.edu.tr/assets/img/kampus/42.jpg",
+          "https://aday.fsm.edu.tr/assets/img/kampus/43.jpg"
+        ]
+      },
+      "stats": {
+        "programs_total_on_site": 90,
+        "programs_active": 84,
+        "by_degree": {
+          "Associate Degree": 14,
+          "Bachelor's Degree": 27,
+          "Master's Degree": 29,
+          "PhD / Doctorate": 14
+        },
+        "by_language": {
+          "Arabic": 2,
+          "English": 17,
+          "Turkish": 65
+        },
+        "by_field": {
+          "Architecture": 8,
+          "Arts & Design": 5,
+          "Arts & Humanities": 10,
+          "Business & Management": 7,
+          "Computer Science & IT": 11,
+          "Design": 4,
+          "Education": 16,
+          "Engineering": 6,
+          "Languages & Literature": 6,
+          "Law": 5,
+          "Medicine & Health": 2,
+          "Social Sciences": 4
+        },
+        "tuition_usd_per_year": {
+          "min": 5000,
+          "max": 17000
+        },
+        "accepting_applications_now": 84
+      }
+    },
+    {
+      "id": "cmqwkfgv100f5nwqo5c2nggpv",
+      "name": "Fenerbahce University",
+      "alternate_name": "Fenerbahçe Üniversitesi",
+      "slug": "fenerbahce-university",
+      "url": "https://sitconnect.net/universities/fenerbahce-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Atatürk Mah. Ataşehir Bulvarı, Metropol İstanbul, 34758 Ataşehir, İstanbul, Türkiye",
+      "latitude": 40.9939749,
+      "longitude": 29.1226758,
+      "type": "Private",
+      "category": "University",
+      "founded": 2016,
+      "students": 6000,
+      "international_students": null,
+      "ranking": null,
+      "qs_ranking": null,
+      "website": "https://www.fbu.edu.tr",
+      "contact": {
+        "email": "iletisim@fbu.edu.tr",
+        "phone": "+90 216 910 1907",
+        "whatsapp": null
+      },
+      "description": "Fenerbahçe University is a private foundation university in Istanbul, Türkiye, established in 2016 and affiliated with the Fenerbahçe sports club. It offers programmes across engineering, health sciences, sports sciences, business, communication and the arts.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "Fenerbahçe University arranges separate dormitory accommodation for male and female students through partner residences near the Ataşehir campus. The halls include breakfast service, heating, internet access, laundry facilities and gym use in their standard packages. Placement and booking are handled by the university's accommodation contact within the International Office, and many students also rent private flats in the surrounding Ataşehir and Kadıköy districts."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/48bb0e89d92cb0f78b29f9e117b18db38c1c1f38422047f270600e55b6522329.png",
+        "banner": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/banners/1782869488061_dlqek8_istanbul-banner.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/90236e6ca2d12750e677fa517505aa795b338c46171875abc10452883ada5797.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": []
+      },
+      "stats": {
+        "programs_total_on_site": 136,
+        "programs_active": 106,
+        "by_degree": {
+          "Associate Degree": 20,
+          "Bachelor's Degree": 52,
+          "Master's Degree": 28,
+          "PhD / Doctorate": 6
+        },
+        "by_language": {
+          "English": 48,
+          "Turkish": 58
+        },
+        "by_field": {
+          "Architecture": 3,
+          "Arts & Design": 2,
+          "Arts & Humanities": 1,
+          "Business & Management": 18,
+          "Computer Science & IT": 14,
+          "Design": 3,
+          "Education": 4,
+          "Engineering": 5,
+          "Languages & Literature": 3,
+          "Medicine & Health": 29,
+          "Natural Sciences": 2,
+          "Social Sciences": 14,
+          "Sports & Physical Education": 8
+        },
+        "tuition_usd_per_year": {
+          "min": 515.3,
+          "max": 18000
+        },
+        "accepting_applications_now": 105
+      }
+    },
+    {
+      "id": "cmqwkfaba00etnwqoy53qr1ep",
+      "name": "Haliç University",
+      "alternate_name": "Haliç Üniversitesi",
+      "slug": "halic-university",
+      "url": "https://sitconnect.net/universities/halic-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "5. Levent Mah., 15 Temmuz Sehitler Cad. No:14/12, 34060 Eyupsultan, Istanbul, Turkiye",
+      "latitude": 41.085852,
+      "longitude": 28.952187,
+      "type": "Private",
+      "category": "University",
+      "founded": 1998,
+      "students": 17172,
+      "international_students": 1853,
+      "ranking": null,
+      "qs_ranking": null,
+      "website": "https://www.halic.edu.tr",
+      "contact": {
+        "email": "info@halic.edu.tr",
+        "phone": "+90 212 924 24 44",
+        "whatsapp": "+90 533 701 8092"
+      },
+      "description": "Haliç University is a private foundation university in Istanbul, Türkiye, established in 1998. It offers programmes across medicine and health sciences, engineering, business, fine arts, conservatory and the social sciences, with campuses along the Golden Horn (Haliç).",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [
+        "September",
+        "February"
+      ],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "Halic University offers dedicated student housing marketed as Halic Dorms and publishes accommodation guidance for international students through its international office, which also assists with residence-permit appointments. Room types, capacity and fees are not published on the public website."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/2ce3ff2cdccee53aedb3c1f2389b4e765081b535aa699e8233a6fe5ed90fabd2.png",
+        "banner": "https://halic.edu.tr/wp-content/themes/halic_universitesi/assets/images/header/halicteyasam.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/467f7586fa84b3ba58b9a76f9b920dca041e678d9fa085d9e1b84d2db601a50a.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": [
+          "https://halic.edu.tr/wp-content/themes/halic_universitesi/assets/images/header/akademik.jpg",
+          "https://halic.edu.tr/wp-content/themes/halic_universitesi/assets/images/header/ogrencimiz.jpg",
+          "https://halic.edu.tr/wp-content/themes/halic_universitesi/assets/images/header/halicteyasam.jpg",
+          "https://halic.edu.tr/wp-content/themes/halic_universitesi/assets/images/header/arastirma.jpg",
+          "https://halic.edu.tr/wp-content/themes/halic_universitesi/assets/images/mega-menu-left.jpg"
+        ]
+      },
+      "stats": {
+        "programs_total_on_site": 234,
+        "programs_active": 165,
+        "by_degree": {
+          "Associate Degree": 40,
+          "Bachelor's Degree": 48,
+          "Master's Degree": 68,
+          "PhD / Doctorate": 9
+        },
+        "by_language": {
+          "English": 24,
+          "Turkish": 141
+        },
+        "by_field": {
+          "Architecture": 9,
+          "Arts & Design": 13,
+          "Business & Management": 36,
+          "Computer Science & IT": 21,
+          "Design": 16,
+          "Engineering": 20,
+          "Languages & Literature": 5,
+          "Law": 1,
+          "Medicine & Health": 23,
+          "Natural Sciences": 8,
+          "Social Sciences": 7,
+          "Sports & Physical Education": 6
+        },
+        "tuition_usd_per_year": {
+          "min": 1500,
+          "max": 24000
+        },
+        "accepting_applications_now": 163
+      }
+    },
+    {
+      "id": "cmqwkfctc00exnwqozzpvvbce",
+      "name": "Istanbul Arel University",
+      "alternate_name": "İstanbul Arel Üniversitesi",
+      "slug": "istanbul-arel-university",
+      "url": "https://sitconnect.net/universities/istanbul-arel-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Türkoba Mahallesi, Erguvan Sokak No:26, 34537 Tepekent, Büyükçekmece, İstanbul, Türkiye",
+      "latitude": 41.0551927,
+      "longitude": 28.4981031,
+      "type": "Private",
+      "category": "University",
+      "founded": 2007,
+      "students": 13000,
+      "international_students": 650,
+      "ranking": null,
+      "qs_ranking": null,
+      "website": "https://www.arel.edu.tr",
+      "contact": {
+        "email": "int.office@arel.edu.tr",
+        "phone": "+90 850 850 27 35",
+        "whatsapp": null
+      },
+      "description": "Istanbul Arel University is a private foundation university in Istanbul, Türkiye, established in 2007. It offers programmes across engineering, health sciences, business, communication, fine arts and the social sciences, with a focus on applied, industry-linked education.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [
+        "Fall (September)",
+        "Spring (February)"
+      ],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "The Arel student village sits close to the Kemal Gözükara campus in Tepekent, Büyükçekmece, and is laid out as independent villa residences rather than a single dormitory block. Residents have a free shuttle service on scheduled ring routes, cafeteria and dining hall, 24-hour security and access to the university health centre, a semi-Olympic swimming pool, fitness centre, basketball and volleyball courts and table tennis areas."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/6c799c92c89c9d4d08708736ab678764afd15379360060bd752f6371815881b5.png",
+        "banner": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/banners/1782870582350_eapac0_istanbul-banner.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/fba39438db5a55d0ab18007f6cfac151ee15cf508954b520011dd32a2b804e85.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": [
+          "https://arel.edu.tr/wp-content/uploads/2022/04/3.jpg",
+          "https://arel.edu.tr/wp-content/uploads/2022/04/5.jpg",
+          "https://arel.edu.tr/wp-content/uploads/2022/04/6.jpg",
+          "https://arel.edu.tr/wp-content/uploads/2022/04/9.jpg"
+        ]
+      },
+      "stats": {
+        "programs_total_on_site": 157,
+        "programs_active": 148,
+        "by_degree": {
+          "Associate Degree": 39,
+          "Bachelor's Degree": 46,
+          "Master's Degree": 55,
+          "PhD / Doctorate": 8
+        },
+        "by_language": {
+          "English": 13,
+          "Turkish": 135
+        },
+        "by_field": {
+          "Architecture": 6,
+          "Arts & Design": 5,
+          "Arts & Humanities": 1,
+          "Business & Management": 41,
+          "Computer Science & IT": 7,
+          "Design": 10,
+          "Education": 3,
+          "Engineering": 28,
+          "Languages & Literature": 6,
+          "Law": 2,
+          "Medicine & Health": 20,
+          "Natural Sciences": 1,
+          "Social Sciences": 18
+        },
+        "tuition_usd_per_year": {
+          "min": 586.96,
+          "max": 60000
+        },
+        "accepting_applications_now": 109
+      }
+    },
+    {
+      "id": "cmqwkf1c600ednwqos3n1c0cd",
+      "name": "Istanbul Atlas University",
+      "alternate_name": "İstanbul Atlas Üniversitesi",
+      "slug": "istanbul-atlas-university",
+      "url": "https://sitconnect.net/universities/istanbul-atlas-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Hamidiye Mahallesi, Anadolu Caddesi No:40, 34408 Kağıthane, İstanbul, Türkiye",
+      "latitude": 41.0980536,
+      "longitude": 28.9787565,
+      "type": "Foundation",
+      "category": "University",
+      "founded": 2018,
+      "students": "over 10,000",
+      "international_students": null,
+      "ranking": null,
+      "qs_ranking": null,
+      "website": "https://www.atlas.edu.tr",
+      "contact": {
+        "email": "info@atlas.edu.tr",
+        "phone": "+90 212 761 8761",
+        "whatsapp": null
+      },
+      "description": "Istanbul Atlas University is a private foundation university in Istanbul, Türkiye, established in 2018. With a strong focus on health sciences, it offers programmes across medicine, dentistry, pharmacy and allied health, alongside engineering, aviation and the social sciences.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": null
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/7dc0d2406342fd73f1e95cd580364580d72c1bd5107eb965b86f3972e54a368e.svg",
+        "banner": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/banners/1782870650429_xsszhv_istanbul-banner.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/15dd81a57a2123c402a3f4fb936ff30e004cb91790d35340457b675e308aae3d.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": []
+      },
+      "stats": {
+        "programs_total_on_site": 120,
+        "programs_active": 90,
+        "by_degree": {
+          "Associate Degree": 21,
+          "Bachelor's Degree": 32,
+          "Master's Degree": 34,
+          "PhD / Doctorate": 3
+        },
+        "by_language": {
+          "English": 25,
+          "Turkish": 65
+        },
+        "by_field": {
+          "Agriculture & Environment": 1,
+          "Architecture": 2,
+          "Business & Management": 10,
+          "Computer Science & IT": 12,
+          "Design": 5,
+          "Engineering": 6,
+          "Languages & Literature": 2,
+          "Medicine & Health": 44,
+          "Natural Sciences": 4,
+          "Social Sciences": 4
+        },
+        "tuition_usd_per_year": {
+          "min": 2220,
+          "max": 19125
+        },
+        "accepting_applications_now": 90
+      }
+    },
+    {
+      "id": "cmqwkfrpq00fpnwqoylhes80b",
+      "name": "Istanbul Aydin University",
+      "alternate_name": "İstanbul Aydın Üniversitesi",
+      "slug": "istanbul-aydin-university",
+      "url": "https://sitconnect.net/universities/istanbul-aydin-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Beşyol Mah., İnönü Cd. No:38, 34295 Küçükçekmece, İstanbul, Türkiye",
+      "latitude": 40.9917,
+      "longitude": 28.7978,
+      "type": "Private",
+      "category": "University",
+      "founded": 2007,
+      "students": 50000,
+      "international_students": 12000,
+      "ranking": "THE World University Rankings 2026: 1501+",
+      "qs_ranking": "201-1400",
+      "website": "https://www.aydin.edu.tr",
+      "contact": {
+        "email": "issa@aydin.edu.tr",
+        "phone": "+90 850 222 1428",
+        "whatsapp": null
+      },
+      "description": "Istanbul Aydın University (IAU) is a private foundation university in Istanbul, Türkiye, established in 2007. One of the city’s largest universities, it offers a wide range of English- and Turkish-medium programmes across medicine, engineering, business, communication, fine arts and the health and social sciences.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "Istanbul Aydın University runs a women's dormitory close to the Florya campus and has agreements with a number of private dormitories in the surrounding districts, which international students can book through the university's student affairs and Erasmus offices. Many students share flats instead, most commonly in Sefaköy, Florya, Bahçelievler, Bakırköy, Ataköy or Avcılar, all within easy commuting distance of the campus. The International Student Affairs office assists new arrivals with finding and arranging housing before and after registration."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/a8281608795c6df74c195f6d65c58b0237ac252823aca345bba3c380e564b8db.png",
+        "banner": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/banners/1782885472864_wgrakv_istanbul-banner.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/a11efc245017f881e1ab961ce1f5d09ba4486257087a3ff032e6a5163d606153.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": []
+      },
+      "stats": {
+        "programs_total_on_site": 455,
+        "programs_active": 380,
+        "by_degree": {
+          "Associate Degree": 67,
+          "Bachelor's Degree": 94,
+          "Master's Degree": 152,
+          "PhD / Doctorate": 67
+        },
+        "by_language": {
+          "Arabic": 5,
+          "English": 81,
+          "Russian": 2,
+          "Turkish": 292
+        },
+        "by_field": {
+          "Agriculture & Environment": 4,
+          "Architecture": 12,
+          "Arts & Design": 19,
+          "Arts & Humanities": 4,
+          "Business & Management": 66,
+          "Computer Science & IT": 17,
+          "Design": 14,
+          "Education": 38,
+          "Engineering": 46,
+          "Languages & Literature": 18,
+          "Law": 10,
+          "Medicine & Health": 72,
+          "Natural Sciences": 6,
+          "Social Sciences": 48,
+          "Sports & Physical Education": 6
+        },
+        "tuition_usd_per_year": {
+          "min": 3000,
+          "max": 25000
+        },
+        "accepting_applications_now": 342
+      }
+    },
+    {
+      "id": "cmqwkesmm00dxnwqoiihz74kp",
+      "name": "Istanbul Bilgi University",
+      "alternate_name": "İstanbul Bilgi Üniversitesi",
+      "slug": "istanbul-bilgi-university",
+      "url": "https://sitconnect.net/universities/istanbul-bilgi-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Eski Silahtarağa Elektrik Santralı, Kazım Karabekir Cad. No: 2/13, 34060 Eyüpsultan, İstanbul",
+      "latitude": 41.0575,
+      "longitude": 28.9469,
+      "type": "Private",
+      "category": "University",
+      "founded": 1996,
+      "students": 18945,
+      "international_students": 1321,
+      "ranking": null,
+      "qs_ranking": "1201-1400",
+      "website": "https://www.bilgi.edu.tr",
+      "contact": {
+        "email": "info@bilgi.edu.tr",
+        "phone": "444 0 428",
+        "whatsapp": null
+      },
+      "description": "Istanbul Bilgi University is a private foundation university in Istanbul, Türkiye, established in 1996. Part of Global University Systems, it is known for the social sciences, law, communication, business and the arts, with a vibrant campus on the Golden Horn (santralistanbul).",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": null
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/b3d6c5a64f5e90a31746a64d7537fc8f2dcb22b51e41500414c0efd8b5f5e672.png",
+        "banner": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/banners/1782885565081_lucqpp_istanbul-banner.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/755505d434f633d32756b1625d2694addc5e810ee74bed0fd97346a24d0455ab.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": []
+      },
+      "stats": {
+        "programs_total_on_site": 249,
+        "programs_active": 167,
+        "by_degree": {
+          "Associate Degree": 28,
+          "Bachelor's Degree": 57,
+          "Master's Degree": 73,
+          "PhD / Doctorate": 9
+        },
+        "by_language": {
+          "English": 101,
+          "Turkish": 66
+        },
+        "by_field": {
+          "Architecture": 6,
+          "Arts & Design": 10,
+          "Arts & Humanities": 4,
+          "Business & Management": 57,
+          "Computer Science & IT": 8,
+          "Design": 9,
+          "Engineering": 11,
+          "Languages & Literature": 3,
+          "Law": 14,
+          "Medicine & Health": 19,
+          "Natural Sciences": 1,
+          "Social Sciences": 25
+        },
+        "tuition_usd_per_year": {
+          "min": 2000,
+          "max": 30000
+        },
+        "accepting_applications_now": 58
+      }
+    },
+    {
+      "id": "cmqwkezbl00e9nwqoha4egfyx",
+      "name": "Istanbul Galata University",
+      "alternate_name": "İstanbul Galata Üniversitesi",
+      "slug": "istanbul-galata-university",
+      "url": "https://sitconnect.net/universities/istanbul-galata-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Evliya Çelebi Mahallesi, Meşrutiyet Caddesi No: 62, Tepebaşı, Beyoğlu, İstanbul",
+      "latitude": 41.029577,
+      "longitude": 28.97284,
+      "type": "Private",
+      "category": "University",
+      "founded": 2019,
+      "students": null,
+      "international_students": null,
+      "ranking": null,
+      "qs_ranking": null,
+      "website": "https://www.galata.edu.tr",
+      "contact": {
+        "email": "info@galata.edu.tr",
+        "phone": "+90 212 912 50 50",
+        "whatsapp": null
+      },
+      "description": "Istanbul Galata University is a private foundation university in Istanbul, Türkiye, established in 2019. Located in the historic Galata district, it offers programmes across health sciences, engineering, business, economics and the social sciences.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": null
+      },
+      "features": [],
+      "media": {
+        "logo": "https://www.galata.edu.tr/Content/assets/svg/galata_universitesi_logo_w_en.svg",
+        "banner": "https://www.galata.edu.tr/Content/assets/images/tabbg02.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/a3f115014f2504d1ca37afaf3559d50c6121d13382df3307c4732f55cd5c9e95.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": []
+      },
+      "stats": {
+        "programs_total_on_site": 59,
+        "programs_active": 46,
+        "by_degree": {
+          "Associate Degree": 12,
+          "Bachelor's Degree": 22,
+          "Language Course": 1,
+          "Master's Degree": 11
+        },
+        "by_language": {
+          "English": 7,
+          "Turkish": 39
+        },
+        "by_field": {
+          "Architecture": 4,
+          "Arts & Design": 2,
+          "Business & Management": 9,
+          "Computer Science & IT": 7,
+          "Design": 3,
+          "Engineering": 1,
+          "Languages & Literature": 2,
+          "Medicine & Health": 12,
+          "Social Sciences": 5,
+          "Sports & Physical Education": 1
+        },
+        "tuition_usd_per_year": {
+          "min": 1200,
+          "max": 14500
+        },
+        "accepting_applications_now": 43
+      }
+    },
+    {
+      "id": "cmqwkfeub00f1nwqoh6k7k820",
+      "name": "Istanbul Gelisim University",
+      "alternate_name": "Istanbul Gelisim Universitesi",
+      "slug": "istanbul-gelisim-university-2",
+      "url": "https://sitconnect.net/universities/istanbul-gelisim-university-2",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Cihangir Mah. Sehit Jandarma Komando Er Hakan Oner Sk. No:1, Avcilar, Istanbul, Turkiye",
+      "latitude": 41.0091,
+      "longitude": 28.7176,
+      "type": "Private",
+      "category": "University",
+      "founded": 2008,
+      "students": 25868,
+      "international_students": 10000,
+      "ranking": "THE World University Rankings 2026: 1001–1200",
+      "qs_ranking": null,
+      "website": "https://www.gelisim.edu.tr",
+      "contact": {
+        "email": "bilgi@gelisim.edu.tr",
+        "phone": "+90 212 422 70 00",
+        "whatsapp": null
+      },
+      "description": "Istanbul Gelişim University is a private foundation university in Istanbul, Türkiye, established in 2011. One of the city’s largest and most international universities, it offers English- and Turkish-medium programmes across health sciences, engineering and architecture, applied sciences, economics and the fine arts.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "Istanbul Gelisim University does not run its own dormitories. Instead, the International Relations Office maintains a list of more than fifteen private dormitories and student residences in the districts around the Avcılar campus and helps incoming students arrange a place. Shared flats with Turkish students are also commonly arranged through the office and student networks, and prices are set directly by each private provider."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/05a0a9433529e54918f3e773784f0e53b94ce13c5a4ff0d2ec53ca49a20b6cc6.png",
+        "banner": "https://www.gelisim.edu.tr/Areas/Iguweb/assets/imgNew/HeaderImages/uluslararasi.png",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/9304bc12b737b0ff93271e3796a326344a3a1de3478a1d682bf6447c9c1733dd.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": [
+          "https://www.gelisim.edu.tr/Areas/Iguweb/assets/imgNew/HeaderImages/universite.png",
+          "https://www.gelisim.edu.tr/Areas/Iguweb/assets/imgNew/HeaderImages/akademik.png",
+          "https://www.gelisim.edu.tr/Areas/Iguweb/assets/imgNew/HeaderImages/arastirma.png",
+          "https://www.gelisim.edu.tr/Areas/Iguweb/assets/imgNew/HeaderImages/ogrenci.png",
+          "https://www.gelisim.edu.tr/Areas/Iguweb/assets/imgNew/HeaderImages/uluslararasi.png"
+        ]
+      },
+      "stats": {
+        "programs_total_on_site": 520,
+        "programs_active": 244,
+        "by_degree": {
+          "Associate Degree": 67,
+          "Bachelor's Degree": 81,
+          "Master's Degree": 85,
+          "PhD / Doctorate": 11
+        },
+        "by_language": {
+          "English": 53,
+          "Turkish": 191
+        },
+        "by_field": {
+          "Agriculture & Environment": 2,
+          "Architecture": 9,
+          "Arts & Design": 10,
+          "Business & Management": 55,
+          "Computer Science & IT": 21,
+          "Design": 8,
+          "Education": 2,
+          "Engineering": 41,
+          "Languages & Literature": 5,
+          "Law": 1,
+          "Medicine & Health": 50,
+          "Social Sciences": 30,
+          "Sports & Physical Education": 10
+        },
+        "tuition_usd_per_year": {
+          "min": 2790,
+          "max": 70000
+        },
+        "accepting_applications_now": 238
+      }
+    },
+    {
+      "id": "cmqwkemrg00dlnwqonov9415u",
+      "name": "Istanbul Kent University",
+      "alternate_name": "İstanbul Kent Üniversitesi",
+      "slug": "istanbul-kent-university",
+      "url": "https://sitconnect.net/universities/istanbul-kent-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Merkez Mah., Cendere Cad. No:24, 34406 Kagithane, Istanbul, Turkiye",
+      "latitude": 41.085577,
+      "longitude": 28.980334,
+      "type": "Private",
+      "category": "University",
+      "founded": 2016,
+      "students": 14966,
+      "international_students": 6689,
+      "ranking": null,
+      "qs_ranking": null,
+      "website": "https://www.kent.edu.tr",
+      "contact": {
+        "email": "international@kent.edu.tr",
+        "phone": "+90 212 610 10 10",
+        "whatsapp": null
+      },
+      "description": "Istanbul Kent University is a private foundation university in Istanbul, Türkiye, established in 2016. It offers programmes across health sciences, engineering, dentistry, economics, fine arts and the social sciences in the heart of the city.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [
+        "Fall"
+      ],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": null
+      },
+      "features": [],
+      "media": {
+        "logo": "https://www.kent.edu.tr/Content/images/logo-yeni-en.png",
+        "banner": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/banners/1782886342590_klxfmj_istanbul-banner.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/5cbd204ec28950cddf6373dc3caa008634e609e7759acdcf902c36c4d42a6ce0.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": "https://www.kent.edu.tr/sanal-tur/kagithane/",
+        "gallery": [
+          "https://www.kent.edu.tr/content/images/Etkinlikler_Guncel/Fransa_istanbul_Baskonsolosu_Kampusumuzu_Ziyaret_Etti_kapak.jpg",
+          "https://www.kent.edu.tr/content/images/Etkinlikler_Guncel/Diplomatik_Taninma_55_1_2.png",
+          "https://www.kent.edu.tr/content/images/haberler/NAFSA_2026_1.png"
+        ]
+      },
+      "stats": {
+        "programs_total_on_site": 91,
+        "programs_active": 88,
+        "by_degree": {
+          "Associate Degree": 25,
+          "Bachelor's Degree": 35,
+          "Master's Degree": 22,
+          "PhD / Doctorate": 6
+        },
+        "by_language": {
+          "English": 17,
+          "Turkish": 71
+        },
+        "by_field": {
+          "Architecture": 2,
+          "Arts & Design": 6,
+          "Arts & Humanities": 2,
+          "Business & Management": 14,
+          "Computer Science & IT": 3,
+          "Design": 2,
+          "Engineering": 2,
+          "Law": 2,
+          "Medicine & Health": 44,
+          "Social Sciences": 11
+        },
+        "tuition_usd_per_year": {
+          "min": 1300,
+          "max": 35000
+        },
+        "accepting_applications_now": 85
+      }
+    },
+    {
+      "id": "cmqwkfzmx00g5nwqokfkgzbxv",
+      "name": "Istanbul Kultur University",
+      "alternate_name": "İstanbul Kültür Üniversitesi",
+      "slug": "istanbul-kultur-university",
+      "url": "https://sitconnect.net/universities/istanbul-kultur-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Ataköy Kampüsü, E5 Karayolu Üzeri, Bakırköy, 34158 İstanbul, Türkiye",
+      "latitude": 40.99111,
+      "longitude": 28.83167,
+      "type": "Private",
+      "category": "University",
+      "founded": 1997,
+      "students": 10330,
+      "international_students": 2322,
+      "ranking": "QS Europe: 601+; QS Emerging Europe and Central Asia: 401-450 (year not stated)",
+      "qs_ranking": null,
+      "website": "https://www.iku.edu.tr",
+      "contact": {
+        "email": "kultur@iku.edu.tr",
+        "phone": "+90 212 498 41 41",
+        "whatsapp": "+90 534 365 49 29"
+      },
+      "description": "Istanbul Kültür University (IKU) is a private foundation university in Istanbul, Türkiye, established in 1997. It offers programmes across engineering, architecture, law, economics and administrative sciences, arts and design, and the sciences.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [
+        "Fall semester - end of September",
+        "Spring semester - end of February"
+      ],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "The university runs the İKÜ Girls Dormitory with a capacity of 211 places in two- to four-person rooms, each with a private bathroom and 24-hour hot water, air conditioning, wireless internet, wardrobes, desks and a mini fridge. Shared facilities include lounges, study rooms, free laundry and ironing rooms, a cafeteria serving breakfast and dinner, and 24/7 security with card access. Prices are provided by the International Office on request."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/742be5ebc75115572a49ebb4889275c0aa0729112bb1c97714828b8017d80711.jpg",
+        "banner": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/banners/1782886425010_3zkmbs_istanbul-banner.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/bbc5b8d874167c9849cd36828a466e3cce7d1fad606489d2cf2b65929fdb6fda.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": []
+      },
+      "stats": {
+        "programs_total_on_site": 247,
+        "programs_active": 175,
+        "by_degree": {
+          "Associate Degree": 28,
+          "Bachelor's Degree": 42,
+          "Master's Degree": 90,
+          "PhD / Doctorate": 15
+        },
+        "by_language": {
+          "English": 31,
+          "Turkish": 144
+        },
+        "by_field": {
+          "Architecture": 13,
+          "Arts & Design": 6,
+          "Business & Management": 52,
+          "Computer Science & IT": 9,
+          "Design": 8,
+          "Education": 12,
+          "Engineering": 31,
+          "Languages & Literature": 5,
+          "Law": 11,
+          "Medicine & Health": 9,
+          "Natural Sciences": 6,
+          "Social Sciences": 13
+        },
+        "tuition_usd_per_year": {
+          "min": 1173.91,
+          "max": 13500
+        },
+        "accepting_applications_now": 155
+      }
+    },
+    {
+      "id": "cmqx9u7x80005bqr8oxpevlfb",
+      "name": "Istanbul Nisantasi University",
+      "alternate_name": "İstanbul Nişantaşı Üniversitesi",
+      "slug": "istanbul-nisantasi-university",
+      "url": "https://sitconnect.net/universities/istanbul-nisantasi-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "NeoTech Campus, Maslak Mah. Tasyoncasi Sok. No:1V, Sariyer, Istanbul, Turkiye",
+      "latitude": 41.119579,
+      "longitude": 29.008676,
+      "type": "Private",
+      "category": "University",
+      "founded": 2009,
+      "students": 30312,
+      "international_students": 5690,
+      "ranking": "THE Impact Rankings 2025: SDG 7 201–300; SDG 3 601–800; no overall world rank",
+      "qs_ranking": null,
+      "website": "https://www.nisantasi.edu.tr",
+      "contact": {
+        "email": "info@nisantasi.edu.tr",
+        "phone": "+90 212 210 10 10",
+        "whatsapp": "+90 212 210 10 10"
+      },
+      "description": "Istanbul Nişantaşı University is a private foundation university in Istanbul, Türkiye, established in 2012. It offers career-oriented programmes across engineering and architecture, health sciences, economics, communication, art and design, and the social sciences.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [
+        "Fall (September)",
+        "Spring (February)"
+      ],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": null
+      },
+      "features": [],
+      "media": {
+        "logo": "https://www.nisantasi.edu.tr/assets/images/header-logo2.png",
+        "banner": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/banners/1782886500090_1nfs8c_istanbul-banner.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/d7d2f7de6dbd3bdc1c9f70d558337e9d443cd061ac51c3a77bc255b696f9338d.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": [
+          "https://www.nisantasi.edu.tr/Images/Yazilar/tercih-doneminde-adaylarin-bulusma-noktasi-neotech-kampusu-1981133108.jpg",
+          "https://www.nisantasi.edu.tr/Images/Yazilar/istanbul-nisantasi-universitesi-kazakistanda-iki-stratejik-is-birligine-imza-atti-821427281.jpg",
+          "https://www.nisantasi.edu.tr/Images/Yazilar/istanbul-nisantasi-universitesi-iau-ile-uluslararasi-is-birliklerini-guclendiriyor-174098-1649134366.jpg"
+        ]
+      },
+      "stats": {
+        "programs_total_on_site": 281,
+        "programs_active": 233,
+        "by_degree": {
+          "Associate Degree": 63,
+          "Bachelor's Degree": 80,
+          "Master's Degree": 85,
+          "PhD / Doctorate": 5
+        },
+        "by_language": {
+          "English": 34,
+          "Turkish": 199
+        },
+        "by_field": {
+          "Architecture": 9,
+          "Arts & Design": 12,
+          "Arts & Humanities": 1,
+          "Business & Management": 71,
+          "Computer Science & IT": 19,
+          "Design": 13,
+          "Engineering": 29,
+          "Languages & Literature": 2,
+          "Law": 1,
+          "Medicine & Health": 37,
+          "Natural Sciences": 1,
+          "Social Sciences": 24,
+          "Sports & Physical Education": 14
+        },
+        "tuition_usd_per_year": {
+          "min": 1300,
+          "max": 18500
+        },
+        "accepting_applications_now": 222
+      }
+    },
+    {
+      "id": "cmqwkdbdg00b1nwqo3zomn07y",
+      "name": "Istanbul Okan University",
+      "alternate_name": "İstanbul Okan Üniversitesi",
+      "slug": "istanbul-okan-university",
+      "url": "https://sitconnect.net/universities/istanbul-okan-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Istanbul Okan University Tuzla Campus, 34959 Akfirat, Tuzla, Istanbul, Turkiye",
+      "latitude": 40.951734,
+      "longitude": 29.392319,
+      "type": "Private",
+      "category": "University",
+      "founded": 1999,
+      "students": 12512,
+      "international_students": 3503,
+      "ranking": "THE World University Rankings (latest): 1501+; THE Impact Rankings: 601–800",
+      "qs_ranking": null,
+      "website": "https://www.okan.edu.tr",
+      "contact": {
+        "email": "admission@okan.edu.tr",
+        "phone": "+90 216 677 16 30",
+        "whatsapp": null
+      },
+      "description": "Istanbul Okan University is a private foundation university in Istanbul, Türkiye, established in 1999. It offers programmes across medicine, dentistry, engineering, business, law and the health and social sciences, with a strong international focus and multilingual instruction.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "Five dormitory buildings on the Tuzla campus accommodate around 1,500 students in separate male and female blocks. Rooms range from single to four-person occupancy, each with private bathroom and refrigerator, and annual fees are published with and without meal plans. Free study rooms, laundry, prayer room, wired and wireless internet and 24-hour hot water are included, with round-the-clock staff, security and on-site medical services. Residents also use the campus fitness centre, swimming pool, squash and other sports facilities plus four dining halls. Students at the city-centre Sisli/Mecidiyekoy site are directed to nearby private residences."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/6ad7e8a7fbeb04b68b745f80c5df05f7dd894029209cd73cc61e7f03fa100cee.png",
+        "banner": "https://www.okan.edu.tr/uploads/c_1920x760/slider/tip-ve-dis-hekimligi-fakulteleri/banner-tip4.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/f9b0e6ce8a61101bfb388b36676c6f68b82e2f14b6ff02c97a01e1791d70579e.jpg",
+        "video": "https://www.okan.edu.tr/theme/img/okan-tanitim-en.webm",
+        "brochure": null,
+        "virtual_tour": "https://360.okan.edu.tr/",
+        "gallery": [
+          "https://www.okan.edu.tr/uploads/c_1920x760/slider/farkliliklarin-universitesi-okan/okan-banner-farkliliklarin-universitesi.jpg",
+          "https://www.okan.edu.tr/uploads/c_1920x760/slider/tip-ve-dis-hekimligi-fakulteleri/banner-tip4.jpg",
+          "https://www.okan.edu.tr/theme/img/campus.png",
+          "https://www.okan.edu.tr/uploads/slider/1-no/surdurulebilir-kalkinma-amaclari-mb-27102023.jpg"
+        ]
+      },
+      "stats": {
+        "programs_total_on_site": 539,
+        "programs_active": 228,
+        "by_degree": {
+          "Associate Degree": 4,
+          "Bachelor's Degree": 64,
+          "Master's Degree": 138,
+          "PhD / Doctorate": 22
+        },
+        "by_language": {
+          "English": 53,
+          "Russian": 1,
+          "Turkish": 174
+        },
+        "by_field": {
+          "Architecture": 17,
+          "Arts & Design": 18,
+          "Business & Management": 64,
+          "Computer Science & IT": 15,
+          "Design": 5,
+          "Education": 12,
+          "Engineering": 22,
+          "Languages & Literature": 6,
+          "Law": 14,
+          "Medicine & Health": 38,
+          "Social Sciences": 15,
+          "Sports & Physical Education": 2
+        },
+        "tuition_usd_per_year": {
+          "min": 2025,
+          "max": 27075
+        },
+        "accepting_applications_now": 225
+      }
+    },
+    {
+      "id": "cmqwkctmc00a1nwqoymtv5ony",
+      "name": "Istanbul Rumeli University",
+      "alternate_name": "Istanbul Rumeli University",
+      "slug": "istanbul-rumeli-university",
+      "url": "https://sitconnect.net/universities/istanbul-rumeli-university",
+      "city": "Istanbul",
+      "province": null,
+      "address": null,
+      "latitude": 41.0787145,
+      "longitude": 28.2700921,
+      "type": "Private",
+      "category": null,
+      "founded": 2015,
+      "students": null,
+      "international_students": null,
+      "ranking": null,
+      "qs_ranking": null,
+      "website": "https://www.rumeli.edu.tr",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "whatsapp": null
+      },
+      "description": "Istanbul Rumeli University is a private foundation university in Istanbul, Türkiye, established in 2015. It offers career-focused programmes across health sciences, engineering and architecture, applied sciences, and economics and administrative sciences.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": null
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/universities/covers/cmqwkctmc00a1nwqoymtv5ony.png",
+        "banner": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/banners/1782886775266_wn8ti6_istanbul-banner.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/universities/covers/cmqwkctmc00a1nwqoymtv5ony.png",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": []
+      },
+      "stats": {
+        "programs_total_on_site": 21,
+        "programs_active": 21,
+        "by_degree": {
+          "Bachelor's Degree": 21
+        },
+        "by_language": {
+          "English": 1,
+          "Turkish": 20
+        },
+        "by_field": {
+          "Architecture": 2,
+          "Arts & Design": 2,
+          "Business & Management": 3,
+          "Computer Science & IT": 3,
+          "Education": 1,
+          "Medicine & Health": 5,
+          "Social Sciences": 2,
+          "Sports & Physical Education": 3
+        },
+        "tuition_usd_per_year": {
+          "min": 1800,
+          "max": 6000
+        },
+        "accepting_applications_now": 21
+      }
+    },
+    {
+      "id": "cmqwkdrdc00bxnwqo4efopc83",
+      "name": "Istanbul Sabahattin Zaim University",
+      "alternate_name": "İZÜ",
+      "slug": "istanbul-sabahattin-zaim-university",
+      "url": "https://sitconnect.net/universities/istanbul-sabahattin-zaim-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Halkalı Caddesi No: 281, Halkalı, Küçükçekmece, 34303 Istanbul, Türkiye",
+      "latitude": 41.033054,
+      "longitude": 28.788889,
+      "type": "Private",
+      "category": "University",
+      "founded": 2010,
+      "students": 8598,
+      "international_students": 1398,
+      "ranking": null,
+      "qs_ranking": null,
+      "website": "https://www.izu.edu.tr",
+      "contact": {
+        "email": "international@izu.edu.tr",
+        "phone": "+90 212 692 9622",
+        "whatsapp": "+90 552 918 9798"
+      },
+      "description": "Istanbul Sabahattin Zaim University (İZÜ) is a private foundation university in Istanbul, Türkiye, established in 2010. It offers programmes across engineering and natural sciences, health sciences, business, education, Islamic sciences and the social sciences.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [
+        "Fall (September)",
+        "Spring (February)"
+      ],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "The university refers international students to guesthouse accommodation, which it describes as offering a warm and friendly living environment; specific capacities and prices are not published on the international pages."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/1782894034559_pb7bsj_isu_logo.png",
+        "banner": "https://www.izu.edu.tr/images/default-source/slider/izu2a6dad864c4b545a3853e9e80a15e906f.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/ddeb2a17ca926953aa0c15d800e2088939782b54832eea0e356b7bbd02f92a11.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": "https://www.izu.edu.tr/en/institutional/virtual-campus-tour",
+        "gallery": []
+      },
+      "stats": {
+        "programs_total_on_site": 120,
+        "programs_active": 82,
+        "by_degree": {
+          "Bachelor's Degree": 43,
+          "Master's Degree": 26,
+          "PhD / Doctorate": 13
+        },
+        "by_language": {
+          "Arabic": 6,
+          "English": 13,
+          "Turkish": 63
+        },
+        "by_field": {
+          "Architecture": 3,
+          "Arts & Humanities": 11,
+          "Business & Management": 17,
+          "Computer Science & IT": 6,
+          "Design": 1,
+          "Education": 11,
+          "Engineering": 7,
+          "Languages & Literature": 2,
+          "Law": 4,
+          "Medicine & Health": 4,
+          "Natural Sciences": 1,
+          "Social Sciences": 14,
+          "Sports & Physical Education": 1
+        },
+        "tuition_usd_per_year": {
+          "min": 391.3,
+          "max": 8000
+        },
+        "accepting_applications_now": 42
+      }
+    },
+    {
+      "id": "cmqwke3uf00clnwqoxi04nhzi",
+      "name": "Istanbul Yeni Yüzyıl University",
+      "alternate_name": "T.C. İstanbul Yeni Yüzyıl Üniversitesi",
+      "slug": "istanbul-yeni-yuzyil-university",
+      "url": "https://sitconnect.net/universities/istanbul-yeni-yuzyil-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Maltepe Mahallesi, Yılanlı Ayazma Caddesi No: 26, 34010 Cevizlibağ, Zeytinburnu, Istanbul, Türkiye",
+      "latitude": 41.016392,
+      "longitude": 28.90661,
+      "type": "Foundation",
+      "category": "University",
+      "founded": 2009,
+      "students": 20100,
+      "international_students": 9700,
+      "ranking": null,
+      "qs_ranking": null,
+      "website": "https://www.yeniyuzyil.edu.tr",
+      "contact": {
+        "email": "international.office@yeniyuzyil.edu.tr",
+        "phone": "+90 (212) 255 60 06",
+        "whatsapp": "+90 538 011 1405"
+      },
+      "description": "Istanbul Yeni Yüzyıl University is a private foundation university in Istanbul, Türkiye, established in 2009. With a strong emphasis on health sciences, it offers programmes across medicine, dentistry, pharmacy, health sciences, engineering and the social sciences.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "The university does not run its own halls of residence but has agreements with private student dormitories in Istanbul that give its students discounted rates. Partner residences include the Novu women's dormitory, which offers cash and card payment discounts plus early-registration reductions, and the Kampüs Otuz Dört women's and men's dormitories in Beşyol, Küçükçekmece. The international office publishes contact details for each dormitory so students can arrange housing directly."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://www.yeniyuzyil.edu.tr/assets/images/logo.png",
+        "banner": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/banners/1782888563366_klzjvg_istanbul-banner.jpg",
+        "cover": "https://cmspanel.yeniyuzyil.edu.tr/uploaded/images/harita-img-1.png",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": [
+          "https://cmspanel.yeniyuzyil.edu.tr/uploaded/images/harita-img-2.png",
+          "https://cmspanel.yeniyuzyil.edu.tr/uploaded/images/harita-img-5.png",
+          "https://cmspanel.yeniyuzyil.edu.tr/uploaded/images/tip-fakultesi-2.png",
+          "https://cmspanel.yeniyuzyil.edu.tr/uploaded/images/dis-hastanesi-6.png"
+        ]
+      },
+      "stats": {
+        "programs_total_on_site": 77,
+        "programs_active": 71,
+        "by_degree": {
+          "Associate Degree": 23,
+          "Bachelor's Degree": 26,
+          "Master's Degree": 20,
+          "PhD / Doctorate": 2
+        },
+        "by_language": {
+          "English": 10,
+          "Turkish": 61
+        },
+        "by_field": {
+          "Architecture": 1,
+          "Arts & Design": 4,
+          "Business & Management": 15,
+          "Design": 2,
+          "Engineering": 4,
+          "Languages & Literature": 6,
+          "Law": 4,
+          "Medicine & Health": 25,
+          "Natural Sciences": 1,
+          "Social Sciences": 9
+        },
+        "tuition_usd_per_year": {
+          "min": 1500,
+          "max": 13000
+        },
+        "accepting_applications_now": 22
+      }
+    },
+    {
+      "id": "cmqwkekwp00dhnwqojx68sobc",
+      "name": "Istinye University",
+      "alternate_name": "İstinye Üniversitesi",
+      "slug": "istinye-university",
+      "url": "https://sitconnect.net/universities/istinye-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Ayazağa Mah. Azerbaycan Cad. (Vadi İstanbul 4A) Blok No: 3H, 34396 Sarıyer, İstanbul",
+      "latitude": 41.1018753,
+      "longitude": 28.9774081,
+      "type": "Private",
+      "category": "University",
+      "founded": 2015,
+      "students": 13839,
+      "international_students": 3051,
+      "ranking": "31st in Türkiye (URAP 2025-2026); 16th in Türkiye in THE World University Rankings 2026",
+      "qs_ranking": "1100 - 1200",
+      "website": "https://www.istinye.edu.tr",
+      "contact": {
+        "email": "info@istinye.edu.tr",
+        "phone": "+90 850 283 60 00",
+        "whatsapp": null
+      },
+      "description": "İstinye University is a private foundation university in Istanbul, Türkiye, established in 2015 and affiliated with the MLP Care / Medical Park hospital group. It has a strong focus on health sciences, offering programmes across medicine, dentistry, pharmacy, engineering, business and the social sciences.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [
+        "Fall (September)",
+        "Spring (February)"
+      ],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "İstinye University does not operate its own halls of residence; instead it maintains agreements with a set of private student dormitories across Istanbul that offer discounted rates to ISU students, including Konforist (Eyüpsultan), Republika and Academia in Maslak/Sarıyer, Santral in Eyüpsultan and Dormhouse in Beyoğlu. Options cover single through multi-share rooms, with separate male and female buildings and shuttle or metro access to the Vadi and Topkapı campuses. Many international students also rent shared flats in the surrounding Sarıyer, Maslak and Kağıthane districts."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/48e90eb37c7045d2155f66c8bc925543f41c25a1929902dec17c451ecfc96a4a.png",
+        "banner": "https://www.istinye.edu.tr/sites/default/files/2025-06/DSC04736-2568567.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/5cd9824610b360f667636a2d6a181d65dfb1a9b8e03634ea68e4f336c55cb3c8.jpg",
+        "video": "https://www.istinye.edu.tr/sites/default/files/2025-07/urap.mp4",
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": [
+          "https://www.istinye.edu.tr/sites/default/files/2025-06/DSCF8980bw.jpg",
+          "https://www.istinye.edu.tr/sites/default/files/2025-06/DSCF8094124122215.jpg",
+          "https://www.istinye.edu.tr/sites/default/files/2025-06/_ISU6823michelalal%20limandra.jpg",
+          "https://www.istinye.edu.tr/sites/default/files/2025-06/DSC04736-2568567.jpg"
+        ]
+      },
+      "stats": {
+        "programs_total_on_site": 198,
+        "programs_active": 184,
+        "by_degree": {
+          "Associate Degree": 34,
+          "Bachelor's Degree": 49,
+          "Master's Degree": 52,
+          "PhD / Doctorate": 49
+        },
+        "by_language": {
+          "English": 47,
+          "Turkish": 137
+        },
+        "by_field": {
+          "Agriculture & Environment": 1,
+          "Architecture": 6,
+          "Arts & Design": 8,
+          "Business & Management": 20,
+          "Computer Science & IT": 20,
+          "Design": 7,
+          "Education": 1,
+          "Engineering": 11,
+          "Languages & Literature": 4,
+          "Law": 1,
+          "Medicine & Health": 81,
+          "Natural Sciences": 12,
+          "Social Sciences": 12
+        },
+        "tuition_usd_per_year": {
+          "min": 2700,
+          "max": 27550
+        },
+        "accepting_applications_now": 150
+      }
+    },
+    {
+      "id": "cmqwkdhnw00bdnwqo33zalrel",
+      "name": "Işık University",
+      "alternate_name": "FMV Isik Universitesi",
+      "slug": "isik-university",
+      "url": "https://sitconnect.net/universities/isik-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Isik University Sile Campus, Mesrutiyet Mahallesi, Universite Sokak No: 2, 34980 Sile, Istanbul, Turkiye",
+      "latitude": 41.168636,
+      "longitude": 29.56264,
+      "type": "Foundation",
+      "category": "University",
+      "founded": 1996,
+      "students": 8000,
+      "international_students": 1100,
+      "ranking": null,
+      "qs_ranking": null,
+      "website": "https://www.isikun.edu.tr",
+      "contact": {
+        "email": "info@isikun.edu.tr",
+        "phone": "+90 444 0 799",
+        "whatsapp": null
+      },
+      "description": "Işık University is a private foundation university in Istanbul, Türkiye, established in 1996 and rooted in the historic Feyziye Schools Foundation (1885). It offers English-medium programmes across engineering, business, economics, communication, fine arts and the sciences.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [
+        "Fall (September)",
+        "Spring (February)"
+      ],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "Student dormitories are located on the Sile campus and consist of 16 buildings with a combined capacity of 1,455 beds, mostly in three-person rooms with sea or forest views, plus four two-person rooms adapted for students with disabilities. Rooms include a desk, bookshelf, wardrobe, study chair and fridge, and shared facilities cover 24-hour study rooms, laundries, kitchens, central heating, high-speed wired and wireless internet, cleaning services and round-the-clock security. Published 2025-26 annual rates run from about USD 2,050 for a triple room to about USD 6,600 for a single room, with optional meal plans."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/41711e5c509073968efad92f46cc238d2d20a771bb549a8aa9196f90ce3e0755.png",
+        "banner": "https://www.isikun.edu.tr/sites/default/files/2026-03/fevziye-mektepleri-vakfi-isik-universitesi.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/ea83120512f4906e485092e8d705f14efad0e9f2c2dc268f7a98c3eb129566bb.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": [
+          "https://www.isikun.edu.tr/sites/default/files/styles/image_gallery/public/2024-10/02-sile.jpg.webp",
+          "https://www.isikun.edu.tr/sites/default/files/styles/image_gallery/public/2024-10/03-sile.jpg.webp",
+          "https://www.isikun.edu.tr/sites/default/files/styles/image_gallery/public/2024-10/04-sile.jpg.webp",
+          "https://www.isikun.edu.tr/sites/default/files/2024-10/01-maslak.jpg",
+          "https://www.isikun.edu.tr/sites/default/files/2024-10/02-maslak.jpg"
+        ]
+      },
+      "stats": {
+        "programs_total_on_site": 118,
+        "programs_active": 85,
+        "by_degree": {
+          "Associate Degree": 23,
+          "Bachelor's Degree": 33,
+          "Master's Degree": 24,
+          "PhD / Doctorate": 5
+        },
+        "by_language": {
+          "English": 49,
+          "Turkish": 36
+        },
+        "by_field": {
+          "Architecture": 5,
+          "Arts & Design": 2,
+          "Arts & Humanities": 4,
+          "Business & Management": 12,
+          "Computer Science & IT": 13,
+          "Design": 6,
+          "Engineering": 19,
+          "Medicine & Health": 15,
+          "Natural Sciences": 2,
+          "Social Sciences": 7
+        },
+        "tuition_usd_per_year": {
+          "min": 1800,
+          "max": 11400
+        },
+        "accepting_applications_now": 29
+      }
+    },
+    {
+      "id": "cmqwkfo0r00fhnwqobpv0iczk",
+      "name": "Kadir Has University",
+      "alternate_name": "Kadir Has Universitesi",
+      "slug": "kadir-has-university",
+      "url": "https://sitconnect.net/universities/kadir-has-university",
+      "city": "Istanbul",
+      "province": "Istanbul Province",
+      "address": "Cibali Mah. Kadir Has Cad. 34083 Fatih, Istanbul, Turkiye",
+      "latitude": 41.02497,
+      "longitude": 28.95872,
+      "type": "Private",
+      "category": "University",
+      "founded": 1997,
+      "students": 4800,
+      "international_students": 750,
+      "ranking": "THE World University Rankings 2026: 601-800",
+      "qs_ranking": "401-450",
+      "website": "https://www.khas.edu.tr",
+      "contact": {
+        "email": "international@khas.edu.tr",
+        "phone": "+90 212 533 65 32",
+        "whatsapp": null
+      },
+      "description": "Kadir Has University is a private foundation university in Istanbul, Türkiye, established in 1997. Housed in a landmark restored tobacco factory on the Golden Horn, it is known for its programmes in communication, international relations, engineering, business, law and the arts.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [
+        "Fall (September)"
+      ],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "The university owns a 69-bed women's dormitory directly behind the Cibali Campus, offering accessible, double and triple rooms with private shower and toilet, fridge, desk and high-speed internet, plus a study hall, lounge, kitchen and laundry. Housing scholarships can cover dormitory costs for eligible female students, while the White Dove scholarship covers places for eligible male students. The university also holds discount agreements with private dormitories near campus, and state-run KYK dormitories across Istanbul are available at low monthly rates including breakfast."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/e0c5a7396f952cd861cc2cd42c910625306ebc8619f522217b16e9a26b7937e5.jpg",
+        "banner": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/banners/1782888836028_n9zmrl_istanbul-banner.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/1c127041c9160987c9daa4bdd36e2a5c464d782691e38929ea237d32ea2cf566.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": "https://sanaltur.khas.edu.tr/",
+        "gallery": []
+      },
+      "stats": {
+        "programs_total_on_site": 113,
+        "programs_active": 96,
+        "by_degree": {
+          "Bachelor's Degree": 23,
+          "Language Course": 2,
+          "Master's Degree": 54,
+          "PhD / Doctorate": 17
+        },
+        "by_language": {
+          "English": 79,
+          "Turkish": 17
+        },
+        "by_field": {
+          "Agriculture & Environment": 2,
+          "Architecture": 5,
+          "Arts & Design": 10,
+          "Arts & Humanities": 4,
+          "Business & Management": 18,
+          "Computer Science & IT": 12,
+          "Design": 5,
+          "Engineering": 12,
+          "Languages & Literature": 2,
+          "Law": 6,
+          "Natural Sciences": 3,
+          "Social Sciences": 17
+        },
+        "tuition_usd_per_year": {
+          "min": 7000,
+          "max": 11250
+        },
+        "accepting_applications_now": 84
+      }
+    },
+    {
+      "id": "cmqwk9vy3004tnwqo50rpox8m",
+      "name": "Medipol University",
+      "alternate_name": "İstanbul Medipol Üniversitesi",
+      "slug": "istanbul-medipol-university",
+      "url": "https://sitconnect.net/universities/istanbul-medipol-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Kavacik Mah. Ekinciler Cad. No: 19, Beykoz, Istanbul, Turkiye",
+      "latitude": 41.08805,
+      "longitude": 29.08833,
+      "type": "Private",
+      "category": "University",
+      "founded": 2009,
+      "students": 45000,
+      "international_students": 13000,
+      "ranking": "Times Higher Education World University Rankings 2026: 801-1000",
+      "qs_ranking": null,
+      "website": "https://www.medipol.edu.tr/en",
+      "contact": {
+        "email": "mio@medipol.edu.tr",
+        "phone": "+90 216 681 51 00",
+        "whatsapp": "+90 549 841 59 07"
+      },
+      "description": "Istanbul Medipol University is a private foundation university in Istanbul, Türkiye, established in 2009. With a strong focus on health sciences and its large Medipol Mega hospital complex, it offers programmes across medicine, dentistry, pharmacy, health sciences, engineering, law and the social sciences.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [
+        "Fall semester",
+        "Spring semester (graduate programmes only)"
+      ],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "The university runs two on-campus dormitories in Kavacik with a combined capacity of about 2,400 students: a women's dormitory on the South Campus with 1,797 places in quadruple rooms and a men's dormitory in Block D of the North Campus with 543 places in triple rooms and 13 single rooms. Rooms have a study desk and bookshelf, private bathroom with shower and WC, mini refrigerator, shoe cabinet and free Wi-Fi, and the women's dormitory adds lockable wardrobes, a hobby kitchen and a fitness centre. Shared facilities include a dining hall serving three meals a day (paid separately), a cafeteria and laundry rooms with ironing; bedding is provided and cleaned periodically. Students based at the Halic campus generally use the many private dormitories in the surrounding university district."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/975fd690ead0d2b6a882c54d100293fbe03dadd3608f2ca4661c393328723871.webp",
+        "banner": "https://www.medipol.edu.tr/sites/default/files/styles/slider_new/public/2026-07/ist-tan%C4%B1t%C4%B1m2026-sosyal-medya_1920x1080px.jpg.webp",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/e8e5c7244538e4b3e8f3287c5667d7318bfe1338415f2da62ddc11055c50bbf9.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": [
+          "https://www.medipol.edu.tr/sites/default/files/styles/695x750/public/2026-01/guney_kampus_medipol%202%20%281%29.jpg",
+          "https://www.medipol.edu.tr/sites/default/files/styles/695x750/public/2026-03/4.sayfa_.jpg",
+          "https://www.medipol.edu.tr/sites/default/files/styles/695x750/public/2026-03/medipolhalic_0.png",
+          "https://www.medipol.edu.tr/sites/default/files/styles/695x750/public/2026-03/megahastane.png"
+        ]
+      },
+      "stats": {
+        "programs_total_on_site": 357,
+        "programs_active": 325,
+        "by_degree": {
+          "Associate Degree": 96,
+          "Bachelor's Degree": 97,
+          "Foundation": 1,
+          "Master's Degree": 85,
+          "PhD / Doctorate": 46
+        },
+        "by_language": {
+          "70%TR-30%EN": 3,
+          "English": 91,
+          "Turkish": 231
+        },
+        "by_field": {
+          "Agriculture & Environment": 4,
+          "Architecture": 8,
+          "Arts & Design": 8,
+          "Arts & Humanities": 3,
+          "Business & Management": 62,
+          "Computer Science & IT": 21,
+          "Design": 5,
+          "Education": 16,
+          "Engineering": 19,
+          "Languages & Literature": 1,
+          "Law": 14,
+          "Medicine & Health": 130,
+          "Natural Sciences": 11,
+          "Social Sciences": 23
+        },
+        "tuition_usd_per_year": {
+          "min": 101.45,
+          "max": 44000
+        },
+        "accepting_applications_now": 325
+      }
+    },
+    {
+      "id": "cmqwkf83800epnwqo1ujt6n3h",
+      "name": "Ozyegin University",
+      "alternate_name": "Özyeğin Üniversitesi (OzU)",
+      "slug": "ozyegin-university",
+      "url": "https://sitconnect.net/universities/ozyegin-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Özyeğin University, Çekmeköy Campus, Nişantepe Mahallesi, Orman Sokak, 34794 Çekmeköy, İstanbul, Türkiye",
+      "latitude": 41.032075,
+      "longitude": 29.259203,
+      "type": "Foundation",
+      "category": "University",
+      "founded": 2007,
+      "students": 7477,
+      "international_students": 1103,
+      "ranking": null,
+      "qs_ranking": "1201-1400 (QS World University Rankings 2027)",
+      "website": "https://www.ozyegin.edu.tr",
+      "contact": {
+        "email": "admissions@ozyegin.edu.tr",
+        "phone": "+90 216 564 90 00",
+        "whatsapp": null
+      },
+      "description": "Özyeğin University (ÖzÜ) is a private foundation university in Istanbul, Türkiye, established in 2007. English-medium and entrepreneurship-focused, it offers programmes across engineering, business, aviation, hospitality, law and the social sciences on its campus in the Çekmeköy hills.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [
+        "Fall (September)",
+        "Spring (February)"
+      ],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "Özyeğin University runs its own dormitory complex on the Çekmeköy campus with a total capacity of roughly 2,700 residents, offering rooms on a nine-month academic-year basis. The university's published cost-of-living page quotes accommodation for the nine-month period at between 83,600 and 320,000 TL (about USD 1,850–7,100) depending on room type. Because housing, classrooms, dining halls and the free sports centre are all on the same site, most resident students need no daily commute."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/20e9ddeb20e81e5608c2124f146a08d6e5d11a7c96f33b06f85cc51ee23104b8.png",
+        "banner": "https://www.ozyegin.edu.tr/sites/default/files/ozyegin_universitesi_2_0.png",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/13ad9624f00d435e208b3d04121224e51ae64a294e83c20f384c98f154fefa5a.jpg",
+        "video": "https://www.youtube.com/watch?v=eIKXE_ZA6fk",
+        "brochure": "https://admissions.ozyegin.edu.tr/wp-content/uploads/2026/07/INTERNATIONAL-STUDENT-HANDBOOK-ENG.pdf",
+        "virtual_tour": "https://360.ozyegin.edu.tr/",
+        "gallery": [
+          "https://www.ozyegin.edu.tr/sites/default/files/isletme_fakultesi_2.jpg",
+          "https://www.ozyegin.edu.tr/sites/default/files/dsc_0339.jpg",
+          "https://www.ozyegin.edu.tr/sites/default/files/ozyegin_un.jpg",
+          "https://www.ozyegin.edu.tr/sites/default/files/1_71.jpg",
+          "https://www.ozyegin.edu.tr/sites/default/files/ozyegin_uni.png"
+        ]
+      },
+      "stats": {
+        "programs_total_on_site": 89,
+        "programs_active": 50,
+        "by_degree": {
+          "Bachelor's Degree": 26,
+          "Master's Degree": 18,
+          "PhD / Doctorate": 6
+        },
+        "by_language": {
+          "English": 49,
+          "Turkish": 1
+        },
+        "by_field": {
+          "Architecture": 2,
+          "Arts & Design": 1,
+          "Business & Management": 13,
+          "Computer Science & IT": 10,
+          "Design": 2,
+          "Engineering": 16,
+          "Law": 1,
+          "Natural Sciences": 2,
+          "Social Sciences": 3
+        },
+        "tuition_usd_per_year": {
+          "min": 8250,
+          "max": 30998.41
+        },
+        "accepting_applications_now": 25
+      }
+    },
+    {
+      "id": "cmqwkfxqg00g1nwqozyyc8za8",
+      "name": "Sabanci University",
+      "alternate_name": "Sabancı University",
+      "slug": "sabanci-university",
+      "url": "https://sitconnect.net/universities/sabanci-university",
+      "city": "Istanbul",
+      "province": null,
+      "address": null,
+      "latitude": 40.8912869,
+      "longitude": 29.379604,
+      "type": "Private",
+      "category": null,
+      "founded": 1994,
+      "students": null,
+      "international_students": null,
+      "ranking": "THE World University Rankings 2026: 351–400",
+      "qs_ranking": "#516 globally",
+      "website": "https://www.sabanciuniv.edu",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "whatsapp": null
+      },
+      "description": "Sabancı University is a leading private, non-profit research university in Istanbul, Türkiye, established in 1994. English-medium and highly selective, it is consistently ranked among the country’s best universities, known for its interdisciplinary approach across engineering and natural sciences, management, and arts and social sciences.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": null
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/dc98be3e8fca893bd13732c70234f989c36685cfab5d240e6dd7526fefd44b1a.svg",
+        "banner": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/banners/1782890481582_2z0c60_istanbul-banner.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/a68d96e258514c6206f1445e910a200bb57daa724174b16931d87cf5c961b2ff.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": []
+      },
+      "stats": {
+        "programs_total_on_site": 58,
+        "programs_active": 55,
+        "by_degree": {
+          "Bachelor's Degree": 13,
+          "Master's Degree": 29,
+          "PhD / Doctorate": 13
+        },
+        "by_language": {
+          "English": 55
+        },
+        "by_field": {
+          "Arts & Design": 3,
+          "Arts & Humanities": 6,
+          "Business & Management": 9,
+          "Computer Science & IT": 3,
+          "Engineering": 14,
+          "Languages & Literature": 1,
+          "Natural Sciences": 7,
+          "Social Sciences": 12
+        },
+        "tuition_usd_per_year": {
+          "min": 11000,
+          "max": 18375
+        },
+        "accepting_applications_now": 0
+      }
+    },
+    {
+      "id": "cmqwkfk9300f9nwqom2jao27p",
+      "name": "Uskudar University",
+      "alternate_name": "Üsküdar Üniversitesi",
+      "slug": "uskudar-university",
+      "url": "https://sitconnect.net/universities/uskudar-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "Altunizade Mahallesi, Üniversite Sokağı No: 14, 34662 Üsküdar, İstanbul",
+      "latitude": 41.02491,
+      "longitude": 29.039009,
+      "type": "Private",
+      "category": "University",
+      "founded": 2011,
+      "students": 23385,
+      "international_students": 3184,
+      "ranking": "THE World University Rankings 2026: 1501+ (13th among Turkish foundation universities)",
+      "qs_ranking": "#61 in the Europe",
+      "website": "https://www.uskudar.edu.tr",
+      "contact": {
+        "email": "bilgi@uskudar.edu.tr",
+        "phone": "+90 216 400 22 22",
+        "whatsapp": null
+      },
+      "description": "Üsküdar University is a private foundation university in Istanbul, Türkiye, established in 2011. Specialising in behavioural health, it is known for its programmes in psychology, neuroscience, health sciences and related fields, alongside engineering, communication and the social sciences.",
+      "living_cost_estimate": "$400–700 / month",
+      "intake_dates": [
+        "Fall (September/October)",
+        "Spring (February)"
+      ],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "Üsküdar University does not place students in a single central hall of residence; instead the International Office collects each newly registered student's preferences and budget through a form and then recommends suitable options. Its published list covers a range of licensed private and institutional dormitories in the Üsküdar, Kadıköy and Beşiktaş districts, including separate women's and men's dormitories, and the university also runs the Nakkaştepe female student guesthouse. Students who prefer to rent independently are pointed to established Turkish property portals, and accommodation questions are handled at accommodation@uskudar.edu.tr."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/legacy-search/9f4e9c4d8cafb28267cdf29fc407786d4a154188db8ebdba9c82157e28a04097.png",
+        "banner": "https://cdn.uskudar.dev/site/1/slider/an-internationally-recognized-achievement-uskudar-university-a-unesco-twas-center-of-excellence-continues-to-shape-the-future-of-science-845.png",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/0a195839aa2e9621c4ba3ca8b820ebf64eed46c4ee26d881e63d056ab4c4b357.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": []
+      },
+      "stats": {
+        "programs_total_on_site": 442,
+        "programs_active": 232,
+        "by_degree": {
+          "Associate Degree": 50,
+          "Bachelor's Degree": 44,
+          "Language Course": 3,
+          "Master's Degree": 120,
+          "PhD / Doctorate": 15
+        },
+        "by_language": {
+          "English": 31,
+          "Turkish": 201
+        },
+        "by_field": {
+          "Agriculture & Environment": 2,
+          "Arts & Design": 2,
+          "Arts & Humanities": 9,
+          "Business & Management": 10,
+          "Computer Science & IT": 19,
+          "Design": 5,
+          "Education": 1,
+          "Engineering": 16,
+          "Languages & Literature": 5,
+          "Law": 4,
+          "Medicine & Health": 98,
+          "Natural Sciences": 24,
+          "Social Sciences": 37
+        },
+        "tuition_usd_per_year": {
+          "min": 1275,
+          "max": 24000
+        },
+        "accepting_applications_now": 195
+      }
+    },
+    {
+      "id": "cmqwkdzvc00cdnwqoo35scjbl",
+      "name": "Yeditepe University",
+      "alternate_name": "Yeditepe Üniversitesi",
+      "slug": "yeditepe-university",
+      "url": "https://sitconnect.net/universities/yeditepe-university",
+      "city": "Istanbul",
+      "province": "Istanbul",
+      "address": "İnönü Mah. Kayışdağı Cad. No: 326A, 26 Ağustos Yerleşimi, 34755 Ataşehir, İstanbul",
+      "latitude": 40.9722,
+      "longitude": 29.1522,
+      "type": "Private",
+      "category": "University",
+      "founded": 1996,
+      "students": 17653,
+      "international_students": 957,
+      "ranking": "51st in Türkiye (U.S. News Best Global Universities, as listed by the university)",
+      "qs_ranking": "#1201-1400",
+      "website": "https://www.yeditepe.edu.tr",
+      "contact": {
+        "email": "info@yeditepe.edu.tr",
+        "phone": "+90 216 578 00 00",
+        "whatsapp": null
+      },
+      "description": "Yeditepe University is a private foundation university in Istanbul, Türkiye, established in 1996 by the Istanbul Education and Culture Foundation (İSTEK). One of Türkiye’s largest private universities, it offers English-medium programs across medicine, dentistry, engineering, law, and social sciences on its modern Kayışdağı campus.",
+      "living_cost_estimate": "$600–$800",
+      "intake_dates": [
+        "Fall (September)",
+        "Spring (February)"
+      ],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "Two residence halls on the 26 Ağustos campus accommodate 3,637 students, so the great majority of resident students live within walking distance of teaching buildings, libraries and sports facilities."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://www.yeditepe.edu.tr/themes/custom/yeditepe/logo-en.svg",
+        "banner": "https://www.yeditepe.edu.tr/sites/default/files/inline-images/yeditepe-university-open-days.png",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/legacy-search/382920aee76b901c8bc7548ecc105646603b4e127ae77067004bc9bc42790c04.jpg",
+        "video": "https://www.yeditepe.edu.tr/sites/default/files/2023-06/yeditepe_taninitim_filmi2026.mp4",
+        "brochure": "https://www.yeditepe.edu.tr/en/prospective-students/e-booklets",
+        "virtual_tour": null,
+        "gallery": [
+          "https://www.yeditepe.edu.tr/sites/default/files/inline-images/yeditepe-360.jpg",
+          "https://www.yeditepe.edu.tr/sites/default/files/inline-images/yeditepe-university-open-days.png",
+          "https://www.yeditepe.edu.tr/sites/default/files/styles/duyuru_large_focal/public/2026-04/Teknopark%20ac%CC%A7%C4%B1l%C4%B1s%CC%A7%20%281%29.jpg.webp",
+          "https://www.yeditepe.edu.tr/sites/default/files/styles/duyuru_large_focal/public/2026-04/2025-2026MezuniyetCekimi.png.webp"
+        ]
+      },
+      "stats": {
+        "programs_total_on_site": 271,
+        "programs_active": 239,
+        "by_degree": {
+          "Bachelor's Degree": 78,
+          "Language Course": 1,
+          "Master's Degree": 137,
+          "PhD / Doctorate": 23
+        },
+        "by_language": {
+          "English": 222,
+          "German": 3,
+          "Russian": 2,
+          "Turkish": 12
+        },
+        "by_field": {
+          "Architecture": 8,
+          "Arts & Design": 13,
+          "Arts & Humanities": 12,
+          "Business & Management": 44,
+          "Computer Science & IT": 11,
+          "Design": 13,
+          "Education": 19,
+          "Engineering": 24,
+          "Languages & Literature": 12,
+          "Law": 3,
+          "Medicine & Health": 49,
+          "Natural Sciences": 6,
+          "Social Sciences": 25
+        },
+        "tuition_usd_per_year": {
+          "min": 12,
+          "max": 54750
+        },
+        "accepting_applications_now": 164
+      }
+    }
+  ]
+}

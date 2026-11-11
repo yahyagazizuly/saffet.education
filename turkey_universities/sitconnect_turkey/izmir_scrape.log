@@ -1,0 +1,13 @@
+universities: 2
+programs in search: 248
+details 200/248
+details: 248
+{
+ "source": "https://sitconnect.net",
+ "scope": "Turkey / Izmir",
+ "scraped_at": "2026-10-24T21:12:12+0300",
+ "universities": 2,
+ "programs": 248,
+ "notes": "Tuition amounts are per year in the given currency; 'official' = list price, 'current' = price shown on the site (SIT discount). usd_per_year is the site's USD conversion."
+}
+orphans: 0

@@ -1,0 +1,13 @@
+universities: 6
+programs in search: 331
+details 200/331
+details: 331
+{
+ "source": "https://sitconnect.net",
+ "scope": "Turkey / Ankara",
+ "scraped_at": "2026-10-24T21:09:47+0300",
+ "universities": 6,
+ "programs": 331,
+ "notes": "Tuition amounts are per year in the given currency; 'official' = list price, 'current' = price shown on the site (SIT discount). usd_per_year is the site's USD conversion."
+}
+orphans: 0

@@ -1,0 +1,22 @@
+{
+  "name": "saffet-promo",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "render:ru": "remotion render src/index.ts PromoRU out/saffet-promo-ru.mp4",
+    "render:tr": "remotion render src/index.ts PromoTR out/saffet-promo-tr.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.484",
+    "@remotion/google-fonts": "4.0.484",
+    "@remotion/transitions": "4.0.484",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "remotion": "4.0.484"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.17",
+    "playwright": "^1.56.1",
+    "typescript": "6.0.3"
+  }
+}

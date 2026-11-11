@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "source": "https://sitconnect.net",
+    "scope": "Turkey / Izmir",
+    "scraped_at": "2026-10-24T21:12:12+0300",
+    "universities": 2,
+    "programs": 248,
+    "notes": "Tuition amounts are per year in the given currency; 'official' = list price, 'current' = price shown on the site (SIT discount). usd_per_year is the site's USD conversion."
+  },
+  "universities": [
+    {
+      "id": "cmqx9u5cm0001bqr8strfnbby",
+      "name": "Izmir Tinaztepe University",
+      "alternate_name": "Izmir Tınaztepe University",
+      "slug": "izmir-tinaztepe-university",
+      "url": "https://sitconnect.net/universities/izmir-tinaztepe-university",
+      "city": "Izmir",
+      "province": null,
+      "address": null,
+      "latitude": 38.4048301,
+      "longitude": 27.1991619,
+      "type": "Private",
+      "category": null,
+      "founded": 2019,
+      "students": 3000,
+      "international_students": null,
+      "ranking": null,
+      "qs_ranking": null,
+      "website": "https://www.tinaztepe.edu.tr",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "whatsapp": null
+      },
+      "description": "İzmir Tınaztepe University is a private foundation university in İzmir, on Türkiye’s Aegean coast, established in 2019. Rooted in the Tınaztepe hospital group, it focuses on health sciences, offering programmes in medicine, dentistry, pharmacy and allied health.",
+      "living_cost_estimate": "$350–600 / month",
+      "intake_dates": [],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": null
+      },
+      "features": [],
+      "media": {
+        "logo": "",
+        "banner": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/banners/1782888704403_s6ebp4_izmir-banner.jpg",
+        "cover": "",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": []
+      },
+      "stats": {
+        "programs_total_on_site": 52,
+        "programs_active": 52,
+        "by_degree": {
+          "Associate Degree": 30,
+          "Bachelor's Degree": 22
+        },
+        "by_language": {
+          "Turkish": 52
+        },
+        "by_field": {
+          "Medicine & Health": 52
+        },
+        "tuition_usd_per_year": {
+          "min": 434.78,
+          "max": 15000
+        },
+        "accepting_applications_now": 52
+      }
+    },
+    {
+      "id": "cmqwkb41s006xnwqo3a9edrpy",
+      "name": "Yaşar University",
+      "alternate_name": "Yaşar Üniversitesi",
+      "slug": "yasar-university",
+      "url": "https://sitconnect.net/universities/yasar-university",
+      "city": "Izmir",
+      "province": "Izmir",
+      "address": "Selcuk Yasar Kampusu, Universite Caddesi No:37-39, Agacli Yol, 35100 Bornova, Izmir, Turkiye",
+      "latitude": 38.45438,
+      "longitude": 27.202547,
+      "type": "Private",
+      "category": "University",
+      "founded": 2001,
+      "students": 9765,
+      "international_students": 258,
+      "ranking": null,
+      "qs_ranking": null,
+      "website": "https://www.yasar.edu.tr",
+      "contact": {
+        "email": "ir@yasar.edu.tr",
+        "phone": "+90 232 570 70 70",
+        "whatsapp": null
+      },
+      "description": "Yaşar University is a private foundation university in İzmir, Türkiye, established in 2001 by the Selçuk Yaşar Sports and Education Foundation. Located in central Bornova, it offers English-medium programs in business, engineering, communication, and the arts, and is known for its strong international partnerships and Erasmus mobility.",
+      "living_cost_estimate": "$500–$700",
+      "intake_dates": [
+        "Fall (September)",
+        "Spring (February)"
+      ],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": "Yasar University runs its own student dormitory in Bornova at 367/2 Sokak No:9/2, Kazim Dirik Mahallesi, a short distance from the Selcuk Yasar Campus. It provides separate accommodation for male and female students with shared common areas, breakfast and lunch service, security and a resident support team, and is managed through the university's YURTSIS system with separate online application forms for each section. Room rates and capacity are not published on the public site."
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/logos/1786178426189_x6lw07_uni-profile-67481.jpg",
+        "banner": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/banners/1786178352890_6gcfsg_yasar-icon-search.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/covers/1786178540306_c4d53f_campus-viwe.jpg",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": [
+          "https://www.yasar.edu.tr/en/wp-content/uploads/2018/12/web-ingilizce-scaled.jpg",
+          "https://www.yasar.edu.tr/en/wp-content/uploads/2018/12/TASARIM-en-web-scaled.jpg",
+          "https://www.yasar.edu.tr/en/wp-content/uploads/2018/12/uluslararasi-web-banner-min-scaled.jpg",
+          "https://www.yasar.edu.tr/en/wp-content/uploads/2018/12/anaweb-ingilizce-banner.png",
+          "https://www.yasar.edu.tr/en/wp-content/uploads/2018/12/Kampus-Kroki-2025_ING-scaled.jpg"
+        ]
+      },
+      "stats": {
+        "programs_total_on_site": 200,
+        "programs_active": 196,
+        "by_degree": {
+          "Associate Degree": 18,
+          "Bachelor's Degree": 91,
+          "Foundation": 2,
+          "Master's Degree": 63,
+          "PhD / Doctorate": 22
+        },
+        "by_language": {
+          "English": 153,
+          "Turkish": 43
+        },
+        "by_field": {
+          "Agriculture & Environment": 1,
+          "Architecture": 11,
+          "Arts & Design": 14,
+          "Arts & Humanities": 1,
+          "Business & Management": 67,
+          "Computer Science & IT": 20,
+          "Design": 13,
+          "Education": 2,
+          "Engineering": 34,
+          "Languages & Literature": 6,
+          "Law": 6,
+          "Medicine & Health": 1,
+          "Natural Sciences": 3,
+          "Social Sciences": 17
+        },
+        "tuition_usd_per_year": {
+          "min": 4000,
+          "max": 16000
+        },
+        "accepting_applications_now": 196
+      }
+    }
+  ]
+}

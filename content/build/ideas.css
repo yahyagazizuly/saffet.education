@@ -1,0 +1,41 @@
+/* Обложка */
+.chips { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 5mm; margin-top: 4mm; }
+.chips div { display: flex; align-items: center; gap: 2.6mm; font: 700 11.5pt/1.2 "Manrope"; }
+.chips i { flex: none; display: grid; place-items: center; width: 6.6mm; height: 6.6mm; border-radius: 50%; background: var(--brand); color: #fff; font: 800 8.5pt "Manrope"; }
+
+/* Бриф */
+.toplist { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2mm; }
+.toplist li { background: var(--brand); color: #fff; border-radius: 3.5mm; padding: 2.6mm; min-height: 22mm; }
+.toplist b { display: block; font: 800 12.5pt/1 "Manrope"; color: #ffd08c; }
+.toplist span { display: block; font: 700 8.8pt/1.22 "Manrope"; margin-top: 1.5mm; }
+.page .sec { margin-top: 8.5mm; }
+.page .sec.first { margin-top: 5mm; }
+.page .check li { font-size: 10.4pt; padding-bottom: 2.4mm; }
+.live { margin-top: 3mm; background: var(--sun-soft); border-left: 1.4mm solid var(--sun); border-radius: 2mm 4mm 4mm 2mm; padding: 3mm 4.5mm; font-size: 9.6pt; }
+.fmts { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2mm; }
+.fmts div { border: .35mm solid var(--line); border-radius: 3.5mm; padding: 2.6mm; }
+.fmts b { display: block; font: 800 9.5pt "Manrope"; color: var(--brand); }
+.fmts span { display: block; font-size: 8.2pt; line-height: 1.26; color: var(--muted); margin-top: .8mm; }
+
+/* Страницы с идеями */
+.ideas { padding: 10mm 13mm 9mm; gap: 3.5mm; }
+.ih { display: flex; justify-content: space-between; align-items: center; font: 600 8.5pt "Manrope"; color: var(--muted); }
+.ih img { height: 7.5mm; }
+.th { flex: 1; min-height: 0; display: flex; flex-direction: column; border-radius: 5mm; overflow: hidden; border: .35mm solid var(--line); }
+.th header { display: flex; align-items: center; gap: 3.5mm; background: var(--a); color: #fff; padding: 2.6mm 4.5mm; }
+.th header span { flex: none; display: grid; place-items: center; width: 9mm; height: 9mm; border-radius: 50%; background: #fff; color: var(--a); font: 800 12pt "Manrope"; }
+.th h3 { font-size: 13.5pt; font-weight: 800; line-height: 1.15; }
+.th header p { font-size: 8.8pt; opacity: .93; }
+.th ol { flex: 1; list-style: none; display: flex; flex-direction: column; }
+.th li { flex: 1; display: grid; grid-template-columns: 8mm 1fr auto; gap: 2.4mm; align-items: center; padding: 1mm 4.5mm; border-top: .25mm solid var(--line); }
+.th li:first-child { border-top: 0; }
+.th li.hot { background: var(--s); }
+.th .n { font: 800 14pt "Manrope"; color: var(--a); }
+.th h4 { font: 800 12pt/1.2 "Manrope"; }
+.th .st { font-style: normal; color: var(--sun); margin-left: 1.2mm; }
+.th li p { font-size: 10.3pt; line-height: 1.3; color: #39445a; margin-top: .3mm; }
+.th .ft { font: 700 8.2pt "Manrope"; color: var(--a); background: var(--s); padding: .9mm 2.2mm; border-radius: 99px; white-space: nowrap; }
+.th li.hot .ft { background: #fff; }
+
+/* Manrope has no Kazakh letters, Inter does */
+html[lang="kk"] * { font-family: "Inter", sans-serif !important; letter-spacing: -.005em; }

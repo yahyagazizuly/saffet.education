@@ -1,0 +1,3816 @@
+{
+  "university": {
+    "name": "Üsküdar University",
+    "city": "Istanbul",
+    "website": "https://uskudar.edu.tr",
+    "international_office": "https://international.uskudar.edu.tr/en"
+  },
+  "scraped_at": "2026-10-24T21:59:45+03:00",
+  "sources": [
+    "https://international.uskudar.edu.tr/en/tuition-fee"
+  ],
+  "notes": "Tuition fees for international students 2026-2027",
+  "count": 152,
+  "programs": [
+    {
+      "name": "Medicine",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Medicine",
+      "duration": 6,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 24000,
+        "per_year_advance_payment": 21600,
+        "per_term": 12000,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Medicine (English)",
+        "academic_year": "2026-2027"
+      },
+      "id": "a3bce78e6329"
+    },
+    {
+      "name": "Medicine",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Medicine",
+      "duration": 6,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 18000,
+        "per_year_advance_payment": 16200,
+        "per_term": 9000,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Medicine (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "c7b7763ac98d"
+    },
+    {
+      "name": "Dentistry",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Dentistry",
+      "duration": 5,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 22000,
+        "per_year_advance_payment": 19800,
+        "per_term": 11000,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Dentistry (English)",
+        "academic_year": "2026-2027"
+      },
+      "id": "6c4c078f9abb"
+    },
+    {
+      "name": "Dentistry",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Dentistry",
+      "duration": 5,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 16000,
+        "per_year_advance_payment": 14400,
+        "per_term": 8000,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Dentistry (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "43d70157c263"
+    },
+    {
+      "name": "Advertising",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Communication",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Advertising (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "3a1845190583"
+    },
+    {
+      "name": "Cartoon and Animation",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Communication",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Cartoon and Animation (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "d55a0cb18932"
+    },
+    {
+      "name": "Journalism",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Communication",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Journalism (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "ea2d825f0539"
+    },
+    {
+      "name": "New Media and Communication",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Communication",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4400,
+        "per_year_advance_payment": 3960,
+        "per_term": 2200,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "New Media and Communication (English)",
+        "academic_year": "2026-2027"
+      },
+      "id": "ae074f5d4c6e"
+    },
+    {
+      "name": "New Media and Communication",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Communication",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "New Media and Communication (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "1b26e50a1fb5"
+    },
+    {
+      "name": "Public Relations and Publicity",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Communication",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Public Relations and Publicity (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "07f49ecb4777"
+    },
+    {
+      "name": "Radio, Television and Cinema",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Communication",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Radio, Television and Cinema (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "0a950ff5b589"
+    },
+    {
+      "name": "Visual Communication Design",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Communication",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Visual Communication Design (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "8b2cfc5748d1"
+    },
+    {
+      "name": "English Translation and Interpreting",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Humanities and Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4400,
+        "per_year_advance_payment": 3960,
+        "per_term": 2200,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "English Translation and Interpreting (English)",
+        "academic_year": "2026-2027"
+      },
+      "id": "8881f0a9c7df"
+    },
+    {
+      "name": "History",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Humanities and Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "History (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "9fb24104418b"
+    },
+    {
+      "name": "Management Information Systems",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Humanities and Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Management Information Systems (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "87409426fb39"
+    },
+    {
+      "name": "Philosophy",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Humanities and Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Philosophy (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "7b4beaf610ba"
+    },
+    {
+      "name": "Political Science and International Relations",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Humanities and Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4400,
+        "per_year_advance_payment": 3960,
+        "per_term": 2200,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Political Science and International Relations (English)",
+        "academic_year": "2026-2027"
+      },
+      "id": "b01f6efa02ed"
+    },
+    {
+      "name": "Political Science and International Relations",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Humanities and Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Political Science and International Relations (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "ca9b2ccfa51d"
+    },
+    {
+      "name": "Psychology",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Humanities and Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 5600,
+        "per_year_advance_payment": 5000,
+        "per_term": 2800,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Psychology (English)",
+        "academic_year": "2026-2027"
+      },
+      "id": "3031924f763f"
+    },
+    {
+      "name": "Psychology",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Humanities and Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Psychology (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "88a0a3a0decb"
+    },
+    {
+      "name": "Sociology",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Humanities and Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Sociology (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "31ba14a21acd"
+    },
+    {
+      "name": "Bioengineering",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Engineering and Natural Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 5000,
+        "per_year_advance_payment": 4500,
+        "per_term": 2500,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Bioengineering (English)",
+        "academic_year": "2026-2027"
+      },
+      "id": "3655f215cfcc"
+    },
+    {
+      "name": "Chemical Engineering",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Engineering and Natural Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 5000,
+        "per_year_advance_payment": 4500,
+        "per_term": 2500,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Chemical Engineering (English)",
+        "academic_year": "2026-2027"
+      },
+      "id": "a7ba44a8593a"
+    },
+    {
+      "name": "Computer Engineering",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Engineering and Natural Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 5600,
+        "per_year_advance_payment": 5000,
+        "per_term": 2800,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Computer Engineering (English)",
+        "academic_year": "2026-2027"
+      },
+      "id": "df3b475eedf7"
+    },
+    {
+      "name": "Electrical-Electronics Engineering",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Engineering and Natural Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 5000,
+        "per_year_advance_payment": 4500,
+        "per_term": 2500,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Electrical-Electronics Engineering (English)",
+        "academic_year": "2026-2027"
+      },
+      "id": "e33b38f5d6a2"
+    },
+    {
+      "name": "Forensic Science",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Engineering and Natural Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4400,
+        "per_year_advance_payment": 3960,
+        "per_term": 2200,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Forensic Science (English)",
+        "academic_year": "2026-2027"
+      },
+      "id": "eab2db36f7f7"
+    },
+    {
+      "name": "Forensic Science",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Engineering and Natural Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Forensic Science (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "74def902eec2"
+    },
+    {
+      "name": "Industrial Engineering",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Engineering and Natural Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4400,
+        "per_year_advance_payment": 3960,
+        "per_term": 2200,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Industrial Engineering (English)",
+        "academic_year": "2026-2027"
+      },
+      "id": "430eca9db890"
+    },
+    {
+      "name": "Molecular Biology and Genetics",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Engineering and Natural Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 5000,
+        "per_year_advance_payment": 4500,
+        "per_term": 2500,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Molecular Biology and Genetics (English)",
+        "academic_year": "2026-2027"
+      },
+      "id": "467ee9dc568b"
+    },
+    {
+      "name": "Molecular Biology and Genetics",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Engineering and Natural Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Molecular Biology and Genetics (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "68a939014e71"
+    },
+    {
+      "name": "Software Engineering",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Engineering and Natural Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 5600,
+        "per_year_advance_payment": 5000,
+        "per_term": 2800,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Software Engineering (English)",
+        "academic_year": "2026-2027"
+      },
+      "id": "209002a96a8b"
+    },
+    {
+      "name": "Audiology",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Audiology (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "45d09a14abd2"
+    },
+    {
+      "name": "Child Development",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Child Development (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "34cb61196d7c"
+    },
+    {
+      "name": "Health Management",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Health Management (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "1fb5a28aa217"
+    },
+    {
+      "name": "Midwifery",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Midwifery (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "e90ad743e2aa"
+    },
+    {
+      "name": "Nursing",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Nursing (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "f44ae5233492"
+    },
+    {
+      "name": "Nutrition and Dietetics",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Nutrition and Dietetics (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "2ea3b28e5445"
+    },
+    {
+      "name": "Occupational Health and Safety",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Occupational Health and Safety (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "bd7c502ceb53"
+    },
+    {
+      "name": "Occupational Therapy",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Occupational Therapy (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "5ab2587e4524"
+    },
+    {
+      "name": "Perfusion",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Perfusion (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "9d097b115ec0"
+    },
+    {
+      "name": "Physiotherapy and Rehabilitation",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Physiotherapy and Rehabilitation (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "6bbf62025339"
+    },
+    {
+      "name": "Social Work",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Social Work (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "dcd9a6643208"
+    },
+    {
+      "name": "Speech and Language Therapy",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4200,
+        "per_year_advance_payment": 3800,
+        "per_term": 2100,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Speech and Language Therapy (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "a1c42b3e4864"
+    },
+    {
+      "name": "All Vocational School of Health Sciences Programs",
+      "degree": "Associate",
+      "language": null,
+      "faculty": "Vocational School of Health Sciences",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 2800,
+        "per_year_advance_payment": 2660,
+        "per_term": 1400,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": null
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "All Vocational School of Health Sciences Programs",
+        "academic_year": "2026-2027"
+      },
+      "id": "5e0ce4394f6c"
+    },
+    {
+      "name": "English Preparatory Class",
+      "degree": "Preparatory/Course",
+      "language": null,
+      "faculty": "Preparatory & Language Programs",
+      "duration": 1,
+      "duration_unit": "year",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": 4400,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "fee: $ 4.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "English Preparatory Class",
+        "academic_year": "2026-2027"
+      },
+      "id": "8fddfa8dd60d"
+    },
+    {
+      "name": "Scientific Preparation Course Fee",
+      "degree": "Preparatory/Course",
+      "language": null,
+      "faculty": "Preparatory & Language Programs",
+      "duration": 1,
+      "duration_unit": "course",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": 500,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "fee: $ 500"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Scientific Preparation Course Fee",
+        "academic_year": "2026-2027"
+      },
+      "id": "04068c6a4ae7"
+    },
+    {
+      "name": "Turkish Language Course (TÖMER) – A1-B2, 4 Courses",
+      "degree": "Preparatory/Course",
+      "language": null,
+      "faculty": "Preparatory & Language Programs",
+      "duration": 1,
+      "duration_unit": "year",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": 1500,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "fee: $ 1.500"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Turkish Language Course (TÖMER) – A1-B2, 4 Courses",
+        "academic_year": "2026-2027"
+      },
+      "id": "89318efe5923"
+    },
+    {
+      "name": "Applied Psychology / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 6300,
+        "whole_program_advance_payment": 5670,
+        "notes": "installment: $ 3.150"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Applied Psychology (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "242496b398b8"
+    },
+    {
+      "name": "Applied Psychology / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 7300,
+        "whole_program_advance_payment": 6570,
+        "notes": "installment: $ 3.650"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Applied Psychology (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "c8fc0eb71e48"
+    },
+    {
+      "name": "Clinical Psychology / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 15200,
+        "whole_program_advance_payment": 13680,
+        "notes": "installment: $ 7.600"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Clinical Psychology (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "49e9c5328934"
+    },
+    {
+      "name": "Clinical Psychology / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 17400,
+        "whole_program_advance_payment": 15660,
+        "notes": "installment: $ 8.700"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Clinical Psychology (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "ccb22c96ffb0"
+    },
+    {
+      "name": "Family Counseling / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Family Counseling (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "6f97cdf792fc"
+    },
+    {
+      "name": "Family Counseling / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Family Counseling (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "17656cdaebbb"
+    },
+    {
+      "name": "International Relations / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "International Relations (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "50ac7f7a11ce"
+    },
+    {
+      "name": "International Relations / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "International Relations (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "9eaec9070cf1"
+    },
+    {
+      "name": "Media and Cultural Studies / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Media and Cultural Studies (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "b6b680299f96"
+    },
+    {
+      "name": "Media and Cultural Studies / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Media and Cultural Studies (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "e30a3c6acbaa"
+    },
+    {
+      "name": "Neuromarketing / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Neuromarketing (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "53a8b2e57452"
+    },
+    {
+      "name": "Neuromarketing / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Neuromarketing (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "9335d2fa4ded"
+    },
+    {
+      "name": "New Media and Journalism / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "New Media and Journalism (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "7d3e9784df4b"
+    },
+    {
+      "name": "New Media and Journalism / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "New Media and Journalism (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "945c06e2e48e"
+    },
+    {
+      "name": "Ph.D. in International Relations",
+      "degree": "PhD",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 7800,
+        "whole_program_advance_payment": 7020,
+        "notes": "installment: $ 3.900"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Ph.D. in International Relations (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "72b69d80566c"
+    },
+    {
+      "name": "Ph.D. in New Media and Communication",
+      "degree": "PhD",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 7800,
+        "whole_program_advance_payment": 7020,
+        "notes": "installment: $ 3.900"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Ph.D. in New Media and Communication (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "5b22974d1f10"
+    },
+    {
+      "name": "Ph.D. in Psychology",
+      "degree": "PhD",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 19100,
+        "whole_program_advance_payment": 17190,
+        "notes": "installment: $ 9.550"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Ph.D. in Psychology (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "60592c80dbaa"
+    },
+    {
+      "name": "Ph.D. in Visual Communication Design",
+      "degree": "PhD",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 7800,
+        "whole_program_advance_payment": 7020,
+        "notes": "installment: $ 3.900"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Ph.D. in Visual Communication Design (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "f68f737c13d1"
+    },
+    {
+      "name": "Philosophy / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Philosophy (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "ff34cedb1482"
+    },
+    {
+      "name": "Philosophy / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Philosophy (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "a971335835e9"
+    },
+    {
+      "name": "Public Relations and Advertising / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Public Relations and Advertising (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "491df4f0503a"
+    },
+    {
+      "name": "Public Relations and Advertising / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Public Relations and Advertising (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "bd8194973bc3"
+    },
+    {
+      "name": "Sociology / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Sociology (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "06dabe867abb"
+    },
+    {
+      "name": "Sociology / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Sociology (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "7c544f3b7e34"
+    },
+    {
+      "name": "Visual Communication Design / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Visual Communication Design (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "00ed3f23329b"
+    },
+    {
+      "name": "Visual Communication Design / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Social Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Visual Communication Design (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "8f055a4ba287"
+    },
+    {
+      "name": "Ph.D. The Thought, History, and Literature of Islamic Civilization",
+      "degree": "PhD",
+      "language": "Turkish",
+      "faculty": "Institute for Sufi Studies",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 13300,
+        "whole_program_advance_payment": 11970,
+        "notes": "installment: $ 6.650"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Ph.D. The Thought, History, and Literature of Islamic Civilization (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "d0ea408cb8a0"
+    },
+    {
+      "name": "Sufi Culture and Literature / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute for Sufi Studies",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 7500,
+        "whole_program_advance_payment": 6750,
+        "notes": "installment: $ 3.750"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Sufi Culture and Literature (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "8f7b277e6392"
+    },
+    {
+      "name": "Sufi Culture and Literature / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute for Sufi Studies",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 9150,
+        "whole_program_advance_payment": 8235,
+        "notes": "installment: $ 4.575"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Sufi Culture and Literature (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "4bbf3e49f707"
+    },
+    {
+      "name": "Addiction Consultancy and Rehabilitation / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Addiction Consultancy and Rehabilitation (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "e7c39e960295"
+    },
+    {
+      "name": "Addiction Consultancy and Rehabilitation / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Addiction Consultancy and Rehabilitation (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "f0fc6c4eae19"
+    },
+    {
+      "name": "Child Development / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Child Development (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "5a9bf85f67c4"
+    },
+    {
+      "name": "Child Development / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Child Development (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "b75990db8ed9"
+    },
+    {
+      "name": "Health Informatics / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Health Informatics (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "c8130e141dbc"
+    },
+    {
+      "name": "Health Informatics / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Health Informatics (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "989f009fee68"
+    },
+    {
+      "name": "Health Management / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Health Management (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "6c53269cafed"
+    },
+    {
+      "name": "Health Management / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Health Management (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "05e381dd5dde"
+    },
+    {
+      "name": "Midwifery / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Midwifery (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "8d5e3f19a5c6"
+    },
+    {
+      "name": "Midwifery / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Midwifery (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "58fdc2d3abba"
+    },
+    {
+      "name": "Neuroscience / Non-Thesis",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Institute of Health Studies",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Neuroscience (English) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "f443d9bd11ed"
+    },
+    {
+      "name": "Neuroscience / Thesis",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Neuroscience (English) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "9d38cac452f9"
+    },
+    {
+      "name": "Neuroscience / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Neuroscience (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "d2a0bca00da0"
+    },
+    {
+      "name": "Neuroscience / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Neuroscience (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "a71d2f398b80"
+    },
+    {
+      "name": "Nursing / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Nursing (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "d2f85d42dd07"
+    },
+    {
+      "name": "Nursing / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Nursing (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "e68e09a2377b"
+    },
+    {
+      "name": "Nutrition and Dietetics / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Nutrition and Dietetics (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "49b09bc40741"
+    },
+    {
+      "name": "Nutrition and Dietetics / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Nutrition and Dietetics (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "3e4810d5687f"
+    },
+    {
+      "name": "Occupational Health and Safety / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Occupational Health and Safety (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "7aeb4f792d61"
+    },
+    {
+      "name": "Occupational Health and Safety / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Occupational Health and Safety (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "b7d55bb51dbe"
+    },
+    {
+      "name": "Occupational Therapy / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Occupational Therapy (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "98599d5ba584"
+    },
+    {
+      "name": "Occupational Therapy / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Occupational Therapy (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "6d3176f12704"
+    },
+    {
+      "name": "Perfusion / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Perfusion (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "ca25848a4714"
+    },
+    {
+      "name": "Perfusion / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Perfusion (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "a898c4d7e246"
+    },
+    {
+      "name": "Ph.D. in Clinical Anatomy",
+      "degree": "PhD",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 9000,
+        "whole_program_advance_payment": 8100,
+        "notes": "installment: $ 4.500"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Ph.D. in Clinical Anatomy (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "278225c6d2c8"
+    },
+    {
+      "name": "Ph.D. in Health Management",
+      "degree": "PhD",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 7800,
+        "whole_program_advance_payment": 7020,
+        "notes": "installment: $ 3.900"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Ph.D. in Health Management (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "f4254880af03"
+    },
+    {
+      "name": "Ph.D. in Medical Genetics",
+      "degree": "PhD",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 9000,
+        "whole_program_advance_payment": 8100,
+        "notes": "installment: $ 4.500"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Ph.D. in Medical Genetics (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "ee2cf8dcd91f"
+    },
+    {
+      "name": "Ph.D. in Neuroscience",
+      "degree": "PhD",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 9000,
+        "whole_program_advance_payment": 8100,
+        "notes": "installment: $ 4.500"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Ph.D. in Neuroscience (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "967cd029cf98"
+    },
+    {
+      "name": "Ph.D. in Nursing",
+      "degree": "PhD",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 9000,
+        "whole_program_advance_payment": 8100,
+        "notes": "installment: $ 4.500"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Ph.D. in Nursing (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "4aada8611754"
+    },
+    {
+      "name": "Ph.D. in Occupational Health and Safety",
+      "degree": "PhD",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 7800,
+        "whole_program_advance_payment": 7020,
+        "notes": "installment: $ 3.900"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Ph.D. in Occupational Health and Safety (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "8c41b10fb74d"
+    },
+    {
+      "name": "Ph.D. in Perfusion",
+      "degree": "PhD",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 7800,
+        "whole_program_advance_payment": 7020,
+        "notes": "installment: $ 3.900"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Ph.D. in Perfusion (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "f497d376c7de"
+    },
+    {
+      "name": "Ph.D. in Physiology",
+      "degree": "PhD",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 9000,
+        "whole_program_advance_payment": 8100,
+        "notes": "installment: $ 4.500"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Ph.D. in Physiology (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "dc746d9f98da"
+    },
+    {
+      "name": "Ph.D. in Speech and Language Therapy",
+      "degree": "PhD",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 9000,
+        "whole_program_advance_payment": 8100,
+        "notes": "installment: $ 4.500"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Ph.D. in Speech and Language Therapy (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "7a956b5211a5"
+    },
+    {
+      "name": "Physiotherapy and Rehabilitation / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Physiotherapy and Rehabilitation (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "f49100bd4458"
+    },
+    {
+      "name": "Physiotherapy and Rehabilitation / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Physiotherapy and Rehabilitation (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "bef4280defff"
+    },
+    {
+      "name": "Social Work / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Social Work (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "bdbde541540c"
+    },
+    {
+      "name": "Social Work / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Social Work (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "636c9c3d564c"
+    },
+    {
+      "name": "Speech and Language Therapy / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Speech and Language Therapy (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "35fff6202061"
+    },
+    {
+      "name": "Speech and Language Therapy / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Health Studies",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Speech and Language Therapy (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "09be73dbf18e"
+    },
+    {
+      "name": "Artificial Intelligence Engineering / Thesis",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Institute of Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 5700,
+        "whole_program_advance_payment": 5130,
+        "notes": "installment: $ 2.850"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Artificial Intelligence Engineering (English) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "6c3948906c51"
+    },
+    {
+      "name": "Artificial Intelligence Engineering / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Artificial Intelligence Engineering (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "f2a5dc2cd645"
+    },
+    {
+      "name": "Artificial Intelligence Engineering / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Artificial Intelligence Engineering (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "3d146939e275"
+    },
+    {
+      "name": "Bioengineering / Non-Thesis",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Institute of Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Bioengineering (English) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "0a180964019f"
+    },
+    {
+      "name": "Bioengineering / Thesis",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Institute of Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Bioengineering (English) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "bc6e036c7743"
+    },
+    {
+      "name": "Bioengineering / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Bioengineering (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "635c9f1e2284"
+    },
+    {
+      "name": "Bioengineering / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Bioengineering (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "5eaecfa7c6a4"
+    },
+    {
+      "name": "Bioinformatics / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Bioinformatics (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "59f39db8d438"
+    },
+    {
+      "name": "Biotechnology / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Biotechnology (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "eeb77d0ebaaa"
+    },
+    {
+      "name": "Biotechnology / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Biotechnology (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "3bc3e130c3b2"
+    },
+    {
+      "name": "Chemical Engineering / Non-Thesis",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Institute of Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Chemical Engineering (English) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "0c292bbb8d78"
+    },
+    {
+      "name": "Chemical Engineering / Thesis",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Institute of Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Chemical Engineering (English) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "8c0ad6f6a655"
+    },
+    {
+      "name": "Computer Engineering / Non-Thesis",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Institute of Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 5100,
+        "whole_program_advance_payment": 4590,
+        "notes": "installment: $ 2.550"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Computer Engineering (English) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "ef9fc601dd9d"
+    },
+    {
+      "name": "Computer Engineering / Thesis",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Institute of Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 5700,
+        "whole_program_advance_payment": 5130,
+        "notes": "installment: $ 2.850"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Computer Engineering (English) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "58b2580acc98"
+    },
+    {
+      "name": "Computer Engineering / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Computer Engineering (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "c7598386e429"
+    },
+    {
+      "name": "Computer Engineering / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Computer Engineering (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "dbe9809ba011"
+    },
+    {
+      "name": "Cyber Security / Non-Thesis",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Institute of Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Cyber Security (English) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "cc74ccd24313"
+    },
+    {
+      "name": "Cyber Security / Thesis",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Institute of Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 5700,
+        "whole_program_advance_payment": 5130,
+        "notes": "installment: $ 2.850"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Cyber Security (English) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "bf65ddb5d8d4"
+    },
+    {
+      "name": "Cyber Security / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Cyber Security (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "40a99a3f7dbd"
+    },
+    {
+      "name": "Cyber Security / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Cyber Security (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "03114b22b3ac"
+    },
+    {
+      "name": "Electrical-Electronic Engineering / Non-Thesis",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Institute of Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 5100,
+        "whole_program_advance_payment": 4590,
+        "notes": "installment: $ 2.550"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Electrical-Electronic Engineering (English) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "875fd605a308"
+    },
+    {
+      "name": "Electrical-Electronic Engineering / Thesis",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Institute of Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 5700,
+        "whole_program_advance_payment": 5130,
+        "notes": "installment: $ 2.850"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Electrical-Electronic Engineering (English) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "6a8aca2927e1"
+    },
+    {
+      "name": "Engineering Management / Non-Thesis",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Institute of Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Engineering Management (English) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "ac7af0c86745"
+    },
+    {
+      "name": "Engineering Management / Thesis",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Institute of Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Engineering Management (English) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "4a1815f3c2a9"
+    },
+    {
+      "name": "Molecular Biology / Non-Thesis",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Institute of Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Molecular Biology (English) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "4ee835b38c2b"
+    },
+    {
+      "name": "Molecular Biology / Thesis",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Institute of Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Molecular Biology (English) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "122e3145eb87"
+    },
+    {
+      "name": "Molecular Biology / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Molecular Biology (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "a277532c5b3b"
+    },
+    {
+      "name": "Molecular Biology / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Molecular Biology (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "6ce85a8bb6fc"
+    },
+    {
+      "name": "Ph.D. in Molecular Genetics",
+      "degree": "PhD",
+      "language": "English",
+      "faculty": "Institute of Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 9000,
+        "whole_program_advance_payment": 8100,
+        "notes": "installment: $ 4.500"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Ph.D. in Molecular Genetics (English)",
+        "academic_year": "2026-2027"
+      },
+      "id": "4a8eb9aba4ca"
+    },
+    {
+      "name": "Biosecurity / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Addiction and Forensic Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Biosecurity (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "cb7029f8e360"
+    },
+    {
+      "name": "Criminal Justice / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Addiction and Forensic Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Criminal Justice (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "4c0d90540656"
+    },
+    {
+      "name": "Criminal Justice / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Addiction and Forensic Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Criminal Justice (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "00b64693a465"
+    },
+    {
+      "name": "Forensic Chemistry and Toxicology / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Addiction and Forensic Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Forensic Chemistry and Toxicology (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "37566c772bed"
+    },
+    {
+      "name": "Forensic Chemistry and Toxicology / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Addiction and Forensic Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4800,
+        "whole_program_advance_payment": 4320,
+        "notes": "installment: $ 2.400"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Forensic Chemistry and Toxicology (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "680b9e8465e2"
+    },
+    {
+      "name": "Forensic Sciences / Non-Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Addiction and Forensic Sciences",
+      "duration": 3,
+      "duration_unit": "terms",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 4400,
+        "whole_program_advance_payment": 3960,
+        "notes": "installment: $ 2.200"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Forensic Sciences (Turkish) / Non-Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "36a238c58f0b"
+    },
+    {
+      "name": "Forensic Sciences / Thesis",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Institute of Addiction and Forensic Sciences",
+      "duration": 4,
+      "duration_unit": "terms",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 5100,
+        "whole_program_advance_payment": 4590,
+        "notes": "installment: $ 2.550"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Forensic Sciences (Turkish) / Thesis",
+        "academic_year": "2026-2027"
+      },
+      "id": "43f90558e68f"
+    },
+    {
+      "name": "Ph.D. in Forensic Sciences",
+      "degree": "PhD",
+      "language": "Turkish",
+      "faculty": "Institute of Addiction and Forensic Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 7800,
+        "whole_program_advance_payment": 7020,
+        "notes": "installment: $ 3.900"
+      },
+      "audience": "international",
+      "source_url": "https://international.uskudar.edu.tr/en/tuition-fee",
+      "extra": {
+        "original_name": "Ph.D. in Forensic Sciences (Turkish)",
+        "academic_year": "2026-2027"
+      },
+      "id": "65eb25e21134"
+    }
+  ]
+}

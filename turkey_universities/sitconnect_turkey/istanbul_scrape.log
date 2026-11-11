@@ -1,0 +1,56 @@
+universities: 31
+search page 20/187
+search page 40/187
+search page 60/187
+search page 80/187
+search page 100/187
+search page 120/187
+search page 140/187
+  retry 1 program-search {'locale': 'en', 'country': 'cmpn2knyq0041a1d1hgmqyk8o', 'pageSize': 24, 'cityName': 'Istanbul', 'page': 156} (HTTP Error 503: Service Unavailable); sleep 3s
+search page 160/187
+search page 180/187
+programs in search: 4465
+details 200/4465
+details 400/4465
+details 600/4465
+details 800/4465
+details 1000/4465
+details 1200/4465
+  retry 1 program {'slug': 'cmqwkgelz04c4nwqom0rvj0qy'} (HTTP Error 502: Bad Gateway); sleep 3s
+  retry 1 program {'slug': 'cmqwkgamz01zsnwqoqcjvvtxl'} (HTTP Error 502: Bad Gateway); sleep 3s
+  retry 1 program {'slug': 'cmqwkg8ez01zanwqo4c3mfufh'} (HTTP Error 503: Service Unavailable); sleep 3s
+  retry 2 program {'slug': 'cmqwkgelz04c4nwqom0rvj0qy'} (HTTP Error 503: Service Unavailable); sleep 6s
+  retry 2 program {'slug': 'cmqwkgamz01zsnwqoqcjvvtxl'} (HTTP Error 503: Service Unavailable); sleep 6s
+  retry 2 program {'slug': 'cmqwkg8ez01zanwqo4c3mfufh'} (HTTP Error 503: Service Unavailable); sleep 6s
+  retry 3 program {'slug': 'cmqwkgamz01zsnwqoqcjvvtxl'} (HTTP Error 503: Service Unavailable); sleep 9s
+  retry 3 program {'slug': 'cmqwkgelz04c4nwqom0rvj0qy'} (HTTP Error 503: Service Unavailable); sleep 9s
+  retry 3 program {'slug': 'cmqwkg8ez01zanwqo4c3mfufh'} (HTTP Error 503: Service Unavailable); sleep 9s
+  retry 4 program {'slug': 'cmqwkgamz01zsnwqoqcjvvtxl'} (HTTP Error 503: Service Unavailable); sleep 12s
+  retry 4 program {'slug': 'cmqwkgelz04c4nwqom0rvj0qy'} (HTTP Error 503: Service Unavailable); sleep 12s
+  retry 4 program {'slug': 'cmqwkg8ez01zanwqo4c3mfufh'} (HTTP Error 503: Service Unavailable); sleep 12s
+details 1400/4465
+details 1600/4465
+details 1800/4465
+details 2000/4465
+details 2200/4465
+details 2400/4465
+details 2600/4465
+details 2800/4465
+details 3000/4465
+details 3200/4465
+details 3400/4465
+details 3600/4465
+details 3800/4465
+details 4000/4465
+details 4200/4465
+details 4400/4465
+details: 4465
+{
+ "source": "https://sitconnect.net",
+ "scope": "Turkey / Istanbul",
+ "scraped_at": "2026-10-24T20:57:23+0300",
+ "universities": 31,
+ "programs": 4465,
+ "notes": "Tuition amounts are per year in the given currency; 'official' = list price, 'current' = price shown on the site (SIT discount). usd_per_year is the site's USD conversion."
+}
+orphans: 0

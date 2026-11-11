@@ -1,0 +1,31 @@
+@page { size: A4; margin: 0; }
+:root { --brand: #0a79c2; --brand-deep: #075a90; --soft: #eaf6fe; --ink: #0b1630; --muted: #5d6470; --sun: #ff9e1b; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 210mm; height: 297mm; overflow: hidden; background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: "Inter", sans-serif; color: var(--ink); position: relative; overflow: hidden; }
+.page { overflow: hidden; position: relative; width: 210mm; height: 297mm; display: flex; flex-direction: column; align-items: center; }
+.blob { position: absolute; border-radius: 50%; background: var(--soft); z-index: 0; }
+.b1 { width: 150mm; height: 150mm; top: -70mm; right: -60mm; }
+.b2 { width: 90mm; height: 90mm; top: 95mm; left: -55mm; }
+.top, .hero, .qr-wrap, .cta, .foot { position: relative; z-index: 1; }
+.top { padding-top: 20mm; }
+.top img { height: 27mm; display: block; }
+.hero { text-align: center; margin-top: 16mm; padding: 0 18mm; }
+.kicker { display: inline-block; font: 700 11pt "Manrope"; letter-spacing: .14em; text-transform: uppercase; color: var(--brand); background: var(--soft); padding: 2.2mm 5mm; border-radius: 99px; }
+h1 { font: 800 34pt/1.08 "Manrope"; letter-spacing: -.02em; }
+h1 span { color: var(--brand); }
+.sub { font-size: 14pt; line-height: 1.4; color: var(--muted); margin-top: 4mm; }
+.qr-wrap { margin-top: 12mm; padding: 7mm; background: #fff; border-radius: 9mm; position: relative; }
+.qr-wrap img { width: 112mm; height: 112mm; display: block; }
+.corner { position: absolute; width: 12mm; height: 12mm; border: 1.6mm solid var(--sun); }
+.c1 { top: -5mm; left: -5mm; border-right: 0; border-bottom: 0; border-top-left-radius: 5mm; }
+.c2 { top: -5mm; right: -5mm; border-left: 0; border-bottom: 0; border-top-right-radius: 5mm; }
+.c3 { bottom: -5mm; left: -5mm; border-right: 0; border-top: 0; border-bottom-left-radius: 5mm; }
+.c4 { bottom: -5mm; right: -5mm; border-left: 0; border-top: 0; border-bottom-right-radius: 5mm; }
+.cta { margin-top: 9mm; display: flex; align-items: center; gap: 3mm; font: 700 15pt "Manrope"; }
+.cta svg { width: 9mm; height: 9mm; color: var(--brand); }
+.foot { margin-top: auto; width: 100%; background: var(--brand); color: #fff; padding: 9mm 18mm; display: flex; justify-content: space-between; align-items: center; }
+.foot .perks { display: flex; gap: 7mm; font: 600 11.5pt "Inter"; }
+.foot .perks span::before { content: "✓"; display: inline-grid; place-items: center; width: 5.5mm; height: 5.5mm; margin-right: 2mm; border-radius: 50%; background: #fff; color: var(--brand); font-size: 8pt; font-weight: 800; vertical-align: 1px; }
+.foot .phone { text-align: right; font: 800 14pt "Manrope"; white-space: nowrap; }
+.foot .phone small { display: block; font: 500 9pt "Inter"; opacity: .85; }

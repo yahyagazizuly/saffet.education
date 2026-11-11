@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "source": "https://sitconnect.net",
+    "scope": "Turkey / Trabzon",
+    "scraped_at": "2026-10-24T21:12:49+0300",
+    "universities": 1,
+    "programs": 90,
+    "notes": "Tuition amounts are per year in the given currency; 'official' = list price, 'current' = price shown on the site (SIT discount). usd_per_year is the site's USD conversion."
+  },
+  "universities": [
+    {
+      "id": "cmqwkcvnp00a5nwqo5zgtm3o6",
+      "name": "Avrasya University",
+      "alternate_name": "Avrasya University",
+      "slug": "avrasya-university",
+      "url": "https://sitconnect.net/universities/avrasya-university",
+      "city": "Trabzon",
+      "province": null,
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "type": "Private",
+      "category": null,
+      "founded": 2010,
+      "students": 1000,
+      "international_students": null,
+      "ranking": null,
+      "qs_ranking": null,
+      "website": "https://www.avrasya.edu.tr",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "whatsapp": null
+      },
+      "description": "Avrasya University is a private foundation university in Trabzon, on Türkiye’s Black Sea coast, established in 2013. It offers undergraduate and graduate programmes across health sciences, engineering, economics and administrative sciences, and the social sciences.",
+      "living_cost_estimate": "$300–500 / month",
+      "intake_dates": [],
+      "accommodation": {
+        "available": false,
+        "types": null,
+        "fee_range": null,
+        "features": [],
+        "description": null
+      },
+      "features": [],
+      "media": {
+        "logo": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/universities/covers/cmqwkcvnp00a5nwqo5zgtm3o6.webp",
+        "banner": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/crm-uploads/universities/banners/1782863875792_ikel1h_banner.jpg",
+        "cover": "https://pfscuulhhswpfolfnqva.supabase.co/storage/v1/object/public/universities/covers/cmqwkcvnp00a5nwqo5zgtm3o6.webp",
+        "video": null,
+        "brochure": null,
+        "virtual_tour": null,
+        "gallery": []
+      },
+      "stats": {
+        "programs_total_on_site": 90,
+        "programs_active": 90,
+        "by_degree": {
+          "Associate Degree": 33,
+          "Bachelor's Degree": 26,
+          "Master's Degree": 29,
+          "PhD / Doctorate": 2
+        },
+        "by_language": {
+          "English": 4,
+          "Turkish": 86
+        },
+        "by_field": {
+          "Architecture": 4,
+          "Arts & Design": 3,
+          "Business & Management": 18,
+          "Computer Science & IT": 6,
+          "Design": 3,
+          "Education": 5,
+          "Engineering": 5,
+          "Languages & Literature": 3,
+          "Law": 2,
+          "Medicine & Health": 30,
+          "Natural Sciences": 1,
+          "Social Sciences": 6,
+          "Sports & Physical Education": 4
+        },
+        "tuition_usd_per_year": {
+          "min": 2000,
+          "max": 8000
+        },
+        "accepting_applications_now": 90
+      }
+    }
+  ]
+}

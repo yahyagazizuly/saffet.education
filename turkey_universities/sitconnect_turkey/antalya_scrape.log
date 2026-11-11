@@ -1,0 +1,12 @@
+universities: 2
+programs in search: 69
+details: 69
+{
+ "source": "https://sitconnect.net",
+ "scope": "Turkey / Antalya",
+ "scraped_at": "2026-10-24T21:10:19+0300",
+ "universities": 2,
+ "programs": 69,
+ "notes": "Tuition amounts are per year in the given currency; 'official' = list price, 'current' = price shown on the site (SIT discount). usd_per_year is the site's USD conversion."
+}
+orphans: 0

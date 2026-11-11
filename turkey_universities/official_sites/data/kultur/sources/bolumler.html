@@ -1,0 +1,3149 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Base URL for relative paths -->
+    <base href="/">
+    
+    <!-- SEO Meta Etiketleri -->
+    <title>Bölümler ve Programlar - İKÜ | İstanbul Kültür Üniversitesi</title>
+    <meta name="description" content="İstanbul Kültür Üniversitesi; Eşit Ağırlık, Sayısal, Sözel, Dil ve TYT puan türlerinde, 24 ön lisans programı ve 30 lisans bölümünde öğrenci kabul etmektedir.">
+    <meta name="keywords" content="IKÜ bölümleri, İstanbul Kültür Üniversitesi bölümleri, lisans programları, önlisans programları, mühendislik, hukuk, tıp, sanat, tasarım">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Bölümler ve Programlar - İKÜ">
+    <meta property="og:description" content="İstanbul Kültür Üniversitesi; Eşit Ağırlık, Sayısal, Sözel, Dil ve TYT puan türlerinde, 24 ön lisans programı ve 30 lisans bölümünde öğrenci kabul etmektedir.">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+    
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        .course-card {
+            border: 1px solid #e0e0e0;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            overflow: hidden;
+            background: #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .course-card:hover {
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .course-image {
+            height: 200px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .course-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .course-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .course-icon {
+            font-size: 48px;
+            color: white;
+            opacity: 0.8;
+        }
+        
+        .course-content {
+            padding: 20px;
+        }
+        
+        .course-category {
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+        
+        .course-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        
+        .course-description {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        
+        .course-meta {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 5px;
+            font-size: 13px;
+        }
+        
+        .course-meta span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .course-price {
+            font-size: 16px;
+            font-weight: 600;
+            color: #2c5aa0;
+            margin-bottom: 15px;
+        }
+        
+        .filter-section {
+            background: #f8f9fa;
+            padding: 30px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        .filter-card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        
+        .page-header {
+            background: linear-gradient(135deg, #e9243c 0%, #891534 100%);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+        }
+        
+        .page-header h1 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        
+        .page-header p {
+            font-size: 20px;
+            opacity: 0.9;
+        }
+        
+        .course-stats {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .stat-item {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        
+        .stat-number {
+            font-size: 36px;
+            font-weight: 700;
+            color: #2c5aa0;
+            margin-bottom: 5px;
+        }
+        
+        .stat-label {
+            font-size: 14px;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .no-courses {
+            text-align: center;
+            padding: 60px 20px;
+            color: #666;
+        }
+        
+        .no-courses i {
+            font-size: 72px;
+            color: #ddd;
+            margin-bottom: 20px;
+        }
+        
+        @media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 36px;
+            }
+            .page-header p {
+                font-size: 18px;
+            }
+            .course-card {
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+    <!-- TikTok Pixel Code Start -->
+<script>
+!function (w, d, t) {
+  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
+var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
+;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+
+
+  ttq.load('D9FPMFBC77U79CKF8OOG');
+  ttq.page();
+}(window, document, 'ttq');
+</script>
+<!-- TikTok Pixel Code End -->
+<script>NS_CSM_td=273868945;NS_CSM_pd=275116667;NS_CSM_u="/clm10";NS_CSM_col="AAAAAAXQrelxBrQ9bxtKa36aEfWywMfyXCegRRJYUYxT3Vm3IdSBodCTRSjKQRiZBPN39VxmgRQTDs+Ad1GfTe/rGPUb";</script><script type="text/javascript">function sendTimingInfoInit(){setTimeout(sendTimingInfo,0)}function sendTimingInfo(){var wp=window.performance;if(wp){var c1,c2,t;c1=wp.timing;if(c1){var cm={};cm.ns=c1.navigationStart;if((t=c1.unloadEventStart)>0)cm.us=t;if((t=c1.unloadEventEnd)>0)cm.ue=t;if((t=c1.redirectStart)>0)cm.rs=t;if((t=c1.redirectEnd)>0)cm.re=t;cm.fs=c1.fetchStart;cm.dls=c1.domainLookupStart;cm.dle=c1.domainLookupEnd;cm.cs=c1.connectStart;cm.ce=c1.connectEnd;if((t=c1.secureConnectionStart)>0)cm.scs=t;cm.rqs=c1.requestStart;cm.rss=c1.responseStart;cm.rse=c1.responseEnd;cm.dl=c1.domLoading;cm.di=c1.domInteractive;cm.dcls=c1.domContentLoadedEventStart;cm.dcle=c1.domContentLoadedEventEnd;cm.dc=c1.domComplete;if((t=c1.loadEventStart)>0)cm.ls=t;if((t=c1.loadEventEnd)>0)cm.le=t;cm.tid=NS_CSM_td;cm.pid=NS_CSM_pd;cm.ac=NS_CSM_col;var xhttp=new XMLHttpRequest();if(xhttp){var JSON=JSON||{};JSON.stringify=JSON.stringify||function(ob){var t=typeof(ob);if(t!="object"||ob===null){if(t=="string")ob='"'+ob+'"';return String(ob);}else{var n,v,json=[],arr=(ob&&ob.constructor==Array);for(n in ob){v=ob[n];t=typeof(v);if(t=="string")v='"'+v+'"';else if(t=="object"&&v!==null)v=JSON.stringify(v);json.push((arr?"":'"'+n+'":')+String(v));}return(arr?"[":"{")+String(json)+(arr?"]":"}");}};xhttp.open("POST",NS_CSM_u,true);xhttp.send(JSON.stringify(cm));}}}}if(window.addEventListener)window.addEventListener("load",sendTimingInfoInit,false);else if(window.attachEvent)window.attachEvent("onload",sendTimingInfoInit);else window.onload=sendTimingInfoInit;</script></head>
+
+<body>
+    <link rel="stylesheet" href="assets/css/page-themes.css">
+
+    <!-- Top Bar -->
+        <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center justify-content-between no-gutters">
+            <div class="col-6 col-sm-6 col-md-7 col-lg-8" style="
+    color: white!important;
+    font-size: 14px;
+    font-weight: bolder;
+">
+                          <a href="https://we-accept.com/panel/kayit-ol" target="_blank"><img src="images/wa_logo_2021.png" alt="Logo" style="height: 25px;margin-right: 9px;"> <span style="color: white!important;">WeAccept'e Başvur</span></a>
+             
+                </div>
+                <div class="col-6 col-sm-6 col-md-5 col-lg-4">
+                    <div class="top-bar-right">
+
+
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/IKUEDU/" target="_blank" class="gradient-icon" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://x.com/ikuedu" target="_blank" class="gradient-icon" title="X (Twitter)"><i class="fab fa-x"></i></a>
+                            <a href="https://www.instagram.com/ikuedu" target="_blank" class="gradient-icon" title="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.linkedin.com/school/ikuedu/?originalSubdomain=tr" target="_blank" class="gradient-icon" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://www.youtube.com/channel/UClbpNucwPDbPWGJdBQpniww" target="_blank" class="gradient-icon" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header-area">
+        <div class="main-header">
+            <div class="container">
+                <div class="header-wrap">
+                    <div class="header-logo">
+                        <a href="https://aday.iku.edu.tr">
+                            <img src="/uploads/branding/header-1782991963.png" alt="İstanbul Kültür Üniversitesi">
+                        </a>
+                    </div>
+                    
+                    <div class="header-nav">
+                        <div class="mobile-menu-title">Menü</div>
+                        <nav class="main-nav">
+                            <ul class="nav-list">
+                                                                                                                                                        <li class="nav-item dropdown">
+                                                                                                    <a href="#" class="nav-link dropdown-toggle">
+                                                        YKS                                                        <i class="fas fa-chevron-down"></i>
+                                                    </a>
+                                                    <ul class="dropdown-menu">
+                                                                                                                                                                                    <li>
+                                                                    <a href="https://aday.iku.edu.tr/kontenjan-ve-puanlar">
+                                                                        Puanlar ve Kontenjanlar                                                                    </a>
+                                                                </li>
+                                                                                                                                                                                                                                                <li>
+                                                                    <a href="/bolumler">
+                                                                        Bölümler ve Programlar                                                                    </a>
+                                                                </li>
+                                                                                                                                                                                                                                                <li>
+                                                                    <a href="https://aday.iku.edu.tr/burslar-ve-indirimler">
+                                                                        Burslar ve İndirimler                                                                    </a>
+                                                                </li>
+                                                                                                                                                                                                                                                <li>
+                                                                    <a href="anlasmali-kurum-indirimleri">
+                                                                        Anlaşmalı Kurum İndirimleri                                                                    </a>
+                                                                </li>
+                                                                                                                                                                                                                                                <li>
+                                                                    <a href="https://aday.iku.edu.tr/ucret-hesaplama">
+                                                                        Ücret Hesaplama                                                                    </a>
+                                                                </li>
+                                                                                                                                                                                                                                                <li>
+                                                                    <a href="katki-payi-ve-odeme">
+                                                                        Katkı Payı ve Ödeme                                                                    </a>
+                                                                </li>
+                                                                                                                                                                        </ul>
+                                                                                            </li>
+                                                                                                                                                                                                                                            <li class="nav-item dropdown">
+                                                                                                    <a href="#" class="nav-link dropdown-toggle">
+                                                        İKÜ AVANTAJLARI                                                        <i class="fas fa-chevron-down"></i>
+                                                    </a>
+                                                    <ul class="dropdown-menu">
+                                                                                                                                                                                    <li>
+                                                                    <a href="https://aday.iku.edu.tr/weaccept">
+                                                                        WeAccept                                                                    </a>
+                                                                </li>
+                                                                                                                                                                                                                                                <li>
+                                                                    <a href="https://aday.iku.edu.tr/dogru-tercih">
+                                                                        Doğru Tercih                                                                    </a>
+                                                                </li>
+                                                                                                                                                                                                                                                <li>
+                                                                    <a href="https://aday.iku.edu.tr/cift-anadal-cap-ve-yandal-programi">
+                                                                        Çift Ana Dal (ÇAP) ve Yan Dal                                                                    </a>
+                                                                </li>
+                                                                                                                                                                                                                                                <li>
+                                                                    <a href="https://aday.iku.edu.tr/erasmus">
+                                                                        ERASMUS ve Uluslararası Anlaşmalı Üniversiteler                                                                    </a>
+                                                                </li>
+                                                                                                                                                                                                                                                <li>
+                                                                    <a href="https://aday.iku.edu.tr/ikude-hazirlik-egitimi">
+                                                                        Yabancı Dil Hazırlık Eğitimi                                                                    </a>
+                                                                </li>
+                                                                                                                                                                                                                                                <li>
+                                                                    <a href="https://aday.iku.edu.tr/tasarim-fabrikasi">
+                                                                        Tasarım Fabrikası                                                                    </a>
+                                                                </li>
+                                                                                                                                                                                                                                                <li>
+                                                                    <a href="https://aday.iku.edu.tr/kariyer-ve-staj-olanaklari">
+                                                                        Kariyer ve Staj Olanakları                                                                    </a>
+                                                                </li>
+                                                                                                                                                                                                                                                <li>
+                                                                    <a href="https://sanaltur.iku.edu.tr/" target="_blank">
+                                                                        360 Derece İKÜ                                                                    </a>
+                                                                </li>
+                                                                                                                                                                        </ul>
+                                                                                            </li>
+                                                                                                                                                                                                                                            <li class="nav-item dropdown">
+                                                                                                    <a href="#" class="nav-link dropdown-toggle">
+                                                        İKÜ&#039;DE YAŞAM                                                        <i class="fas fa-chevron-down"></i>
+                                                    </a>
+                                                    <ul class="dropdown-menu">
+                                                                                                                                                                                    <li>
+                                                                    <a href="https://aday.iku.edu.tr/yerleskeler">
+                                                                        Yerleşkeler                                                                    </a>
+                                                                </li>
+                                                                                                                                                                                                                                                <li>
+                                                                    <a href="https://aday.iku.edu.tr/yurtlar">
+                                                                        Yurtlar                                                                    </a>
+                                                                </li>
+                                                                                                                                                                                                                                                <li>
+                                                                    <a href="https://aday.iku.edu.tr/kutuphaneler">
+                                                                        Kütüphaneler                                                                    </a>
+                                                                </li>
+                                                                                                                                                                                                                                                <li>
+                                                                    <a href="https://aday.iku.edu.tr/ogrenci-kulupleri">
+                                                                        Öğrenci Kulüpleri                                                                    </a>
+                                                                </li>
+                                                                                                                                                                                                                                                <li>
+                                                                    <a href="https://aday.iku.edu.tr/iku-de-sanat">
+                                                                        İKÜ&#039;de Sanat                                                                    </a>
+                                                                </li>
+                                                                                                                                                                                                                                                <li>
+                                                                    <a href="https://aday.iku.edu.tr/iku-de-spor">
+                                                                        İKÜ&#039;de Spor                                                                    </a>
+                                                                </li>
+                                                                                                                                                                                                                                                <li>
+                                                                    <a href="https://aday.iku.edu.tr/yemekhaneler">
+                                                                        Yemekhaneler                                                                    </a>
+                                                                </li>
+                                                                                                                                                                                                                                                <li>
+                                                                    <a href="https://aday.iku.edu.tr/saglik-hizmetleri">
+                                                                        Sağlık Hizmetleri                                                                    </a>
+                                                                </li>
+                                                                                                                                                                        </ul>
+                                                                                            </li>
+                                                                                                                                                                                                                                            <li class="nav-item ">
+                                                                                                    <a href="https://aday.iku.edu.tr/dikey-gecis" class="nav-link">
+                                                        DİKEY GEÇİŞ                                                                                                            </a>
+                                                                                            </li>
+                                                                                                                                                                                                                                            <li class="nav-item ">
+                                                                                                    <a href="https://aday.iku.edu.tr/yatay-gecis" class="nav-link">
+                                                        YATAY GEÇİŞ                                                                                                            </a>
+                                                                                            </li>
+                                                                                                                                                                <li class="nav-item ">
+                                                                                                    <a href="https://aday.iku.edu.tr/iku-lisansustu-egitim-basvurulari" class="nav-link">
+                                                        LİSANSÜSTÜ                                                                                                            </a>
+                                                                                            </li>
+                                                                                                                                        </ul>
+                        </nav>
+                        
+                        <div class="header-buttons">                          
+                            <div class="shortcuts-dropdown">
+                                <a href="#" onclick="openFormModal(event)" class="main-btn gradient-btn dropdown-toggle">
+                                    <i class="fas fa-ticket-alt"></i>
+                                    Aday Bilgi Formu                                </a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mobile-header-actions">
+                        <div class="mobile-candidate-btn">
+                            <a href="#" onclick="openFormModal(event)" class="mobile-form-btn" title="Aday Bilgi Formu" aria-label="Aday Bilgi Formu">
+                                <i class="fas fa-user-graduate"></i>
+                                <span class="mobile-form-btn-text">Aday Bilgi Formu</span>
+                            </a>
+                        </div>
+                        <div class="mobile-menu-btn">
+                            <i class="fas fa-bars"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+
+
+    <!-- Header Components CSS -->
+    <link rel="stylesheet" href="assets/css/header-components.css">
+
+    <!-- Form Modal -->
+    <div id="formModal" class="modal-overlay">
+        <div class="modal-container">
+            <div class="modal-header">
+                                <h3 class="modal-title">Aday Bilgi Formu</h3>
+                <button class="modal-close" onclick="closeFormModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-content">
+                    <div class="form-builder-section">
+                                                <form id="modalForm" action="process_candidate_form.php" method="POST" onsubmit="handleFormSubmit(event)">
+                            <input type="hidden" name="csrf_token" value="490d11a6d51d891ac2b4e25eac205c4e2de024a9a59ef1913f0e0eb67759dc75">                            <div class="form-group">
+                                <label class="form-label required">ADINIZ</label>
+                                <input type="text" id="name" name="name" class="form-control" placeholder="Adınız" pattern="[a-zA-ZçÇğĞıİöÖşŞüÜ\s]+" title="Sadece harfler girebilirsiniz" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label required">SOYADINIZ</label>
+                                <input type="text" id="surname" name="surname" class="form-control" placeholder="Soyadınız" pattern="[a-zA-ZçÇğĞıİöÖşŞüÜ\s]+" title="Sadece harfler girebilirsiniz" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label required">CEP TELEFON NUMARANIZ</label>
+                                <input type="tel" id="phone" name="phone" class="form-control" placeholder="(0532) 123 45 67" maxlength="16" inputmode="numeric" title="11 haneli telefon numarası giriniz" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label required">E-POSTA ADRESİNİZ</label>
+                                <input type="email" name="email" class="form-control" placeholder="ornek@email.com" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label required">SINIFINIZ</label>
+                                <select name="grade" class="form-control" required>
+                                    <option value="">Sınıfınızı Seçin</option>
+                                    <option value="9">9. Sınıf</option>
+                                    <option value="10">10. Sınıf</option>
+                                    <option value="11">11. Sınıf</option>
+                                    <option value="12">12. Sınıf</option>
+                                    <option value="mezun">Mezun</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label required">İLGİLENDİĞİNİZ BÖLÜMLER (En fazla 3 tane seçebilirsiniz)</label>
+                                <div class="custom-multiselect-container">
+                                    <div class="selected-departments" id="selectedDepartments">
+                                        <div class="selected-departments-placeholder">Bölümlerinizi seçin...</div>
+                                    </div>
+                                    <div class="custom-select-wrapper">
+                                        <input type="text" 
+                                               id="departmentInput" 
+                                               class="custom-select-input" 
+                                               placeholder="Bölüm ara..." 
+                                               autocomplete="off">
+                                        <i class="fas fa-chevron-down custom-select-arrow"></i>
+                                    </div>
+                                    <div class="custom-select-dropdown" id="departmentDropdown">
+                                                                                                                            <div class="custom-select-option" data-value="46">
+                                                Bankacılık ve Sigortacılık                                            </div>
+                                                                                    <div class="custom-select-option" data-value="23">
+                                                Beslenme ve Diyetetik                                            </div>
+                                                                                    <div class="custom-select-option" data-value="2">
+                                                Bilgisayar Mühendisliği                                            </div>
+                                                                                    <div class="custom-select-option" data-value="47">
+                                                Bilgisayar Programcılığı                                            </div>
+                                                                                    <div class="custom-select-option" data-value="38">
+                                                Çizgi Film ve Animasyon                                            </div>
+                                                                                    <div class="custom-select-option" data-value="48">
+                                                Çocuk Gelişimi                                            </div>
+                                                                                    <div class="custom-select-option" data-value="26">
+                                                Dijital Oyun Tasarımı                                            </div>
+                                                                                    <div class="custom-select-option" data-value="49">
+                                                Dış Ticaret                                            </div>
+                                                                                    <div class="custom-select-option" data-value="51">
+                                                E-Ticaret ve Pazarlama                                            </div>
+                                                                                    <div class="custom-select-option" data-value="29">
+                                                Ekonomi                                            </div>
+                                                                                    <div class="custom-select-option" data-value="71">
+                                                Ekonomi (İngilizce)                                            </div>
+                                                                                    <div class="custom-select-option" data-value="3">
+                                                Elektrik-Elektronik Mühendisliği                                            </div>
+                                                                                    <div class="custom-select-option" data-value="50">
+                                                Elektronik Teknolojisi                                            </div>
+                                                                                    <div class="custom-select-option" data-value="69">
+                                                Endüstri Mühendisliği                                            </div>
+                                                                                    <div class="custom-select-option" data-value="24">
+                                                Fizyoterapi ve Rehabilitasyon                                            </div>
+                                                                                    <div class="custom-select-option" data-value="40">
+                                                Görsel İletişim Tasarımı (İngilizce)                                            </div>
+                                                                                    <div class="custom-select-option" data-value="52">
+                                                Grafik Tasarımı                                            </div>
+                                                                                    <div class="custom-select-option" data-value="39">
+                                                Halkla İlişkiler ve Reklamcılık                                            </div>
+                                                                                    <div class="custom-select-option" data-value="53">
+                                                Halkla İlişkiler ve Tanıtım                                            </div>
+                                                                                    <div class="custom-select-option" data-value="54">
+                                                Hava Lojistiği                                            </div>
+                                                                                    <div class="custom-select-option" data-value="25">
+                                                Hemşirelik                                            </div>
+                                                                                    <div class="custom-select-option" data-value="28">
+                                                Hukuk                                            </div>
+                                                                                    <div class="custom-select-option" data-value="34">
+                                                İç Mimarlık ve Çevre Tasarımı                                            </div>
+                                                                                    <div class="custom-select-option" data-value="72">
+                                                İç Mimarlık ve Çevre Tasarımı (İngilizce)                                            </div>
+                                                                                    <div class="custom-select-option" data-value="55">
+                                                İklimlendirme ve Soğutma Teknolojisi                                            </div>
+                                                                                    <div class="custom-select-option" data-value="44">
+                                                İngiliz Dili ve Edebiyatı                                            </div>
+                                                                                    <div class="custom-select-option" data-value="43">
+                                                İngilizce Öğretmenliği                                            </div>
+                                                                                    <div class="custom-select-option" data-value="4">
+                                                İnşaat Mühendisliği                                            </div>
+                                                                                    <div class="custom-select-option" data-value="57">
+                                                İnşaat Teknolojisi                                            </div>
+                                                                                    <div class="custom-select-option" data-value="56">
+                                                İnsansız Hava Aracı Teknolojisi ve Operatörlüğü                                            </div>
+                                                                                    <div class="custom-select-option" data-value="30">
+                                                İşletme                                             </div>
+                                                                                    <div class="custom-select-option" data-value="73">
+                                                İşletme (İngilizce)                                            </div>
+                                                                                    <div class="custom-select-option" data-value="58">
+                                                İşletme Yönetimi                                            </div>
+                                                                                    <div class="custom-select-option" data-value="59">
+                                                Lojistik                                            </div>
+                                                                                    <div class="custom-select-option" data-value="60">
+                                                Mahkeme Büro Hizmetleri                                            </div>
+                                                                                    <div class="custom-select-option" data-value="19">
+                                                Matematik ve Bilgisayar Bilimleri                                            </div>
+                                                                                    <div class="custom-select-option" data-value="21">
+                                                Mimarlık                                            </div>
+                                                                                    <div class="custom-select-option" data-value="61">
+                                                Moda Tasarımı                                            </div>
+                                                                                    <div class="custom-select-option" data-value="20">
+                                                Moleküler Biyoloji ve Genetik                                            </div>
+                                                                                    <div class="custom-select-option" data-value="35">
+                                                Okul Öncesi Öğretmenliği                                            </div>
+                                                                                    <div class="custom-select-option" data-value="62">
+                                                Optisyenlik                                            </div>
+                                                                                    <div class="custom-select-option" data-value="36">
+                                                Özel Eğitim Öğretmenliği                                            </div>
+                                                                                    <div class="custom-select-option" data-value="27">
+                                                Psikoloji                                            </div>
+                                                                                    <div class="custom-select-option" data-value="41">
+                                                Radyo, Televizyon ve Sinema                                            </div>
+                                                                                    <div class="custom-select-option" data-value="63">
+                                                Sivil Hava Ulaştırma İşletmeciliği                                            </div>
+                                                                                    <div class="custom-select-option" data-value="64">
+                                                Sivil Havacılık Kabin Hizmetleri                                            </div>
+                                                                                    <div class="custom-select-option" data-value="31">
+                                                Siyaset Bilimi ve Uluslararası İlişkiler                                            </div>
+                                                                                    <div class="custom-select-option" data-value="65">
+                                                Tıbbi Dokümantasyon ve Sekreterlik                                            </div>
+                                                                                    <div class="custom-select-option" data-value="66">
+                                                Turizm ve Otel İşletmeciliği                                            </div>
+                                                                                    <div class="custom-select-option" data-value="67">
+                                                Uçak Teknolojisi                                            </div>
+                                                                                    <div class="custom-select-option" data-value="68">
+                                                Uçuş Harekat Yöneticiliği                                            </div>
+                                                                                    <div class="custom-select-option" data-value="33">
+                                                Uluslararası Ticaret ve Finansman                                            </div>
+                                                                                    <div class="custom-select-option" data-value="74">
+                                                Uluslararası Ticaret ve Finansman (İngilizce)                                            </div>
+                                                                                    <div class="custom-select-option" data-value="22">
+                                                Yazılım Mühendisliği                                            </div>
+                                                                                    <div class="custom-select-option" data-value="42">
+                                                Yeni Medya ve İletişim                                            </div>
+                                                                                    <div class="custom-select-option" data-value="45">
+                                                Yenilenebilir Enerji Teknikerliği                                            </div>
+                                                                                    <div class="custom-select-option" data-value="32">
+                                                Yönetim Bilişim Sistemleri                                            </div>
+                                                                                                                        <div class="custom-select-option" data-value="diger">Diğer</div>
+                                    </div>
+                                    <!-- Hidden inputs for selected departments -->
+                                    <div id="departmentHiddenInputs">
+                                        <!-- Dinamik olarak oluşturulacak -->
+                                    </div>
+                                </div>
+                            </div>
+                                                        
+                            <!-- Sözleşme ve Onay Alanı -->
+                            <div class="form-group consent-section">
+                                <div class="consent-header" onclick="toggleConsentSection()">
+                                    <span class="consent-title">ONAY METİNLERİ</span>
+                                    <i class="fas fa-chevron-down consent-arrow" id="consentArrow"></i>
+                                </div>
+                                
+                                <div class="consent-content" id="consentContent">
+                                    <!-- Zorunlu Onaylar -->
+                                    <div class="consent-item required-consent">
+                                        <label class="consent-checkbox-label">
+                                            <input type="checkbox" name="kvkk_approval_1" value="1" required checked>
+                                            <span class="consent-checkmark"></span>
+                                            <span class="consent-text">
+                                                Kişisel verilerin işlenmesinden önce <a href="https://aday.iku.edu.tr/iku-aday-ogrenci-aydinlatma-metni" target="_blank">Aydınlatma Metni'ni</a> okuduğumu, anladığımı ve kişisel verilerime ilişkin olarak bilgilendirildiğimi kabul ederim.
+                                            </span>
+                                        </label>
+                                    </div>
+                                    
+                                    <div class="consent-item required-consent">
+                                        <label class="consent-checkbox-label">
+                                            <input type="checkbox" name="kvkk_approval_2" value="1" required checked>
+                                            <span class="consent-checkmark"></span>
+                                            <span class="consent-text">
+                                                Aydınlatma Metni'nde belirtilen amaçlarla kişisel verilerimin işlenmesine <a href="https://aday.iku.edu.tr/aday-ogrenci-acik-riza-formu" target="_blank">açıkça izin verdiğimi kabul ve beyan ederim.</a>
+                                            </span>
+                                        </label>
+                                    </div>
+                                    
+                                                                         <div class="consent-item required-consent">
+                                         <label class="consent-checkbox-label">
+                                             <input type="checkbox" name="commercial_approval" value="1" checked>
+                                             <span class="consent-checkmark optional"></span>
+                                             <span class="consent-text">
+                                                 Ticari elektronik iletilerin gönderilmesine ilişkin <a href="https://aday.iku.edu.tr/ticari-elektronik-onay-metni" target="_blank">İletişim Onayı Metni</a> kapsamında T.C. İstanbul Kültür Üniversitesi tarafından aşağıda işaretlediğim ortamlardan ticari elektronik ileti gönderilmesine rıza ve onay verdiğimi bildiririm.
+                                             </span>
+                                         </label>
+                                     </div>
+                                    
+                                    <!-- İletişim Onayı -->
+                                    <div class="communication-consent">
+                                        <h4 class="communication-title">İletişim Onayı</h4>
+                                        
+                                        <div class="communication-options">
+                                            <div class="consent-item optional-consent">
+                                                <label class="consent-checkbox-label">
+                                                    <input type="checkbox" name="sms_consent" value="1" checked>
+                                                    <span class="consent-checkmark optional"></span>
+                                                    <span class="consent-text">SMS</span>
+                                                </label>
+                                            </div>
+                                            
+                                            <div class="consent-item optional-consent">
+                                                <label class="consent-checkbox-label">
+                                                    <input type="checkbox" name="phone_consent" value="1" checked>
+                                                    <span class="consent-checkmark optional"></span>
+                                                    <span class="consent-text">Telefon</span>
+                                                </label>
+                                            </div>
+                                            
+                                            <div class="consent-item optional-consent">
+                                                <label class="consent-checkbox-label">
+                                                    <input type="checkbox" name="email_consent" value="1" checked>
+                                                    <span class="consent-checkmark optional"></span>
+                                                    <span class="consent-text">E-Posta</span>
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label">GÜVENLİK SORUSU: 7 + 4 = ?</label>
+                                <input type="number" name="security_answer" class="form-control" placeholder="Cevabınızı yazın" required>
+                            </div>
+                            
+                            <button type="submit" class="btn-submit">
+                                FORMU GÖNDER
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="assets/js/header1.js"></script>
+    
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NSSCY4KNBN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NSSCY4KNBN');
+gtag('config', 'AW-948582731');
+</script>
+
+<meta name="google-site-verification" content="NA8LQbac1FATBMMA7B-gc3Aw1faM6KkFXc7aHN-9QoM" />
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '474235511831945');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=474235511831945&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+
+<!-- Event snippet for Whatsapp - Aday conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-948582731/fUoWCODV_twDEMvyqMQD',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Bölümler ve Programlar</h1>
+            <p>İstanbul Kültür Üniversitesi; Eşit Ağırlık, Sayısal, Sözel, Dil ve TYT puan türlerinde, 24 ön lisans programı ve 30 lisans bölümünde öğrenci kabul etmektedir.</p>
+        </div>
+    </div>
+
+    <!-- Filter Section -->
+    <div class="filter-section">
+        <div class="container">
+            <div class="filter-card">
+                <form method="GET" action="">
+                    <div class="row">
+                        <div class="col-md-3">
+                            <div class="mb-3">
+                                <label class="form-label">Arama</label>
+                                <input type="text" class="form-control" name="search" placeholder="Bölüm adı ara..." value="">
+                            </div>
+                        </div>
+                 
+                        <div class="col-md-2">
+                            <div class="mb-3">
+                                <label class="form-label">Bölüm Türü</label>
+                                <select class="form-select" name="program_type">
+                                    <option value="">Tümü</option>
+                                                                            <option value="Lisans" >Lisans</option>
+                                                                            <option value="Ön Lisans" >Ön Lisans</option>
+                                                                    </select>
+                            </div>
+                        </div>
+
+                        <div class="col-md-2">
+                            <div class="mb-3">
+                                <label class="form-label">Puan Türü</label>
+                                <select class="form-select" name="category">
+                                    <option value="">Tümü</option>
+                                                                            <option value="Eşit Ağırlık" >Eşit Ağırlık</option>
+                                                                            <option value="Sayısal" >Sayısal</option>
+                                                                            <option value="Sözel" >Sözel</option>
+                                                                            <option value="Dil" >Dil</option>
+                                                                            <option value="TYT" >TYT</option>
+                                                                    </select>
+                            </div>
+                        </div>
+                        <div class="col-md-2">
+                            <div class="mb-3">
+                                <label class="form-label">Eğitim Dili</label>
+                                <select class="form-select" name="language">
+                                    <option value="">Tümü</option>
+                                                                            <option value="Türkçe" >Türkçe</option>
+                                                                            <option value="İngilizce" >İngilizce</option>
+                                                                    </select>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="mb-3">
+                                <label class="form-label">&nbsp;</label>
+                                <div class="d-flex gap-2">
+                                    <button type="submit" class="btn btn-primary flex-fill">
+                                        <i class="fas fa-search"></i> Filtrele
+                                    </button>
+                                    <a href="/bolumler" class="btn btn-outline-secondary">
+                                        <i class="fas fa-times"></i> Temizle
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Course Statistics -->
+    <div class="container my-5">
+        
+    </div>
+
+    <!-- Courses Grid -->
+    <div class="container mb-5">
+                    <div class="row">
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753269850_Adsız tasarım (53).png" alt="Bankacılık ve Sigortacılık">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Bankacılık ve Sigortacılık</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/bankacilik-ve-sigortacilik" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753195245_Adsız tasarım (27).png" alt="Beslenme ve Diyetetik">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Sayısal</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Beslenme ve Diyetetik</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Sağlık Bilimleri Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/beslenme-ve-diyetetik" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753254439_Adsız tasarım (20).png" alt="Bilgisayar Mühendisliği">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Sayısal</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Bilgisayar Mühendisliği</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Mühendislik Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        İngilizce                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/bilgisayar-muhendisligi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753253681_Adsız tasarım (16).png" alt="Bilgisayar Programcılığı">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Bilgisayar Programcılığı</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/bilgisayar-programciligi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753260062_Adsız tasarım (49).png" alt="Çizgi Film ve Animasyon">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Sözel</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Çizgi Film ve Animasyon</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Sanat ve Tasarım Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/cizgi-film-ve-animasyon" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753272628_Adsız tasarım (54).jpg" alt="Çocuk Gelişimi">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Çocuk Gelişimi</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/cocuk-gelisimi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753256953_Adsız tasarım (29).png" alt="Dijital Oyun Tasarımı">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Sayısal</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Dijital Oyun Tasarımı</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Sanat ve Tasarım Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        İngilizce                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/dijital-oyun-tasarimi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753254169_Adsız tasarım (18).png" alt="Dış Ticaret">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Dış Ticaret</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/dis-ticaret" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753256991_Adsız tasarım (31).png" alt="E-Ticaret ve Pazarlama">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">E-Ticaret ve Pazarlama</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/e-ticaret-ve-pazarlama" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753275486_Adsız tasarım (62).png" alt="Ekonomi">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Eşit Ağırlık</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Ekonomi</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        İktisadi ve İdari Bilimler Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/ekonomi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1754462963_1753275486_Adsız tasarım (62).png" alt="Ekonomi (İngilizce)">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Eşit Ağırlık</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Ekonomi (İngilizce)</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        İktisadi ve İdari Bilimler Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        İngilizce                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/ekonomi-ingilizce" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753257196_Adsız tasarım (32).png" alt="Elektrik-Elektronik Mühendisliği">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Sayısal</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Elektrik-Elektronik Mühendisliği</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Mühendislik Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        İngilizce                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/elektrik-elektronik-muhendisligi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753257221_Adsız tasarım (33).png" alt="Elektronik Teknolojisi">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Elektronik Teknolojisi</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/elektronik-teknolojisi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753257261_Adsız tasarım (34).png" alt="Endüstri Mühendisliği">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Sayısal</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Endüstri Mühendisliği</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Mühendislik Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        İngilizce                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/endustri-muhendisligi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753257292_Adsız tasarım (35).png" alt="Fizyoterapi ve Rehabilitasyon">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Sayısal</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Fizyoterapi ve Rehabilitasyon</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Sağlık Bilimleri Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/fizyoterapi-ve-rehabilitasyon" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753256069_Adsız tasarım (24).png" alt="Görsel İletişim Tasarımı (İngilizce)">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Sözel</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Görsel İletişim Tasarımı (İngilizce)</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Sanat ve Tasarım Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        İngilizce                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/gorsel-iletisim-tasarimi-ingilizce" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753257504_Adsız tasarım (36).png" alt="Grafik Tasarımı">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Grafik Tasarımı</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/grafik-tasarimi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753257577_Adsız tasarım (37).png" alt="Halkla İlişkiler ve Reklamcılık">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Sözel</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Halkla İlişkiler ve Reklamcılık</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Sanat ve Tasarım Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/halkla-iliskiler-ve-reklamcilik" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753258354_Adsız tasarım (41).png" alt="Halkla İlişkiler ve Tanıtım">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Halkla İlişkiler ve Tanıtım</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/halkla-iliskiler-ve-tanitim" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753191033_Adsız tasarım (1).png" alt="Hava Lojistiği">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Hava Lojistiği</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/hava-lojistigi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753282013_Adsız tasarım (68).png" alt="Hemşirelik">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Sayısal</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Hemşirelik</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Sağlık Bilimleri Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/hemsirelik" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753282202_Adsız tasarım (69).png" alt="Hukuk">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Eşit Ağırlık</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Hukuk</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Hukuk Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/hukuk" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753191228_Adsız tasarım (2).png" alt="İç Mimarlık ve Çevre Tasarımı">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Eşit Ağırlık</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">İç Mimarlık ve Çevre Tasarımı</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Mimarlık Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/ic-mimarlik-ve-cevre-tasarimi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1754463051_1753191228_Adsız tasarım (2).png" alt="İç Mimarlık ve Çevre Tasarımı (İngilizce)">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Eşit Ağırlık</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">İç Mimarlık ve Çevre Tasarımı (İngilizce)</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Mimarlık Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        İngilizce                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/ic-mimarlik-ve-cevre-tasarimi-ingilizce" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753190342_Adsız tasarım.png" alt="İklimlendirme ve Soğutma Teknolojisi">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">İklimlendirme ve Soğutma Teknolojisi</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/iklimlendirme-ve-sogutma-teknolojisi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753191489_Adsız tasarım (3).png" alt="İngiliz Dili ve Edebiyatı">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Dil</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">İngiliz Dili ve Edebiyatı</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Fen-Edebiyat Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        İngilizce                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/ingiliz-dili-ve-edebiyati" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753191580_Adsız tasarım (4).png" alt="İngilizce Öğretmenliği">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Dil</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">İngilizce Öğretmenliği</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Eğitim Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        İngilizce                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/ingilizce-ogretmenligi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753191699_Adsız tasarım (5).png" alt="İnşaat Mühendisliği">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Sayısal</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">İnşaat Mühendisliği</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Mühendislik Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        İngilizce                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/insaat-muhendisligi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753273110_Adsız tasarım (56).png" alt="İnşaat Teknolojisi">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">İnşaat Teknolojisi</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/insaat-teknolojisi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753191783_Adsız tasarım (6).png" alt="İnsansız Hava Aracı Teknolojisi ve Operatörlüğü">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">İnsansız Hava Aracı Teknolojisi ve Operatörlüğü</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/insansiz-hava-araci-teknolojisi-ve-operatorlugu" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753256544_Adsız tasarım (26).png" alt="İşletme ">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Eşit Ağırlık</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">İşletme </h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        İktisadi ve İdari Bilimler Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/isletme" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1754463294_1753256544_Adsız tasarım (26).png" alt="İşletme (İngilizce)">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Eşit Ağırlık</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">İşletme (İngilizce)</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        İktisadi ve İdari Bilimler Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        İngilizce                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/isletme-ingilizce" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753257869_Adsız tasarım (38).png" alt="İşletme Yönetimi">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">İşletme Yönetimi</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/isletme-yonetimi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753191857_Adsız tasarım (7).png" alt="Lojistik">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Lojistik</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/lojistik" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753191929_Adsız tasarım (8).png" alt="Mahkeme Büro Hizmetleri">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Mahkeme Büro Hizmetleri</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/mahkeme-buro-hizmetleri" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753256703_Adsız tasarım (27).png" alt="Matematik ve Bilgisayar Bilimleri">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Sayısal</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Matematik ve Bilgisayar Bilimleri</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Fen-Edebiyat Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/matematik-ve-bilgisayar-bilimleri" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753192104_Adsız tasarım (9).png" alt="Mimarlık">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Sayısal</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Mimarlık</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Mimarlık Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        İngilizce                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/mimarlik" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753192259_Adsız tasarım (10).png" alt="Moda Tasarımı">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Moda Tasarımı</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/moda-tasarimi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753258391_Adsız tasarım (40).png" alt="Moleküler Biyoloji ve Genetik">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Sayısal</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Moleküler Biyoloji ve Genetik</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Fen-Edebiyat Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/molekuler-biyoloji-ve-genetik" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753274235_Adsız tasarım (58).png" alt="Okul Öncesi Öğretmenliği">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Sözel</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Okul Öncesi Öğretmenliği</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Eğitim Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/okul-oncesi-ogretmenligi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753258677_Adsız tasarım (42).png" alt="Optisyenlik">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Optisyenlik</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/optisyenlik" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753192810_Adsız tasarım (13).png" alt="Özel Eğitim Öğretmenliği">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Sözel</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Özel Eğitim Öğretmenliği</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Eğitim Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/ozel-egitim-ogretmenligi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753193033_Adsız tasarım (14).png" alt="Psikoloji">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Eşit Ağırlık</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Psikoloji</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Fen-Edebiyat Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/psikoloji" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753193160_Adsız tasarım (15).png" alt="Radyo, Televizyon ve Sinema">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Sözel</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Radyo, Televizyon ve Sinema</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Sanat ve Tasarım Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/radyo-televizyon-ve-sinema" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753259798_Adsız tasarım (48).png" alt="Sivil Hava Ulaştırma İşletmeciliği">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Sivil Hava Ulaştırma İşletmeciliği</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/sivil-hava-ulastirma-isletmeciligi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753193515_Adsız tasarım (17).png" alt="Sivil Havacılık Kabin Hizmetleri">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Sivil Havacılık Kabin Hizmetleri</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/sivil-havacilik-kabin-hizmetleri" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753274408_Adsız tasarım (59).png" alt="Siyaset Bilimi ve Uluslararası İlişkiler">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Eşit Ağırlık</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Siyaset Bilimi ve Uluslararası İlişkiler</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        İktisadi ve İdari Bilimler Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        İngilizce                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/siyaset-bilimi-ve-uluslararasi-iliskiler" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753273676_Adsız tasarım (57).png" alt="Tıbbi Dokümantasyon ve Sekreterlik">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Tıbbi Dokümantasyon ve Sekreterlik</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/tibbi-dokumantasyon-ve-sekreterlik" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753274897_Adsız tasarım (60).png" alt="Turizm ve Otel İşletmeciliği">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Turizm ve Otel İşletmeciliği</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/turizm-ve-otel-isletmeciligi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753194179_Adsız tasarım (21).png" alt="Uçak Teknolojisi">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Uçak Teknolojisi</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/ucak-teknolojisi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753194376_Adsız tasarım (22).png" alt="Uçuş Harekat Yöneticiliği">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Uçuş Harekat Yöneticiliği</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/ucus-harekat-yoneticiligi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753276177_Adsız tasarım (64).png" alt="Uluslararası Ticaret ve Finansman">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Eşit Ağırlık</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Uluslararası Ticaret ve Finansman</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        İktisadi ve İdari Bilimler Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/uluslararasi-ticaret-ve-finansman" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1754463376_1753276177_Adsız tasarım (64).png" alt="Uluslararası Ticaret ve Finansman (İngilizce)">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Eşit Ağırlık</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Uluslararası Ticaret ve Finansman (İngilizce)</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        İktisadi ve İdari Bilimler Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        İngilizce                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/uluslararasi-ticaret-ve-finansman-ingilizce" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753259372_Adsız tasarım (45).png" alt="Yazılım Mühendisliği">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Sayısal</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Yazılım Mühendisliği</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Mühendislik Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        İngilizce                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/yazilim-muhendisligi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753194709_Adsız tasarım (24).png" alt="Yeni Medya ve İletişim">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Sözel</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Yeni Medya ve İletişim</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Sanat ve Tasarım Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/yeni-medya-ve-iletisim" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753194879_Adsız tasarım (25).png" alt="Yenilenebilir Enerji Teknikerliği">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">TYT</span>
+                                    <span class="badge bg-secondary">Ön Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Yenilenebilir Enerji Teknikerliği</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        Meslek Yüksekokulu                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        Türkçe                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/yenilenebilir-enerji-teknikerligi" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="course-card">
+                            <div class="course-image">
+                                                                    <img src="uploads/courses/1753277031_Adsız tasarım (67).png" alt="Yönetim Bilişim Sistemleri">
+                                                               
+                            </div>
+                            
+                            <div class="course-content">
+                                <div class="course-category">
+                                    <span class="badge bg-primary">Eşit Ağırlık</span>
+                                    <span class="badge bg-secondary">Lisans</span>
+                                </div>
+                                
+                                <h3 class="course-title">Yönetim Bilişim Sistemleri</h3>
+                                
+                             
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-university"></i>
+                                        İktisadi ve İdari Bilimler Fakültesi                                    </span>
+                                </div>
+                                
+                                <div class="course-meta">
+                                    <span>
+                                        <i class="fas fa-language"></i>
+                                        İngilizce                                    </span>
+                                </div>
+                          
+                                
+                                <a href="bolum/yonetim-bilisim-sistemleri" class="btn btn-primary w-100">
+                                    <i class="fas fa-info-circle"></i> Detayları Görüntüle
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                            </div>
+            </div>
+
+    <footer class="footer-area">
+    <div class="footer-main">
+        <div class="container">
+            <div class="row">
+                <!-- Logo ve Sosyal Medya -->
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <div class="footer-logo">
+                        <img src="/uploads/branding/footer-1782992466.png" alt="İstanbul Kültür Üniversitesi">
+                        
+                        
+                        
+                   
+                    </div>
+                    <p class="footer-desc">İstanbul Kültür Üniversitesi Aday Web Sitesi</p>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/IKUEDU/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://x.com/ikuedu" target="_blank"><i class="fab fa-x"></i></a>
+                        <a href="https://www.instagram.com/ikuedu" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://tr.linkedin.com/company/ikuedu" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.youtube.com/channel/UClbpNucwPDbPWGJdBQpniww" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                     
+                </div>
+
+                <!-- Hızlı Linkler -->
+                <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+                    <h4 class="footer-title">Hızlı Linkler</h4>
+                    <ul class="footer-links">
+                                                                                    <li><a href="https://aday.iku.edu.tr/iletisim">Bize Ulaşın</a></li>
+                                                            <li><a href="https://www.iku.edu.tr/unical">Duyurular</a></li>
+                                                            <li><a href="https://we-accept.com">WeAccept</a></li>
+                                                                        </ul>
+                </div>
+
+                <!-- Bilgi ve Belgeler -->
+                <div class="col-lg-3 col-md-4 mb-4 mb-md-0">
+                    <h4 class="footer-title">Bilgi ve Belgeler</h4>
+                    <ul class="footer-links">
+                                                                                    <li><a href="https://www.iku.edu.tr/tr/kvkk">KVKK Aydınlatma Metni</a></li>
+                                                            <li><a href="https://www.iku.edu.tr/tr/gizlilik-politikasi">Politikalarımız</a></li>
+                                                                        </ul>
+                </div>
+
+                <!-- İletişim -->
+                <div class="col-lg-3 col-md-4">
+                    <h4 class="footer-title">İletişim</h4>
+                    <ul class="footer-contact">
+                    <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:(0212) 498 41 41">(0212) 498 41 41</a>
+                            
+                             
+                        </li>
+
+                      
+
+                      
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:kultur@iku.edu.tr">kultur@iku.edu.tr</a>
+                        </li>
+                       
+
+                        <li>
+                        
+                            <span>E5 Karayolu Üzeri Ataköy Yerleşkesi, Ataköy 7-8-9-10. Kısım, 34158 Bakırköy, Türkiye</span>
+                        </li>
+                       
+                       
+
+                       
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="copyright">İstanbul Kültür Üniversitesi. © 2026. Tüm hakları saklıdır.</p>
+                    <!-- WhatsApp Link with Conversion Tracking -->
+                    <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item">
+                        <div class="icon-bar-b" onclick="handleWhatsAppClick(event);">
+                            <a class="whatsapp" href="https://api.whatsapp.com/send?phone=902124984141" target="_blank" rel="noopener">
+                                <i class="fab fa-whatsapp"></i> <font size="3px">WhatsApp</font>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <ul class="footer-bottom-links">
+                        <li><a href="https://aday.iku.edu.tr/gizlilik-politikasi">Gizlilik Politikası</a></li>
+                        <li><a href="https://aday.iku.edu.tr/bize-ulasin">Bize Ulaşın</a></li>
+                        <li><a href="https://aday.iku.edu.tr/site-kullanim-kosullari">Kullanım Şartları</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Çerez Onay Metni -->
+<div class="cookie-consent">
+    <div class="cookie-consent-text">
+        Siteyi ziyaretiniz sırasında paylaşacağınız kişisel verileriniz, 6698 sayılı Kişisel Verileri Koruma Kanunu kapsamında işlenmektedir. 
+        <a target="_blank" href="#">Çerez Politikamızı</a> ve 
+        <a target="_blank" href="#">KVKK Aydınlatma Metnimizi</a> okuyabilirsiniz.
+    </div>
+    <button class="cookie-consent-button" id="acceptCookies">Kabul Et</button>
+</div>
+
+<!-- Cookie Consent JavaScript -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const cookieConsent = document.querySelector('.cookie-consent');
+    const acceptButton = document.querySelector('#acceptCookies');
+    
+    // Check if user has already accepted
+    if (!localStorage.getItem('cookieConsent')) {
+        setTimeout(() => {
+            cookieConsent.classList.add('show');
+        }, 1000);
+    }
+    
+    acceptButton.addEventListener('click', function() {
+        localStorage.setItem('cookieConsent', 'true');
+        cookieConsent.classList.remove('show');
+        setTimeout(() => {
+            cookieConsent.style.display = 'none';
+        }, 300);
+    });
+});
+</script>
+        <!-- Footer Components CSS -->
+        <link rel="stylesheet" href="assets/css/footer-components.css">
+
+        <!-- WhatsApp Click Handler Script -->
+        <script>
+        function handleWhatsAppClick(event) {
+            console.log('WhatsApp button clicked');
+            
+            // Prevent event bubbling and default link behavior
+            event.preventDefault();
+            event.stopPropagation();
+            
+            // Conversion tracking
+            if (typeof gtag_report_conversion === 'function') {
+                console.log('Calling gtag_report_conversion');
+                gtag_report_conversion("https://api.whatsapp.com/send?phone=902124984141");
+            } else {
+                console.warn('gtag_report_conversion function not found');
+            }
+            
+            // Manual redirect as fallback
+            setTimeout(function() {
+                window.open("https://api.whatsapp.com/send?phone=902124984141", '_blank');
+            }, 100);
+            
+            return false;
+        }
+        </script>
+
+<script type="text/javascript">
+_linkedin_partner_id = "10574025";
+window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+</script>
+<script type="text/javascript">
+(function(l) {
+if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b])};
+window.lintrk.q=[]}
+var s = document.getElementsByTagName("script")[0];
+var b = document.createElement("script");
+b.type = "text/javascript";b.async = true;
+b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+s.parentNode.insertBefore(b, s);})(window.lintrk);
+</script>
+<noscript>
+<img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=10574025&fmt=gif" />
+</noscript>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script>
+        // Mobil Menü İşlevselliği
+        $(document).ready(function() {
+            console.log('Courses page loaded');
+            console.log('Mobile menu button found:', $('.mobile-menu-btn').length);
+            
+            // Mobil menü toggle
+            $('.mobile-menu-btn').on('click', function(e) {
+                e.preventDefault();
+                e.stopPropagation();
+                
+                console.log('Mobile menu button clicked');
+                
+                $(this).toggleClass('active');
+                $('.header-nav').toggleClass('show');
+                
+                // Body scroll kontrolü
+                if ($(this).hasClass('active')) {
+                    $('body').addClass('nav-open');
+                } else {
+                    $('body').removeClass('nav-open');
+                }
+            });
+            
+            // Dropdown menü toggle
+            $('.nav-item.dropdown .nav-link').on('click', function(e) {
+                if ($(window).width() <= 991) {
+                    e.preventDefault();
+                    $(this).next('.dropdown-menu').toggleClass('show');
+                }
+            });
+            
+            // Dışarı tıklayınca menüyü kapat
+            $(document).on('click', function(e) {
+                if (!$(e.target).closest('.header-nav, .mobile-menu-btn').length) {
+                    $('.mobile-menu-btn').removeClass('active');
+                    $('.header-nav').removeClass('show');
+                    $('body').removeClass('nav-open');
+                }
+            });
+            
+            // Pencere boyutu değiştiğinde
+            $(window).on('resize', function() {
+                if ($(window).width() > 991) {
+                    $('.mobile-menu-btn').removeClass('active');
+                    $('.header-nav').removeClass('show');
+                    $('body').removeClass('nav-open');
+                }
+            });
+            
+            // ESC tuşu ile menüyü kapat
+            $(document).on('keydown', function(e) {
+                if (e.keyCode === 27) { // ESC tuşu
+                    $('.mobile-menu-btn').removeClass('active');
+                    $('.header-nav').removeClass('show');
+                    $('body').removeClass('nav-open');
+                }
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html> 

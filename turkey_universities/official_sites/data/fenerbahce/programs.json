@@ -1,0 +1,1786 @@
+{
+  "university": {
+    "name": "Fenerbahçe University",
+    "city": "Istanbul",
+    "website": "https://www.fbu.edu.tr",
+    "international_office": "https://international.fbu.edu.tr/?hl=en"
+  },
+  "scraped_at": "2026-10-24T21:59:47+03:00",
+  "sources": [
+    "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en"
+  ],
+  "notes": {
+    "page_title": "Tuition Fees for International Students",
+    "other_fees": [
+      [
+        "DEPOSIT PAYMENT CONDITIONS | DEPOSIT PAYMENT CONDITIONS",
+        "General Condition | 1000 USD",
+        "For Pharmacy Programs | 2000 USD",
+        "For Sudanese, Somali, South Sudanese students full payment is requested in order to get visa. | For Sudanese, Somali, South Sudanese students full payment is requested in order to get visa."
+      ],
+      [
+        "TÖMER TURKISH COURSE | 650 USD / Per Semester"
+      ],
+      [
+        "ENGLISH PREPARATION SCHOOL | ENGLISH PREPARATION SCHOOL | ENGLISH PREPARATION SCHOOL",
+        "For Associate and Bachelor's Degrees | The same fee yearly of the program",
+        "For Master and Doctorate Programs | 2000 USD / Per Semester"
+      ]
+    ]
+  },
+  "count": 73,
+  "programs": [
+    {
+      "name": "Business Administration",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Economics, Administrative and Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 10000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Business Administration (ENG)"
+      },
+      "id": "f2223f251c68"
+    },
+    {
+      "name": "Economics and Finance",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Economics, Administrative and Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 10000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Economics and Finance (EN)"
+      },
+      "id": "c5c485582916"
+    },
+    {
+      "name": "English Language and Literature",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Economics, Administrative and Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 10000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "English Language and Literature (EN)"
+      },
+      "id": "74a21cad6e4e"
+    },
+    {
+      "name": "Management Information Systems",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Economics, Administrative and Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 10000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Management Information Systems (EN)"
+      },
+      "id": "90ca741e5cfd"
+    },
+    {
+      "name": "Management Information Systems",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Economics, Administrative and Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 8000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Management Information Systems (TR)"
+      },
+      "id": "b507a528feea"
+    },
+    {
+      "name": "Political Science and International Relations",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Economics, Administrative and Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 10000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Political Science and International Relations (EN)"
+      },
+      "id": "e3a94801ddf4"
+    },
+    {
+      "name": "Psychology",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Economics, Administrative and Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 10000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Psychology (EN)"
+      },
+      "id": "9f36987f6306"
+    },
+    {
+      "name": "Psychology",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Economics, Administrative and Social Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 8000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Psychology (TR)"
+      },
+      "id": "d69494b22f9f"
+    },
+    {
+      "name": "Computer Engineering",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Engineering and Natural Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 10000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Computer Engineering (ENG)"
+      },
+      "id": "df3b475eedf7"
+    },
+    {
+      "name": "Software Engineering",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Engineering and Natural Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 10000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Software Engineering (ENG)"
+      },
+      "id": "209002a96a8b"
+    },
+    {
+      "name": "Electrical-Electronics Engineering",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Engineering and Natural Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 10000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Electrical-Electronics Engineering (ENG)"
+      },
+      "id": "e33b38f5d6a2"
+    },
+    {
+      "name": "Industrial Engineering",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Engineering and Natural Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 10000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Industrial Engineering (ENG)"
+      },
+      "id": "430eca9db890"
+    },
+    {
+      "name": "Data Science and Analytics",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Engineering and Natural Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 8000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Data Science and Analytics (TR)"
+      },
+      "id": "889d9113dfc5"
+    },
+    {
+      "name": "Interior Architecture and Environmental Design",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Architecture and Design",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 10000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Interior Architecture and Environmental Design (ENG)"
+      },
+      "id": "9213c39f8965"
+    },
+    {
+      "name": "Interior Architecture and Environmental Design",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Architecture and Design",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 8000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Interior Architecture and Environmental Design (TR)"
+      },
+      "id": "600754556542"
+    },
+    {
+      "name": "Architecture",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Architecture and Design",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 8000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Architecture (TR)"
+      },
+      "id": "9c036e9b9b58"
+    },
+    {
+      "name": "Industrial Design",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Architecture and Design",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 8000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Industrial Design (TR)"
+      },
+      "id": "86006a8b2314"
+    },
+    {
+      "name": "New Media and Communication",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Communications",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 8000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "New Media and Communication (TR)"
+      },
+      "id": "b6d9264c644c"
+    },
+    {
+      "name": "Public Relations and Advertising",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Communications",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 8000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Public Relations and Advertising (TR)"
+      },
+      "id": "ed09e26fb3ee"
+    },
+    {
+      "name": "Radio, Television and Cinema",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Communications",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 8000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Radio, Television and Cinema (TR)"
+      },
+      "id": "1fc9826851ca"
+    },
+    {
+      "name": "Ergotherapy",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 8000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Ergotherapy (TR)"
+      },
+      "id": "e5a1bd5c0bfb"
+    },
+    {
+      "name": "Nursing",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 8000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Nursing (TR)"
+      },
+      "id": "f44ae5233492"
+    },
+    {
+      "name": "Nursing",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 10000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Nursing (ENG)"
+      },
+      "id": "7b00b5d1d393"
+    },
+    {
+      "name": "Nutrition and Dietetics",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 8000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Nutrition and Dietetics (TR)"
+      },
+      "id": "2ea3b28e5445"
+    },
+    {
+      "name": "Midwifery",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 8000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Midwifery (TR)"
+      },
+      "id": "e90ad743e2aa"
+    },
+    {
+      "name": "Physiotherapy and Rehabilitation",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 10000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Physiotherapy and Rehabilitation (ENG)"
+      },
+      "id": "a1c797be4139"
+    },
+    {
+      "name": "Physiotherapy and Rehabilitation",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 8000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Physiotherapy and Rehabilitation (TR)"
+      },
+      "id": "6bbf62025339"
+    },
+    {
+      "name": "Speech and Language Therapy",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 10000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Speech and Language Therapy (ENG)"
+      },
+      "id": "9405e51c6cec"
+    },
+    {
+      "name": "Speech and Language Therapy",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Health Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 8000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Speech and Language Therapy (TR)"
+      },
+      "id": "a1c42b3e4864"
+    },
+    {
+      "name": "Pharmacy",
+      "degree": "Bachelor",
+      "language": "English",
+      "faculty": "Faculty of Pharmacy",
+      "duration": 5,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 20000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Pharmacy (EN)"
+      },
+      "id": "fece45cb3806"
+    },
+    {
+      "name": "Pharmacy",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Pharmacy",
+      "duration": 5,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 16000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Pharmacy (TR)"
+      },
+      "id": "f7a03a3e0bf5"
+    },
+    {
+      "name": "Exercise and Sport Sciences",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Sport Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 8000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Exercise and Sport Sciences (TR)"
+      },
+      "id": "c872e05d8067"
+    },
+    {
+      "name": "Physical Education and Sports Teaching",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Sport Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 8000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Physical Education and Sports Teaching (TR)"
+      },
+      "id": "cd9405e2031d"
+    },
+    {
+      "name": "Sports Coaching",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Sport Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 8000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Sports Coaching (TR)"
+      },
+      "id": "2de381ffff21"
+    },
+    {
+      "name": "Sports Management",
+      "degree": "Bachelor",
+      "language": "Turkish",
+      "faculty": "Faculty of Sport Sciences",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 8000,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Sports Management (TR)"
+      },
+      "id": "8753dcaf046e"
+    },
+    {
+      "name": "Anesthesia",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "School of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Anesthesia (TR)"
+      },
+      "id": "59587b701ec5"
+    },
+    {
+      "name": "Dental Prosthetics Technology",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "School of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Dental Prosthetics Technology (TR)"
+      },
+      "id": "647159db81a4"
+    },
+    {
+      "name": "Dialysis",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "School of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Dialysis (TR)"
+      },
+      "id": "da7caef2ef08"
+    },
+    {
+      "name": "First and Emergency Aid",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "School of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "First and Emergency Aid (TR)"
+      },
+      "id": "c0a179e57525"
+    },
+    {
+      "name": "Medical Imaging Techniques",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "School of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Medical Imaging Techniques (TR)"
+      },
+      "id": "a0909a357da4"
+    },
+    {
+      "name": "Medical Laboratory Techniques",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "School of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Medical Laboratory Techniques (TR)"
+      },
+      "id": "9c8f4beadf6d"
+    },
+    {
+      "name": "Operating Room Services",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "School of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Operating Room Services (TR)"
+      },
+      "id": "e10fe271f100"
+    },
+    {
+      "name": "Oral and Dental Health",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "School of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Oral and Dental Health (TR)"
+      },
+      "id": "72427a961393"
+    },
+    {
+      "name": "Orthopedic Prosthetics and Orthotics",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "School of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Orthopedic Prosthetics and Orthotics (TR)"
+      },
+      "id": "455899f11e7c"
+    },
+    {
+      "name": "Pathology Laboratory Techniques",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "School of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Pathology Laboratory Techniques (TR)"
+      },
+      "id": "e453cf028dc0"
+    },
+    {
+      "name": "Pharmacy Services",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "School of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Pharmacy Services (TR)"
+      },
+      "id": "bbb6b0e4dc56"
+    },
+    {
+      "name": "Physiotherapy",
+      "degree": "Associate",
+      "language": "English",
+      "faculty": "School of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Physiotherapy (ENG)"
+      },
+      "id": "1c3fb056b3ab"
+    },
+    {
+      "name": "Physiotherapy",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "School of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Physiotherapy (TR)"
+      },
+      "id": "5d277191db3a"
+    },
+    {
+      "name": "Radiation Therapy",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "School of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Radiation Therapy (TR)"
+      },
+      "id": "1a95101d9bb5"
+    },
+    {
+      "name": "Medical Data Processing Technician",
+      "degree": "Associate",
+      "language": "Turkish",
+      "faculty": "School of Health Services",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": 4800,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": null,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Medical Data Processing Technician (TR)"
+      },
+      "id": "4bc8e94641f6"
+    },
+    {
+      "name": "Business Administration (MBA)",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Graduate Institute",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 8000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Business Administration (MBA) (ENG) (with thesis)"
+      },
+      "id": "8629fb56357b"
+    },
+    {
+      "name": "Business Administration (MBA)",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Graduate Institute",
+      "duration": 1.5,
+      "duration_unit": "years",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 6000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Business Administration (MBA) (ENG) (without thesis)"
+      },
+      "id": "34b1477a7d2a"
+    },
+    {
+      "name": "Business Administration (MBA)",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Institute",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 8000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Business Administration (MBA) (TR) (with thesis)"
+      },
+      "id": "cfc1537dcdac"
+    },
+    {
+      "name": "Business Administration (MBA)",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Institute",
+      "duration": 1.5,
+      "duration_unit": "years",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 6000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Business Administration (MBA) (TR) (without thesis)"
+      },
+      "id": "f15c03e66d22"
+    },
+    {
+      "name": "Political Science and International Relations",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Graduate Institute",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 8000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Political Science and International Relations (With Thesis) (EN)"
+      },
+      "id": "2dd2ee9bdd85"
+    },
+    {
+      "name": "Political Science and International Relations",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Graduate Institute",
+      "duration": 1.5,
+      "duration_unit": "years",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 6000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Political Science and International Relations (Without Thesis) (EN)"
+      },
+      "id": "93ec9dbeb653"
+    },
+    {
+      "name": "Sports Sciences",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Institute",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 8000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Sports Sciences (TR) (with thesis)"
+      },
+      "id": "20627c5b7c27"
+    },
+    {
+      "name": "Sports Sciences",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Institute",
+      "duration": 1.5,
+      "duration_unit": "years",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 6000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Sports Sciences (TR) (without thesis)"
+      },
+      "id": "5d9855e2ba98"
+    },
+    {
+      "name": "Clinical Pharmacy",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Institute",
+      "duration": 1.5,
+      "duration_unit": "years",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 6000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Clinical Pharmacy (TR) (without thesis)"
+      },
+      "id": "8a4a0b2c6c67"
+    },
+    {
+      "name": "Internal Diseases Nursing",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Institute",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 8000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Internal Diseases Nursing (TR) (with thesis)"
+      },
+      "id": "0f0511f34c88"
+    },
+    {
+      "name": "Organizational Behavior",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Institute",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 8000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Organizational Behavior (TR) (with thesis)"
+      },
+      "id": "fca749b3dd56"
+    },
+    {
+      "name": "Organizational Behavior",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Institute",
+      "duration": 1.5,
+      "duration_unit": "years",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 6000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Organizational Behavior (TR) (without thesis)"
+      },
+      "id": "484a5c03ec2b"
+    },
+    {
+      "name": "Computer Engineering",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Institute",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 8000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Computer Engineering (TR) (with thesis)"
+      },
+      "id": "df9a1a7a6d0c"
+    },
+    {
+      "name": "Computer Engineering",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Graduate Institute",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 8000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Computer Engineering (ENG) (with thesis)"
+      },
+      "id": "13c428cdc304"
+    },
+    {
+      "name": "Physiotherapy and Rehabilitation",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Institute",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 8000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Physiotherapy and Rehabilitation (TR) (with thesis)"
+      },
+      "id": "b88538b1b326"
+    },
+    {
+      "name": "Engineering Management",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Graduate Institute",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 10000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Engineering Management (ENG) (with thesis)"
+      },
+      "id": "4cff0431ae8d"
+    },
+    {
+      "name": "Engineering Management",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Graduate Institute",
+      "duration": 1.5,
+      "duration_unit": "years",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 6000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Engineering Management (ENG) (without thesis)"
+      },
+      "id": "facbdb502d60"
+    },
+    {
+      "name": "Exercise and Sport Psychology",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Institute",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 8000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Exercise and Sport Psychology (TR) (with thesis)"
+      },
+      "id": "194f66b2c33f"
+    },
+    {
+      "name": "Applied Data Science",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Institute",
+      "duration": 1.5,
+      "duration_unit": "years",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 6000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Applied Data Science (TR) (without thesis)"
+      },
+      "id": "874f472268ac"
+    },
+    {
+      "name": "Applied Data Science",
+      "degree": "Master",
+      "language": "English",
+      "faculty": "Graduate Institute",
+      "duration": 1.5,
+      "duration_unit": "years",
+      "thesis": false,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 6000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Applied Data Science (ENG) (without thesis)"
+      },
+      "id": "c9545bf7bf03"
+    },
+    {
+      "name": "Media and Communication",
+      "degree": "Master",
+      "language": "Turkish",
+      "faculty": "Graduate Institute",
+      "duration": 2,
+      "duration_unit": "years",
+      "thesis": true,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 8000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Media and Communication (TR) (with thesis)"
+      },
+      "id": "f6cb27bb8d0d"
+    },
+    {
+      "name": "Business Administration",
+      "degree": "PhD",
+      "language": "Turkish",
+      "faculty": "Graduate Institute",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 15000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Business Administration (TR) (PhD)"
+      },
+      "id": "da33b2237bbb"
+    },
+    {
+      "name": "Sports Sciences",
+      "degree": "PhD",
+      "language": "Turkish",
+      "faculty": "Graduate Institute",
+      "duration": 4,
+      "duration_unit": "years",
+      "thesis": null,
+      "fees": {
+        "currency": "USD",
+        "per_year": null,
+        "per_year_advance_payment": null,
+        "per_term": null,
+        "whole_program": 15000,
+        "whole_program_advance_payment": null,
+        "notes": "standard (list) fee"
+      },
+      "audience": "international",
+      "source_url": "https://international.fbu.edu.tr/bilgi/28/tuition-fees-for-international-students?hl=en",
+      "extra": {
+        "original_name": "Sports Sciences (TR) (PhD)"
+      },
+      "id": "34b8c292c8f7"
+    }
+  ]
+}

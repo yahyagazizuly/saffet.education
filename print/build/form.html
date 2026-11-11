@@ -1,0 +1,45 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>Анкета</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=block" rel="stylesheet">
+<style>
+@page { size: A4; margin: 0; }
+:root { --brand: #0a79c2; --soft: #eaf6fe; --ink: #0b1630; --muted: #5d6470; --line: #b9c3d3; --sun: #ff9e1b; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 210mm; height: 297mm; overflow: hidden; background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: "Inter", sans-serif; color: var(--ink); }
+.page { width: 210mm; height: 297mm; padding: 13mm 15mm 11mm; display: flex; flex-direction: column; position: relative; overflow: hidden; }
+.band { position: absolute; left: 0; top: 0; right: 0; height: 4mm; background: var(--brand); }
+.band::after { content: ""; position: absolute; right: 0; top: 0; width: 45mm; height: 4mm; background: var(--sun); }
+header { display: flex; justify-content: space-between; align-items: center; padding-top: 3mm; }
+header img { height: 17mm; }
+.meta { text-align: right; font-size: 9.5pt; color: var(--muted); line-height: 1.9; }
+.meta b { display: inline-block; width: 32mm; border-bottom: .3mm solid var(--line); }
+.title { margin-top: 6mm; padding: 6mm 7mm; background: var(--soft); border-radius: 4mm; }
+h1 { font: 800 21pt/1.15 "Manrope"; letter-spacing: -.01em; }
+.title p { margin-top: 1.5mm; font-size: 10.5pt; color: var(--muted); }
+section { margin-top: 6mm; } section:last-of-type { margin-bottom: 7mm; }
+h2 { display: flex; align-items: center; gap: 3mm; font: 700 12.5pt "Manrope"; margin-bottom: 3.5mm; }
+h2 .n { display: grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--brand); color: #fff; font-size: 10pt; }
+h2 small { font: 400 9pt "Inter"; color: var(--muted); margin-left: 1mm; }
+.opts { display: grid; gap: 3.2mm 6mm; padding-left: 10mm; font-size: 11pt; }
+.c2 { grid-template-columns: 1fr 1fr; } .c4 { grid-template-columns: repeat(4, auto); justify-content: start; gap: 3mm 9mm; }
+label { display: flex; align-items: center; gap: 3mm; }
+.box { flex: none; width: 5.2mm; height: 5.2mm; border: .45mm solid var(--ink); border-radius: 1.2mm; }
+.write { margin-left: 10mm; height: 11mm; border-bottom: .4mm solid var(--line); display: flex; align-items: flex-end; padding-bottom: 1.5mm; color: var(--muted); font-size: 12pt; }
+.other { grid-column: 1 / -1; }
+.other span { flex: 1; height: 6mm; border-bottom: .4mm solid var(--line); }
+footer { margin-top: auto; display: flex; align-items: center; gap: 6mm; padding: 5mm 6mm; border: .35mm dashed var(--line); border-radius: 4mm; }
+footer img { width: 24mm; height: 24mm; }
+footer .t { flex: 1; font-size: 10pt; color: var(--muted); line-height: 1.5; }
+footer .t b { display: block; font: 700 12pt "Manrope"; color: var(--ink); margin-bottom: .8mm; }
+footer .ph { text-align: right; font: 800 13pt "Manrope"; white-space: nowrap; }
+footer .ph small { display: block; font: 500 8.5pt "Inter"; color: var(--muted); }
+</style></head><body><div class="page"><div class="band"></div>
+<header><img src="logo.png" alt="Saffet Education"><div class="meta">Дата: <b></b><br>Город: <b></b></div></header>
+<div class="title"><h1>Анкета на поступление в Турцию</h1><p>Заполните анкету — консультант свяжется с вами и бесплатно подберёт программу.</p></div>
+<section><h2><span class="n">1</span>Кто вы?</h2><div class="opts c4"><label><i class="box"></i>Родитель</label><label><i class="box"></i>Будущий студент</label></div></section>
+<section><h2><span class="n">2</span>ФИО</h2><div class="write"></div></section>
+<section><h2><span class="n">3</span>Номер телефона <small>(желательно с WhatsApp)</small></h2><div class="write">+</div></section>
+<section><h2><span class="n">4</span>Специальность <small>(можно отметить несколько)</small></h2><div class="opts c2"><label><i class="box"></i>Медицина и здоровье</label><label><i class="box"></i>Инженерия</label><label><i class="box"></i>IT и программирование</label><label><i class="box"></i>Искусство и дизайн</label><label><i class="box"></i>Бизнес и менеджмент</label><label><i class="box"></i>Естественные науки</label><label><i class="box"></i>Социальные науки</label><label><i class="box"></i>Архитектура</label><label><i class="box"></i>Право</label><label><i class="box"></i>Педагогика</label><label><i class="box"></i>Языки и литература</label><label><i class="box"></i>Гуманитарные науки</label><label><i class="box"></i>Аграрные науки и экология</label><label><i class="box"></i>Спорт</label><label class="other"><i class="box"></i>Другое:<span></span></label></div></section>
+<section><h2><span class="n">5</span>Годовой бюджет</h2><div class="opts c4"><label><i class="box"></i>До $3 000</label><label><i class="box"></i>$3 000 – 5 000</label><label><i class="box"></i>$5 000 – 10 000</label><label><i class="box"></i>Более $10 000</label></div></section>
+<footer><img src="qr-form.svg" alt="QR"><div class="t"><b>Удобнее заполнить онлайн?</b>Отсканируйте QR-код камерой телефона — анкета откроется на сайте.</div><div class="ph">+90 541 747 34 33<small>WhatsApp · звонок</small></div></footer>
+</div></body></html>
