@@ -7,10 +7,8 @@ OUT = os.path.join(BASE, "universities_turkey.md")
 
 DEGREE_ORDER = ["Associate Degree", "Bachelor's Degree", "Master's Degree", "PhD / Doctorate",
                 "Foundation", "Language Course"]
-DEGREE_RU = {"Associate Degree": "Ассоциированная степень (2 года)", "Bachelor's Degree": "Бакалавриат",
-             "Master's Degree": "Магистратура", "PhD / Doctorate": "Докторантура (PhD)",
-             "Foundation": "Foundation", "Language Course": "Языковые курсы"}
-TYPE_RU = {"Private": "частный", "Public": "государственный", "Foundation": "фонд"}
+DEGREE_LABEL = {"Associate Degree": "Associate Degree (2 years)"}
+TYPE_LABEL = {"Private": "private", "Public": "public", "Foundation": "foundation"}
 SYM = {"USD": "$", "EUR": "€", "GBP": "£", "TRY": "₺"}
 
 
@@ -41,9 +39,9 @@ def price(p):
 def deadline(p):
     a = p["application"]
     if not a["accepting_applications"]:
-        return "закрыт"
+        return "closed"
     d = (a["deadline_at"] or "")[:10]
-    return f"открыт до {d}" if d else "открыт"
+    return f"open until {d}" if d else "open"
 
 
 cities = []
@@ -59,15 +57,15 @@ total_u = sum(len(u) for _, u in cities)
 total_p = sum(len(x["programs"]) for _, u in cities for x in u)
 L = []
 w = L.append
-w("# Университеты Турции и их программы")
+w("# Universities in Türkiye and their programmes")
 w("")
-w(f"Источник: [sitconnect.net](https://sitconnect.net) · городов: **{len(cities)}** · "
-  f"вузов: **{total_u}** · программ: **{total_p}**")
+w(f"Source: [sitconnect.net](https://sitconnect.net) · cities: **{len(cities)}** · "
+  f"universities: **{total_u}** · programmes: **{total_p}**")
 w("")
-w("Цены указаны за год обучения: зачёркнута полная цена, жирным — цена со скидкой SIT. "
-  "Нажмите на город, вуз или уровень обучения, чтобы раскрыть список.")
+w("Prices are per year of study: the full price is struck through, the SIT discounted price is in bold. "
+  "Click a city, university or degree level to expand it.")
 w("")
-w("| Город | Вузов | Программ | Сейчас принимают |")
+w("| City | Universities | Programmes | Accepting now |")
 w("|---|---:|---:|---:|")
 for city, unis in cities:
     ps = [p for u in unis for p in u["programs"]]
@@ -77,28 +75,28 @@ w("")
 for city, unis in cities:
     ps_city = sum(len(u["programs"]) for u in unis)
     w("<details>")
-    w(f"<summary><b>🏙️ {city}</b> — вузов: {len(unis)} · программ: {ps_city}</summary>")
+    w(f"<summary><b>🏙️ {city}</b> — universities: {len(unis)} · programmes: {ps_city}</summary>")
     w("")
     for u in sorted(unis, key=lambda u: u["name"]):
         progs = u["programs"]
         rng = u["stats"]["tuition_usd_per_year"]
-        rng_s = f" · ${rng['min']:,.0f}–${rng['max']:,.0f}/год".replace(",", " ") if rng else ""
+        rng_s = f" · ${rng['min']:,.0f}–${rng['max']:,.0f}/year".replace(",", " ") if rng else ""
         w("<blockquote><details>")
-        w(f"<summary><b>🎓 {u['name']}</b> — программ: {len(progs)}{rng_s}</summary>")
+        w(f"<summary><b>🎓 {u['name']}</b> — programmes: {len(progs)}{rng_s}</summary>")
         w("")
         facts = []
-        if u.get("type"): facts.append(f"Тип: {TYPE_RU.get(u['type'], u['type'])}")
-        if u.get("founded"): facts.append(f"Основан: {u['founded']}")
-        if u.get("students"): facts.append(f"Студентов: {fmt(u['students'])}")
-        if u.get("international_students"): facts.append(f"Иностранцев: {fmt(u['international_students'])}")
+        if u.get("type"): facts.append(f"Type: {TYPE_LABEL.get(u['type'], u['type'])}")
+        if u.get("founded"): facts.append(f"Founded: {u['founded']}")
+        if u.get("students"): facts.append(f"Students: {fmt(u['students'])}")
+        if u.get("international_students"): facts.append(f"International students: {fmt(u['international_students'])}")
         if facts: w("**" + " · ".join(facts) + "**")
         w("")
-        if u.get("ranking"): w(f"- Рейтинг: {u['ranking']}")
-        if u.get("living_cost_estimate"): w(f"- Проживание в городе: {u['living_cost_estimate']}")
+        if u.get("ranking"): w(f"- Ranking: {u['ranking']}")
+        if u.get("living_cost_estimate"): w(f"- Living costs in the city: {u['living_cost_estimate']}")
         langs = ", ".join(f"{k}: {v}" for k, v in u["stats"]["by_language"].items())
-        if langs: w(f"- Языки обучения: {langs}")
-        links = [f"[страница на SIT Connect]({u['url']})"]
-        if u.get("website"): links.append(f"[официальный сайт]({u['website']})")
+        if langs: w(f"- Languages of instruction: {langs}")
+        links = [f"[SIT Connect page]({u['url']})"]
+        if u.get("website"): links.append(f"[official website]({u['website']})")
         w("- " + " · ".join(links))
         if u.get("description"): w(f"\n> {u['description']}")
         w("")
@@ -108,9 +106,9 @@ for city, unis in cities:
         for deg in sorted(by_deg, key=lambda d: DEGREE_ORDER.index(d) if d in DEGREE_ORDER else 99):
             items = sorted(by_deg[deg], key=lambda p: (p["name"] or "", p["language"] or ""))
             w("<details>")
-            w(f"<summary>{DEGREE_RU.get(deg, deg)} — {len(items)}</summary>")
+            w(f"<summary>{DEGREE_LABEL.get(deg, deg)} — {len(items)}</summary>")
             w("")
-            w("| Программа | Язык | Лет | Цена в год | Приём |")
+            w("| Programme | Language | Years | Price per year | Admission |")
             w("|---|---|:-:|---|---|")
             for p in items:
                 w(f"| [{cell(p['name'])}]({p['url']}) | {cell(p['language'])} | {cell(p['duration_years'])} "

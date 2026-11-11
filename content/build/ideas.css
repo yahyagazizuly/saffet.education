@@ -1,9 +1,9 @@
-/* Обложка */
+/* Cover */
 .chips { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 5mm; margin-top: 4mm; }
 .chips div { display: flex; align-items: center; gap: 2.6mm; font: 700 11.5pt/1.2 "Manrope"; }
 .chips i { flex: none; display: grid; place-items: center; width: 6.6mm; height: 6.6mm; border-radius: 50%; background: var(--brand); color: #fff; font: 800 8.5pt "Manrope"; }
 
-/* Бриф */
+/* Brief */
 .toplist { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2mm; }
 .toplist li { background: var(--brand); color: #fff; border-radius: 3.5mm; padding: 2.6mm; min-height: 22mm; }
 .toplist b { display: block; font: 800 12.5pt/1 "Manrope"; color: #ffd08c; }
@@ -17,7 +17,7 @@
 .fmts b { display: block; font: 800 9.5pt "Manrope"; color: var(--brand); }
 .fmts span { display: block; font-size: 8.2pt; line-height: 1.26; color: var(--muted); margin-top: .8mm; }
 
-/* Страницы с идеями */
+/* Idea pages */
 .ideas { padding: 10mm 13mm 9mm; gap: 3.5mm; }
 .ih { display: flex; justify-content: space-between; align-items: center; font: 600 8.5pt "Manrope"; color: var(--muted); }
 .ih img { height: 7.5mm; }

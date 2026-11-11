@@ -1,37 +1,39 @@
-# Заявки в Google Таблицу
+# Form requests in a Google Sheet
 
-Обе формы сайта пишут заявки в одну Google Таблицу, каждая на свой лист:
+Both website forms write requests to one Google Sheet, each to its own tab:
 
-| Форма | Лист |
+| Form | Tab |
 |---|---|
-| `/form` — анкета для рекламы | **Анкеты (реклама)** |
-| `/apply` — заявка на консультацию | **Заявки с сайта** |
+| `/form` — ad landing page questionnaire | **Анкеты (реклама)** ("Questionnaires (ads)") |
+| `/apply` — consultation request | **Заявки с сайта** ("Website requests") |
 
-Сайт отправляет заявку на свой сервер (`src/lib/leads.ts`), а тот передаёт её скрипту таблицы (`leads.gs`).
-Адрес скрипта и секретный токен хранятся в переменных окружения, в коде их нет.
+The tab names, column headers and statuses are in Russian because the managers who work with the sheet read Russian. They are set in `leads.gs` and can be renamed there.
 
-## Подключение (один раз, ~5 минут)
+The site sends a request to its own server (`src/lib/leads.ts`), which passes it on to the sheet's script (`leads.gs`).
+The script URL and the secret token are kept in environment variables, never in the code.
 
-1. Создайте Google Таблицу (sheets.new), назовите, например, «Saffet — заявки».
-2. **Расширения → Apps Script**. Удалите всё в `Код.gs` и вставьте содержимое `leads.gs`. Сохраните (Cmd + S).
-3. Вверху выберите функцию **`setup`** → **Выполнить**. Google попросит доступ к таблице: «Проверить разрешения» → ваш аккаунт → «Дополнительно» → «Перейти в проект (небезопасно)» → «Разрешить».
-   Скрипт создаст и оформит оба листа. Внизу, в «Журнале выполнения», появится строка `SHEETS_TOKEN=…` — скопируйте значение.
-4. **Начать развертывание → Новое развертывание** → тип «Веб-приложение»:
-   - Выполнять как: **Я**
-   - У кого есть доступ: **Все**
+## Setup (once, ~5 minutes)
 
-   «Начать развертывание» → скопируйте **URL веб-приложения** (заканчивается на `/exec`).
-5. Вставьте оба значения:
-   - **локально** — в файл `website/.env.local` (образец в `.env.example`), затем перезапустите `npm run dev`;
-   - **на Vercel** — Project → Settings → Environment Variables: `SHEETS_WEBHOOK_URL` и `SHEETS_TOKEN`, затем Redeploy.
+1. Create a Google Sheet (sheets.new) and name it, e.g. "Saffet — requests".
+2. **Extensions → Apps Script**. Delete everything in `Code.gs` and paste the contents of `leads.gs`. Save (Cmd + S).
+3. At the top, select the **`setup`** function → **Run**. Google asks for access to the sheet: "Review permissions" → your account → "Advanced" → "Go to project (unsafe)" → "Allow".
+   The script creates and styles both tabs. The "Execution log" at the bottom shows a line `SHEETS_TOKEN=…` — copy the value.
+4. **Deploy → New deployment** → type "Web app":
+   - Execute as: **Me**
+   - Who has access: **Anyone**
 
-## Как пользоваться
+   "Deploy" → copy the **Web app URL** (it ends in `/exec`).
+5. Put both values in:
+   - **locally** — the file `website/.env.local` (template: `.env.example`), then restart `npm run dev`;
+   - **on Vercel** — Project → Settings → Environment Variables: `SHEETS_WEBHOOK_URL` and `SHEETS_TOKEN`, then Redeploy.
 
-- Новые заявки появляются внизу листа со статусом **Новая**.
-- Статус меняется из выпадающего списка: Новая → В работе → Связались → Поступил / Отказ, у каждого свой цвет.
-- Фильтр в шапке уже включён — можно смотреть, например, только «Новые».
-- Меню **Saffet → Оформить листы** заново применяет оформление (если что-то сбилось). Данные не трогает.
+## Daily use
 
-## Если поменяли `leads.gs`
+- New requests appear at the bottom of the tab with the status **Новая** (New).
+- The status is changed from a drop-down: Новая (New) → В работе (In progress) → Связались (Contacted) → Поступил (Enrolled) / Отказ (Declined); each has its own colour.
+- The header filter is already on — you can show, for example, only new requests.
+- The menu **Saffet → Оформить листы** ("Style sheets") reapplies the styling if something gets messed up. It does not touch the data.
 
-Apps Script → **Начать развертывание → Управление развертываниями** → карандаш → Версия: «Новая версия» → «Начать развертывание». URL остаётся тем же.
+## After changing `leads.gs`
+
+Apps Script → **Deploy → Manage deployments** → pencil icon → Version: "New version" → "Deploy". The URL stays the same.

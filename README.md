@@ -1,41 +1,46 @@
-# Saffet Education — всё, что сделано
+# Saffet Education — project handover
 
-Передаточный архив проекта: сайт, рекламные материалы, отчёт, QR-коды, видео и данные по вузам Турции.
+Everything produced for Saffet Education in one place: the website, marketing materials, the report, QR codes, promo videos and the data on Turkish universities.
 
-## Где что лежит
+## What is where
 
-| Папка | Что внутри |
+| Folder | Contents |
 |---|---|
-| [`content/report/`](content/report) | **Отчёт**: `Отчёт.pdf` (RU) и `Rapor.pdf` (TR) |
-| [`content/`](content) | Контент-план на месяц (`Контент-план на месяц.pdf`, `Aylık İçerik Planı.pdf`), идеи для постов (`ideas/`), исходники в `build/` |
-| [`print/`](print) | Печать: `Анкета-для-печати.pdf`, `Постер-анкета-QR.pdf`, `Постер-сайт-QR.pdf` |
-| [`print/qr-codes/`](print/qr-codes) | **QR-коды** в PNG: на сайт (`saffet-education.png`) и на анкету (`form-ru.png`); SVG-версии в `print/build/` |
-| [`video/out/`](video/out) | Готовые промо-ролики: `saffet-promo-ru.mp4`, `saffet-promo-tr.mp4`, `saffet-promo-tr-v2.mp4` |
-| [`video/`](video) | Исходники роликов (Remotion): `src/`, `public/`, скрипты съёмки страниц |
-| [`screenshots/`](screenshots) | Скриншоты сайта (PNG и JPG) |
-| [`website/`](website) | Сайт (Next.js). Свой README: [`website/README.md`](website/README.md) |
-| [`website/google-sheets/`](website/google-sheets) | Код приёма заявок в Google Таблицу (`leads.gs`) и инструкция |
-| [`turkey_universities/`](turkey_universities) | Парсеры и собранные данные по вузам и программам (Стамбул, Анкара, Измир, Анталья, Трабзон + официальные сайты 5 вузов) |
+| [`content/report/`](content/report) | **Report**: `Отчёт.pdf` (Russian) and `Rapor.pdf` (Turkish) |
+| [`content/`](content) | One-month content plan (`Контент-план на месяц.pdf` in Russian, `Aylık İçerik Planı.pdf` in Turkish), post ideas (`ideas/`), HTML sources and build scripts in `build/` |
+| [`print/`](print) | Print materials: questionnaire (`Анкета-для-печати.pdf`), poster with the questionnaire QR (`Постер-анкета-QR.pdf`), poster with the website QR (`Постер-сайт-QR.pdf`) |
+| [`print/qr-codes/`](print/qr-codes) | **QR codes** as PNG: to the website (`saffet-education.png`) and to the questionnaire (`form-ru.png`); SVG versions are in `print/build/` |
+| [`video/out/`](video/out) | Finished promo videos: `saffet-promo-ru.mp4`, `saffet-promo-tr.mp4`, `saffet-promo-tr-v2.mp4` |
+| [`video/`](video) | Video sources (Remotion): `src/`, `public/`, page-capture scripts |
+| [`screenshots/`](screenshots) | Website screenshots (PNG and JPG) |
+| [`website/`](website) | The website (Next.js). See [`website/README.md`](website/README.md) |
+| [`website/google-sheets/`](website/google-sheets) | Code that saves form requests to a Google Sheet (`leads.gs`) and setup guide |
+| [`turkey_universities/`](turkey_universities) | Scrapers and collected data on universities and programmes (Istanbul, Ankara, Izmir, Antalya, Trabzon + official websites of 5 universities) |
 
-## Ключи и доступы — не включены
+The report, content plan and print materials are written for the audience in Russian and Turkish, so those files keep their original names and language.
 
-В репозитории **нет** секретных значений. Файл `website/.env.local` специально не загружен.
-Новый владелец подключает свою Google Таблицу сам за ~5 минут:
+## Keys and access — not included
 
-1. Создать Google Таблицу → **Расширения → Apps Script** → вставить код из [`website/google-sheets/leads.gs`](website/google-sheets/leads.gs).
-2. Запустить функцию `setup` — в журнале появится свой `SHEETS_TOKEN=…`.
-3. Развернуть как веб-приложение (выполнять как «Я», доступ «Все») → получить URL, заканчивающийся на `/exec`.
-4. Скопировать `website/.env.example` в `website/.env.local` и вписать `SHEETS_WEBHOOK_URL` и `SHEETS_TOKEN` (на Vercel — в Environment Variables).
+This repository contains **no secret values**. The file `website/.env.local` was deliberately left out.
+The new owner connects their own Google Sheet in about 5 minutes:
 
-Подробно: [`website/google-sheets/README.md`](website/google-sheets/README.md).
+1. Create a Google Sheet → **Extensions → Apps Script** → paste the code from [`website/google-sheets/leads.gs`](website/google-sheets/leads.gs).
+2. Run the `setup` function — the execution log prints your own `SHEETS_TOKEN=…`.
+3. Deploy it as a web app (execute as "Me", access "Anyone") → copy the URL ending in `/exec`.
+4. Copy `website/.env.example` to `website/.env.local` and fill in `SHEETS_WEBHOOK_URL` and `SHEETS_TOKEN` (on Vercel: Project → Settings → Environment Variables).
 
-Также нужно передать/переоформить отдельно (здесь их нет): доступ к хостингу Vercel, к домену и к Google-аккаунту с таблицей заявок.
+Full guide: [`website/google-sheets/README.md`](website/google-sheets/README.md).
 
-## Запуск
+Handed over separately (not in this repository): access to the Vercel hosting, the domain and the Google account that owns the requests sheet.
+
+## Running locally
 
 ```bash
-cd website && npm install && npm run dev     # сайт на http://localhost:3000
-cd video && npm install && npm run dev        # редактор роликов (Remotion Studio)
+cd website && npm install && npm run dev     # website at http://localhost:3000
+cd video && npm install && npm run dev       # video editor (Remotion Studio)
 ```
 
-Отдельная история коммитов сайта хранится в репозитории `tetttet/saffet.education`.
+## Branches
+
+- `main` — the website only; Vercel deploys the live site from it. Do not merge `handover` into `main`: the extra folders would break the website build.
+- `handover` — this full archive.

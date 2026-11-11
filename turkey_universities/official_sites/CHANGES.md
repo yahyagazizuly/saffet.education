@@ -1,19 +1,18 @@
-# Изменения на сайтах вузов
+# Changes on university websites
 
-Проверено: 2026-10-24 22:01
+Checked: 2026-10-24 22:01
 
-## Üsküdar University — 152 программ
-Статус: ok · первый запуск: 152 программ · данные от 2026-10-24T21:59
+## Üsküdar University — 152 programmes
+Status: ok · first run: 152 programmes · data from 2026-10-24T21:59
 
-## Fenerbahçe University — 73 программ
-Статус: ok · первый запуск: 73 программ · данные от 2026-10-24T21:59
+## Fenerbahçe University — 73 programmes
+Status: ok · first run: 73 programmes · data from 2026-10-24T21:59
 
-## İstanbul Medipol University — 265 программ
-Статус: ok · первый запуск: 265 программ · данные от 2026-10-24T21:59
+## İstanbul Medipol University — 265 programmes
+Status: ok · first run: 265 programmes · data from 2026-10-24T21:59
 
-## İstanbul Kent University — 69 программ
-Статус: ok · первый запуск: 69 программ · данные от 2026-10-24T21:59
+## İstanbul Kent University — 69 programmes
+Status: ok · first run: 69 programmes · data from 2026-10-24T21:59
 
-## İstanbul Kültür University — 324 программ
-Статус: ok · первый запуск: 324 программ · данные от 2026-10-24T22:01
-
+## İstanbul Kültür University — 324 programmes
+Status: ok · first run: 324 programmes · data from 2026-10-24T22:01

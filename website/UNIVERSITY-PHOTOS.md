@@ -1,9 +1,9 @@
-# Фото обложек вузов
+# University cover photos
 
-Положите фото в `public/universities/` с именем из правой колонки. Подходят .jpg, .jpeg, .png, .webp; лучше горизонтальное, примерно 1200×500 px.
-Вузы без фото показываются с генерированной обложкой. Новое фото появится после обновления страницы в `npm run dev` или после пересборки (`npm run build`).
+Put a photo in `public/universities/` named as in the right-hand column. Accepted: .jpg, .jpeg, .png, .webp; landscape works best, about 1200×500 px.
+Universities without a photo get a generated cover. A new photo shows up after reloading the page in `npm run dev` or after a rebuild (`npm run build`).
 
-| Город    | Университет                          | Имя файла                                  |
+| City     | University                           | File name                                  |
 | -------- | ------------------------------------ | ------------------------------------------ |
 | Ankara   | Ankara Bilim University              | `ankara-bilim-university.jpg`              |
 | Ankara   | Ankara Medipol University            | `ankara-medipol-university.jpg`            |
@@ -48,13 +48,13 @@
 | Izmir    | Yaşar University                     | `yasar-university.jpg`                     |
 | Trabzon  | Avrasya University                   | `avrasya-university.jpg`                   |
 
-## Откуда фото
+## Photo sources
 
-### С официальных сайтов университетов
+### From the universities' official websites
 
-Эти фото принадлежат университетам. Перед публикацией сайта стоит получить у вузов-партнёров разрешение или их официальные фото для агентств.
+These photos belong to the universities. Before publishing, it is worth getting permission from partner universities or their official photos for agencies.
 
-| Файл                                | Источник                                                                                                  |
+| File                                | Source                                                                                                    |
 | ----------------------------------- | --------------------------------------------------------------------------------------------------------- |
 | `acibadem-university.jpg`           | <https://www.acibadem.edu.tr/themes/custom/acu/images/og-image.jpg>                                       |
 | `alanya-university.jpg`             | <https://3fcampus.alanyahep.edu.tr/uploads/blocks/webadmin.ahep/block_46.jpg>                             |
@@ -76,11 +76,11 @@
 | `ozyegin-university.jpg`            | <https://www.ozyegin.edu.tr/sites/default/files/default-photo.jpg>                                        |
 | `sabanci-university.jpg`            | <https://www.sabanciuniv.edu/sites/default/files/inline-images/footer2-1.png>                             |
 
-### Со свободной лицензией (Wikimedia Commons)
+### Freely licensed (Wikimedia Commons)
 
-Лицензии CC BY / CC BY-SA требуют указать автора и лицензию (например, на странице «О сайте»).
+CC BY / CC BY-SA licences require crediting the author and the licence (for example, on an "About" page).
 
-| Файл                                       | Источник                                                                                                                                                                                                       | Лицензия      |
+| File                                       | Source                                                                                                                                                                                                         | Licence       |
 | ------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- |
 | `atilim-university.jpg`                    | [Atılım library.JPG](https://commons.wikimedia.org/wiki/File:At%C4%B1l%C4%B1m_library.JPG)                                                                                                                     | CC BY-SA 4.0  |
 | `bahcesehir-istanbul-university-2.jpg`     | [Bahcesehir University (front view).png](<https://commons.wikimedia.org/wiki/File:Bahcesehir_University_(front_view).png>)                                                                                     | CC BY-SA 3.0  |
@@ -89,7 +89,7 @@
 | `isik-university.jpg`                      | [Işık 4459.jpg](https://commons.wikimedia.org/wiki/File:I%C5%9F%C4%B1k_4459.jpg)                                                                                                                               | CC BY-SA 3.0  |
 | `istanbul-aydin-university.jpg`            | [İstanbul Aydın Üniversitesi Florya Kampüsü Bahçesi](https://commons.wikimedia.org/wiki/File:İstanbul_Aydın_Üniversitesi_Florya_Kampüsü_Bahçesi.jpg)                                                           | CC BY-SA 4.0  |
 | `istanbul-bilgi-university.jpg`            | [Istanbul Bilgi University Dolapdere campus.jpg](https://commons.wikimedia.org/wiki/File:Istanbul_Bilgi_University_Dolapdere_campus.jpg)                                                                       | CC BY-SA 4.0  |
-| `istanbul-gelisim-university-2.jpg`        | [İBB Avcılar Sahil Parkı — **район Авджылар, не кампус**](https://commons.wikimedia.org/wiki/File:İBB_Avcılar_Sahil_Parkı.jpg)                                                                                 | CC BY-SA 4.0  |
+| `istanbul-gelisim-university-2.jpg`        | [İBB Avcılar Sahil Parkı — **Avcılar district, not the campus**](https://commons.wikimedia.org/wiki/File:İBB_Avcılar_Sahil_Parkı.jpg)                                                                                 | CC BY-SA 4.0  |
 | `istanbul-sabahattin-zaim-university.jpg`  | [İstanbul Sabahattin Zaim Üniversitesi - Eyüp Yerleşkesi - Mart 2013.JPG](https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_Sabahattin_Zaim_%C3%9Cniversitesi_-_Ey%C3%BCp_Yerle%C5%9Fkesi_-_Mart_2013.JPG) | CC BY-SA 3.0  |
 | `kadir-has-university.jpg`                 | [KadirHasUniversity.JPG](https://commons.wikimedia.org/wiki/File:KadirHasUniversity.JPG)                                                                                                                       | CC BY-SA 4.0  |
 | `ted-university.jpg`                       | [TED Üniversitesi 01.jpg](https://commons.wikimedia.org/wiki/File:TED_%C3%9Cniversitesi_01.jpg)                                                                                                                | CC BY-SA 4.0  |
@@ -97,6 +97,6 @@
 | `yasar-university.jpg`                     | [Yaşar Üniversitesi.jpg](https://commons.wikimedia.org/wiki/File:Ya%C5%9Far_%C3%9Cniversitesi.jpg)                                                                                                             | CC BY-SA 4.0  |
 | `yeditepe-university.jpg`                  | [Yeditepe University 26 August Campus (2)](<https://commons.wikimedia.org/wiki/File:Yeditepe_University_26_August_Campus_(2)_20220315.jpg>)                                                                    | CC BY-SA 4.0  |
 
-### Пока без фото
+### No photo yet
 
-Arel, Avrasya, Doğuş, Haliç, İstanbul Kent, İstinye, İzmir Tınaztepe, OSTİM Teknik, Yeni Yüzyıl — свободных фото кампуса нет, а на главных страницах только рекламные баннеры с текстом. Для них показывается генерированная обложка.
+Arel, Avrasya, Doğuş, Haliç, İstanbul Kent, İstinye, İzmir Tınaztepe, OSTİM Teknik, Yeni Yüzyıl — no free campus photos exist, and their home pages only have ad banners with text. They get a generated cover.

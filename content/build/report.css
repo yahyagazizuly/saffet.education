@@ -1,4 +1,4 @@
-/* Крупнее обычного: отчёт читают на бумаге */
+/* Larger than usual: the report is read on paper */
 .cover .cover-main { margin-top: 13mm; }
 .cover h1 { font-size: 38pt; }
 .cover .stats { margin-top: 9mm; }

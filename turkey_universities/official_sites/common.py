@@ -41,7 +41,7 @@ def pdf_text(path):
     try:
         return subprocess.run(["pdftotext", "-layout", path, "-"], capture_output=True, text=True, check=True).stdout
     except FileNotFoundError:
-        raise SystemExit("pdftotext не найден. Установите: brew install poppler")
+        raise SystemExit("pdftotext not found. Install it with: brew install poppler")
 
 
 # ---------------------------------------------------------------- HTML
@@ -257,10 +257,10 @@ def save(uni, info, programs, sources, notes=None):
                     diff["fees." + f] = {"was": b["fees"].get(f), "now": a["fees"].get(f)}
             if diff:
                 changes["changed"].append({**_label(a), "diff": diff})
-        changes["summary"] = (f"+{len(changes['added'])} новых, -{len(changes['removed'])} удалённых, "
-                              f"{len(changes['changed'])} изменённых")
+        changes["summary"] = (f"+{len(changes['added'])} new, -{len(changes['removed'])} removed, "
+                              f"{len(changes['changed'])} changed")
     else:
-        changes["summary"] = f"первый запуск: {len(programs)} программ"
+        changes["summary"] = f"first run: {len(programs)} programmes"
 
     with open(out_path, "w") as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
@@ -274,7 +274,7 @@ def save(uni, info, programs, sources, notes=None):
     log.insert(0, changes)
     with open(log_path, "w") as f:
         json.dump(log, f, ensure_ascii=False, indent=2)
-    print(f"[{uni}] {len(programs)} программ · {changes['summary']}")
+    print(f"[{uni}] {len(programs)} programmes · {changes['summary']}")
     return result
 
 

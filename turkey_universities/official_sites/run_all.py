@@ -20,11 +20,11 @@ def main(selected):
             status[u] = "ok"
         except Exception as e:
             traceback.print_exc()
-            status[u] = f"ошибка: {e}"
-            print(f"[{u}] НЕ ОБНОВЛЁН — оставлены прошлые данные")
+            status[u] = f"error: {e}"
+            print(f"[{u}] NOT UPDATED — previous data kept")
 
-    combined, report = [], ["# Изменения на сайтах вузов", "",
-                            f"Проверено: {datetime.datetime.now():%Y-%m-%d %H:%M}", ""]
+    combined, report = [], ["# Changes on university websites", "",
+                            f"Checked: {datetime.datetime.now():%Y-%m-%d %H:%M}", ""]
     for u in UNIS:
         path = os.path.join(DATA, u, "programs.json")
         if not os.path.exists(path):
@@ -34,16 +34,16 @@ def main(selected):
         combined.append(d)
         with open(os.path.join(DATA, u, "changes.json")) as f:
             last = json.load(f)[0]
-        report.append(f"## {d['university']['name']} — {d['count']} программ")
-        report.append(f"Статус: {status.get(u, 'не запускался в этот раз')} · {last['summary']} · данные от {d['scraped_at'][:16]}")
+        report.append(f"## {d['university']['name']} — {d['count']} programmes")
+        report.append(f"Status: {status.get(u, 'not run this time')} · {last['summary']} · data from {d['scraped_at'][:16]}")
         report.append("")
-        for title, k in (("Новые", "added"), ("Удалены", "removed")):
+        for title, k in (("New", "added"), ("Removed", "removed")):
             if last[k]:
                 report.append(f"**{title}:**")
                 report += [f"- {p['name']} ({p['degree']}, {p['language']})" for p in last[k]]
                 report.append("")
         if last["changed"]:
-            report.append("**Изменились:**")
+            report.append("**Changed:**")
             for p in last["changed"]:
                 diff = "; ".join(f"{k}: {v['was']} → {v['now']}" for k, v in p["diff"].items())
                 report.append(f"- {p['name']} ({p['degree']}, {p['language']}): {diff}")
@@ -53,8 +53,8 @@ def main(selected):
                    "universities": combined}, f, ensure_ascii=False, indent=2)
     with open(os.path.join(ROOT, "CHANGES.md"), "w") as f:
         f.write("\n".join(report) + "\n")
-    print("\nГотово:", ", ".join(f"{k}: {v}" for k, v in status.items()))
-    print("Отчёт об изменениях: CHANGES.md · общий файл: data/all_universities.json")
+    print("\nDone:", ", ".join(f"{k}: {v}" for k, v in status.items()))
+    print("Change report: CHANGES.md · combined file: data/all_universities.json")
 
 
 if __name__ == "__main__":

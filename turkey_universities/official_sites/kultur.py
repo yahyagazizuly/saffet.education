@@ -108,7 +108,7 @@ def sit_international():
             except Exception:
                 time.sleep(5 * (k + 1))
         else:
-            raise RuntimeError("SIT Connect недоступен")
+            raise RuntimeError("SIT Connect is unavailable")
         res += [p for p in j.get("data", []) if (p.get("university") or {}).get("id") == SIT_UNI_ID]
         if page >= (j.get("totalPages") or 0):
             break
